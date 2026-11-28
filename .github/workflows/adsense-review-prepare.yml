@@ -1,0 +1,25 @@
+name: Prepare AdSense review branch
+on:
+  push:
+    branches:
+      - adsense-review-2026-11-28
+permissions:
+  contents: write
+jobs:
+  prepare:
+    if: github.event.head_commit.message == 'Prepare review inputs and one-time update'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply and verify changes
+        run: python .github/adsense-review-apply.py
+      - name: Commit review-only changes
+        run: |
+          git config user.name "Taha AdSense review"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          git commit -m "Apply AdSense review changes and static audit"
+          git push origin HEAD:adsense-review-2026-11-28
