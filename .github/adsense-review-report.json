@@ -1,0 +1,3346 @@
+{
+  "pages": 555,
+  "changed_html": 550,
+  "duplicate_news_links_removed": 5,
+  "moved_anchors": [
+    "articles",
+    "articles-title",
+    "bots",
+    "bots-title",
+    "education",
+    "education-ticker-track",
+    "education-title",
+    "feedback",
+    "feedback-fields",
+    "feedback-status",
+    "feedback-suggestion",
+    "feedback-title",
+    "home-sponsor",
+    "install-guide",
+    "media-heading",
+    "media-instagram",
+    "media-items",
+    "media-open-video",
+    "media-panel",
+    "media-source",
+    "media-stage",
+    "media-telegram",
+    "media-tiktok",
+    "media-youtube",
+    "project-services",
+    "project-services-title",
+    "site-feedback-form",
+    "site-latest-news",
+    "social-hub",
+    "social-hub-title",
+    "study-all",
+    "study-answer",
+    "study-desk",
+    "study-desk-title",
+    "study-grade",
+    "study-library-promo",
+    "study-library-promo-title",
+    "study-query",
+    "study-question",
+    "study-results",
+    "study-screen",
+    "study-search",
+    "study-search-note",
+    "study-subject",
+    "study-tutor",
+    "study-tutor-form",
+    "study-video-form",
+    "study-watch",
+    "videos"
+  ],
+  "missing_local": [],
+  "missing_fragments": [],
+  "empty_alt": [],
+  "duplicate_ids": [],
+  "local_mp4": [
+    [
+      "study-library-promo.html",
+      "media/taha-pro-study-library-promo.mp4",
+      true
+    ],
+    [
+      "site-services.html",
+      "media/taha-pro-study-library-promo.mp4",
+      true
+    ],
+    [
+      "site-services.html",
+      "media/taha-android-v2-official-ad.mp4",
+      true
+    ],
+    [
+      "site-services.html",
+      "media/apps-guide.mp4",
+      true
+    ],
+    [
+      "site-services.html",
+      "media/study-guide.mp4",
+      true
+    ]
+  ],
+  "external_references_not_tested": 2052,
+  "changes": [
+    " M ads.html",
+    " M book.html",
+    " M books-index.html",
+    " M books/01-arabic-078.html",
+    " M books/01-arabic-152.html",
+    " M books/01-arabic-184.html",
+    " M books/01-arabic-187.html",
+    " M books/01-arabic-188.html",
+    " M books/01-arabic-189.html",
+    " M books/01-english-074.html",
+    " M books/01-english-151.html",
+    " M books/01-ethics-150.html",
+    " M books/01-islamic-080.html",
+    " M books/01-math-075.html",
+    " M books/01-math-076.html",
+    " M books/01-science-077.html",
+    " M books/01-science-149.html",
+    " M books/02-arabic-094.html",
+    " M books/02-english-003.html",
+    " M books/02-english-093.html",
+    " M books/02-ethics-091.html",
+    " M books/02-islamic-071.html",
+    " M books/02-math-001.html",
+    " M books/02-math-090.html",
+    " M books/02-science-089.html",
+    " M books/02-science-092.html",
+    " M books/03-arabic-069.html",
+    " M books/03-english-066.html",
+    " M books/03-english-097.html",
+    " M books/03-islamic-098.html",
+    " M books/03-math-070.html",
+    " M books/03-math-096.html",
+    " M books/03-science-005.html",
+    " M books/03-science-064.html",
+    " M books/03-science-095.html",
+    " M books/04-arabic-002.html",
+    " M books/04-arabic-068.html",
+    " M books/04-english-100.html",
+    " M books/04-english-103.html",
+    " M books/04-islamic-105.html",
+    " M books/04-math-065.html",
+    " M books/04-math-104.html",
+    " M books/04-science-099.html",
+    " M books/04-science-102.html",
+    " M books/04-social-101.html",
+    " M books/05-arabic-067.html",
+    " M books/05-arabic-073.html",
+    " M books/05-english-155.html",
+    " M books/05-english-156.html",
+    " M books/05-islamic-153.html",
+    " M books/05-math-063.html",
+    " M books/05-math-072.html",
+    " M books/05-science-019.html",
+    " M books/05-science-083.html",
+    " M books/05-social-154.html",
+    " M books/06-arabic-018.html",
+    " M books/06-arabic-020.html",
+    " M books/06-arabic-085.html",
+    " M books/06-english-004.html",
+    " M books/06-english-157.html",
+    " M books/06-islamic-034.html",
+    " M books/06-math-017.html",
+    " M books/06-math-041.html",
+    " M books/06-math-081.html",
+    " M books/06-science-016.html",
+    " M books/06-science-053.html",
+    " M books/06-science-084.html",
+    " M books/06-science-181.html",
+    " M books/06-social-021.html",
+    " M books/06-social-182.html",
+    " M books/07-arabic-030.html",
+    " M books/07-arabic-033.html",
+    " M books/07-biology-037.html",
+    " M books/07-chemistry-039.html",
+    " M books/07-computer-026.html",
+    " M books/07-english-008.html",
+    " M books/07-english-028.html",
+    " M books/07-ethics-025.html",
+    " M books/07-french-015.html",
+    " M books/07-french-158.html",
+    " M books/07-islamic-023.html",
+    " M books/07-math-050.html",
+    " M books/07-math-051.html",
+    " M books/07-math-159.html",
+    " M books/07-physics-045.html",
+    " M books/07-social-024.html",
+    " M books/08-arabic-035.html",
+    " M books/08-arabic-107.html",
+    " M books/08-biology-054.html",
+    " M books/08-chemistry-112.html",
+    " M books/08-computer-110.html",
+    " M books/08-english-106.html",
+    " M books/08-english-115.html",
+    " M books/08-ethics-109.html",
+    " M books/08-french-108.html",
+    " M books/08-french-160.html",
+    " M books/08-islamic-052.html",
+    " M books/08-math-114.html",
+    " M books/08-physics-111.html",
+    " M books/08-social-113.html",
+    " M books/09-arabic-046.html",
+    " M books/09-arabic-047.html",
+    " M books/09-arabic-086.html",
+    " M books/09-arabic-183.html",
+    " M books/09-biology-161.html",
+    " M books/09-chemistry-062.html",
+    " M books/09-english-006.html",
+    " M books/09-english-162.html",
+    " M books/09-french-087.html",
+    " M books/09-french-163.html",
+    " M books/09-islamic-038.html",
+    " M books/09-islamic-088.html",
+    " M books/09-math-059.html",
+    " M books/09-math-082.html",
+    " M books/09-physics-029.html",
+    " M books/09-social-027.html",
+    " M books/10-arabic-118.html",
+    " M books/10-arabic-121.html",
+    " M books/10-baath-009.html",
+    " M books/10-biology-122.html",
+    " M books/10-chemistry-165.html",
+    " M books/10-computer-119.html",
+    " M books/10-english-058.html",
+    " M books/10-english-117.html",
+    " M books/10-french-036.html",
+    " M books/10-islamic-164.html",
+    " M books/10-kurdish-012.html",
+    " M books/10-math-116.html",
+    " M books/10-math-185.html",
+    " M books/10-math-190.html",
+    " M books/10-physics-120.html",
+    " M books/11-arabic-032.html",
+    " M books/11-arabic-048.html",
+    " M books/11-biology-167.html",
+    " M books/11-chemistry-168.html",
+    " M books/11-computer-013.html",
+    " M books/11-earth-171.html",
+    " M books/11-english-169.html",
+    " M books/11-english-170.html",
+    " M books/11-french-011.html",
+    " M books/11-islamic-166.html",
+    " M books/11-kurdish-010.html",
+    " M books/11-math-014.html",
+    " M books/11-physics-022.html",
+    " M books/12-arabic-040.html",
+    " M books/12-arabic-043.html",
+    " M books/12-biology-175.html",
+    " M books/12-chemistry-172.html",
+    " M books/12-english-057.html",
+    " M books/12-english-176.html",
+    " M books/12-french-060.html",
+    " M books/12-islamic-174.html",
+    " M books/12-math-061.html",
+    " M books/12-other-007.html",
+    " M books/12-physics-173.html",
+    " M books/13-arabic-124.html",
+    " M books/13-arabic-132.html",
+    " M books/13-baath-126.html",
+    " M books/13-computer-129.html",
+    " M books/13-english-125.html",
+    " M books/13-english-131.html",
+    " M books/13-french-128.html",
+    " M books/13-geo-177.html",
+    " M books/13-history-130.html",
+    " M books/13-islamic-133.html",
+    " M books/13-kurdish-127.html",
+    " M books/13-math-123.html",
+    " M books/13-math-186.html",
+    " M books/13-math-191.html",
+    " M books/13-sociology-079.html",
+    " M books/14-arabic-135.html",
+    " M books/14-arabic-141.html",
+    " M books/14-computer-138.html",
+    " M books/14-economics-139.html",
+    " M books/14-english-134.html",
+    " M books/14-english-140.html",
+    " M books/14-french-136.html",
+    " M books/14-geo-055.html",
+    " M books/14-history-044.html",
+    " M books/14-islamic-178.html",
+    " M books/14-kurdish-137.html",
+    " M books/14-math-031.html",
+    " M books/14-philosophy-049.html",
+    " M books/15-arabic-142.html",
+    " M books/15-arabic-147.html",
+    " M books/15-economics-144.html",
+    " M books/15-english-143.html",
+    " M books/15-english-146.html",
+    " M books/15-english-179.html",
+    " M books/15-english-180.html",
+    " M books/15-geo-145.html",
+    " M books/15-history-056.html",
+    " M books/15-islamic-148.html",
+    " M books/15-math-042.html",
+    " M chemistry-third-middle-atomic-models.html",
+    " M chemistry-third-middle-bohr-model.html",
+    " M copyright.html",
+    " M curriculum-index.html",
+    " M download-plus-pro.html",
+    " M education-news.html",
+    " M english-second-middle-unit-two-review.html",
+    " M fifth-preparatory-exams.html",
+    " M fourth-preparatory-exams.html",
+    " M grade-fifth-literary.html",
+    " M grade-fifth-scientific.html",
+    " M grade-first-middle.html",
+    " M grade-five.html",
+    " M grade-four.html",
+    " M grade-fourth-literary.html",
+    " M grade-fourth-scientific.html",
+    " M grade-one-english.html",
+    " M grade-one-ethics.html",
+    " M grade-one-islamic.html",
+    " M grade-one-math.html",
+    " M grade-one-reading.html",
+    " M grade-one-science.html",
+    " M grade-one.html",
+    " M grade-second-middle.html",
+    " M grade-six-videos.html",
+    " M grade-six.html",
+    " M grade-sixth-literary.html",
+    " M grade-sixth-scientific.html",
+    " M grade-third-middle.html",
+    " M grade-three-english-lesson-01.html",
+    " M grade-three-english-lesson-02.html",
+    " M grade-three-english-lesson-03.html",
+    " M grade-three-english-lesson-04.html",
+    " M grade-three-english-lesson-05.html",
+    " M grade-three-english-lesson-06.html",
+    " M grade-three-english-lesson-07.html",
+    " M grade-three-english-lesson-08.html",
+    " M grade-three-english-lesson-09.html",
+    " M grade-three-english-lesson-10.html",
+    " M grade-three-english-lesson-11.html",
+    " M grade-three-english-lesson-12.html",
+    " M grade-three-english-lesson-13.html",
+    " M grade-three-english-lesson-14.html",
+    " M grade-three-english-lesson-15.html",
+    " M grade-three-english-lesson-16.html",
+    " M grade-three-english.html",
+    " M grade-three-ethics-lesson-01.html",
+    " M grade-three-ethics-lesson-02.html",
+    " M grade-three-ethics-lesson-03.html",
+    " M grade-three-ethics-lesson-04.html",
+    " M grade-three-ethics-lesson-05.html",
+    " M grade-three-ethics-lesson-06.html",
+    " M grade-three-ethics-lesson-07.html",
+    " M grade-three-ethics-lesson-08.html",
+    " M grade-three-ethics-lesson-09.html",
+    " M grade-three-ethics-lesson-10.html",
+    " M grade-three-ethics-lesson-11.html",
+    " M grade-three-ethics-lesson-12.html",
+    " M grade-three-ethics.html",
+    " M grade-three-islamic-lesson-01.html",
+    " M grade-three-islamic-lesson-02.html",
+    " M grade-three-islamic-lesson-03.html",
+    " M grade-three-islamic-lesson-04.html",
+    " M grade-three-islamic-lesson-05.html",
+    " M grade-three-islamic-lesson-06.html",
+    " M grade-three-islamic-lesson-07.html",
+    " M grade-three-islamic-lesson-08.html",
+    " M grade-three-islamic-lesson-09.html",
+    " M grade-three-islamic-lesson-10.html",
+    " M grade-three-islamic-lesson-11.html",
+    " M grade-three-islamic-lesson-12.html",
+    " M grade-three-islamic.html",
+    " M grade-three-math.html",
+    " M grade-three-reading-lesson-01.html",
+    " M grade-three-reading-lesson-02.html",
+    " M grade-three-reading-lesson-03.html",
+    " M grade-three-reading-lesson-04.html",
+    " M grade-three-reading-lesson-05.html",
+    " M grade-three-reading-lesson-06.html",
+    " M grade-three-reading-lesson-07.html",
+    " M grade-three-reading-lesson-08.html",
+    " M grade-three-reading-lesson-09.html",
+    " M grade-three-reading-lesson-10.html",
+    " M grade-three-reading-lesson-11.html",
+    " M grade-three-reading-lesson-12.html",
+    " M grade-three-reading-lesson-13.html",
+    " M grade-three-reading-lesson-14.html",
+    " M grade-three-reading-lesson-15.html",
+    " M grade-three-reading-lesson-16.html",
+    " M grade-three-reading-lesson-17.html",
+    " M grade-three-reading-lesson-18.html",
+    " M grade-three-reading-lesson-19.html",
+    " M grade-three-reading-lesson-20.html",
+    " M grade-three-reading-lesson-21.html",
+    " M grade-three-reading-lesson-22.html",
+    " M grade-three-reading-lesson-23.html",
+    " M grade-three-reading-lesson-24.html",
+    " M grade-three-reading-lesson-25.html",
+    " M grade-three-reading-lesson-26.html",
+    " M grade-three-reading.html",
+    " M grade-three-science-lesson-01.html",
+    " M grade-three-science-lesson-02.html",
+    " M grade-three-science-lesson-03.html",
+    " M grade-three-science-lesson-04.html",
+    " M grade-three-science-lesson-05.html",
+    " M grade-three-science-lesson-06.html",
+    " M grade-three-science-lesson-07.html",
+    " M grade-three-science-lesson-08.html",
+    " M grade-three-science-lesson-09.html",
+    " M grade-three-science-lesson-10.html",
+    " M grade-three-science-lesson-11.html",
+    " M grade-three-science-lesson-12.html",
+    " M grade-three-science-lesson-13.html",
+    " M grade-three-science-lesson-14.html",
+    " M grade-three-science-lesson-15.html",
+    " M grade-three-science-lesson-16.html",
+    " M grade-three-science-lesson-17.html",
+    " M grade-three-science-lesson-18.html",
+    " M grade-three-science-lesson-19.html",
+    " M grade-three-science-lesson-20.html",
+    " M grade-three-science-lesson-21.html",
+    " M grade-three-science.html",
+    " M grade-three.html",
+    " M grade-two-english.html",
+    " M grade-two-ethics.html",
+    " M grade-two-islamic.html",
+    " M grade-two-math.html",
+    " M grade-two-reading.html",
+    " M grade-two-science.html",
+    " M grade-two.html",
+    " M index.html",
+    " M iraq-past-ministry-exams.html",
+    " M lesson-fifth-scientific-functions.html",
+    " M lesson-first-middle-integers.html",
+    " M lesson-first-primary-addition.html",
+    " M lesson-fourth-literary-subject.html",
+    " M lesson-fourth-primary-nominal-sentence.html",
+    " M lesson-second-middle-equations.html",
+    " M lesson-second-primary-subtraction.html",
+    " M lesson-sixth-literary-inna.html",
+    " M lesson-sixth-primary-percentages.html",
+    " M lesson-sixth-scientific-derivatives.html",
+    " M lesson-third-middle-difference-squares.html",
+    " M lessons-extra.html",
+    " M lessons-more.html",
+    " M lessons.html",
+    " M library-3d.html",
+    " M library-classic.html",
+    " M library.html",
+    " M math-fifth-primary-fractions.html",
+    " M math-five-methods.html",
+    " M math-fourth-scientific-chapter-one.html",
+    " M math-sixth-scientific-complex.html",
+    " M math-sixth-scientific-conics.html",
+    " M math-sixth-scientific-differential-equations.html",
+    " M math-sixth-scientific-differentiation.html",
+    " M math-sixth-scientific-integration.html",
+    " M math-sixth-scientific-solid-geometry.html",
+    " M math-third-primary-three-factors.html",
+    " M mlazim/01-english-05.html",
+    " M mlazim/01-english-06.html",
+    " M mlazim/02-math-33.html",
+    " M mlazim/03-science-34.html",
+    " M mlazim/04-math-21.html",
+    " M mlazim/05-arabic-09.html",
+    " M mlazim/05-science-07.html",
+    " M mlazim/05-social-02.html",
+    " M mlazim/05-social-08.html",
+    " M mlazim/06-arabic-04.html",
+    " M mlazim/06-arabic-27.html",
+    " M mlazim/06-islamic-28.html",
+    " M mlazim/06-social-01.html",
+    " M mlazim/06-social-03.html",
+    " M mlazim/06-social-10.html",
+    " M mlazim/06-social-11.html",
+    " M mlazim/06-social-12.html",
+    " M mlazim/07-other-13.html",
+    " M mlazim/08-other-14.html",
+    " M mlazim/09-math-22.html",
+    " M mlazim/10-math-23.html",
+    " M mlazim/11-math-24.html",
+    " M mlazim/12-biology-15.html",
+    " M mlazim/12-biology-16.html",
+    " M mlazim/12-biology-17.html",
+    " M mlazim/12-biology-18.html",
+    " M mlazim/12-biology-29.html",
+    " M mlazim/12-biology-31.html",
+    " M mlazim/12-biology-35.html",
+    " M mlazim/12-english-30.html",
+    " M mlazim/12-other-32.html",
+    " M mlazim/13-math-25.html",
+    " M mlazim/14-geo-26.html",
+    " M mlazim/15-arabic-19.html",
+    " M mlazim/15-islamic-20.html",
+    " M notes-index.html",
+    " M science-sixth-primary-introduction.html",
+    " M site-paths.js",
+    " M site.js",
+    " M sitemap.xml",
+    " M sixth-scientific-notes.html",
+    " M study-app-privacy.html",
+    " M study-five-literary-arabic.html",
+    " M study-five-literary-computer.html",
+    " M study-five-literary-economics.html",
+    " M study-five-literary-english.html",
+    " M study-five-literary-geography.html",
+    " M study-five-literary-history.html",
+    " M study-five-literary-islamic.html",
+    " M study-five-literary-math.html",
+    " M study-five-primary-arabic.html",
+    " M study-five-primary-english.html",
+    " M study-five-primary-islamic.html",
+    " M study-five-primary-math.html",
+    " M study-five-primary-science.html",
+    " M study-five-primary-social.html",
+    " M study-five-scientific-arabic.html",
+    " M study-five-scientific-biology.html",
+    " M study-five-scientific-chemistry.html",
+    " M study-five-scientific-computer.html",
+    " M study-five-scientific-english.html",
+    " M study-five-scientific-islamic.html",
+    " M study-five-scientific-math.html",
+    " M study-five-scientific-physics.html",
+    " M study-four-literary-arabic.html",
+    " M study-four-literary-computer.html",
+    " M study-four-literary-economics.html",
+    " M study-four-literary-english.html",
+    " M study-four-literary-geography.html",
+    " M study-four-literary-history.html",
+    " M study-four-literary-islamic.html",
+    " M study-four-literary-math.html",
+    " M study-four-primary-arabic.html",
+    " M study-four-primary-english.html",
+    " M study-four-primary-islamic.html",
+    " M study-four-primary-math.html",
+    " M study-four-primary-science.html",
+    " M study-four-primary-social.html",
+    " M study-four-scientific-arabic.html",
+    " M study-four-scientific-biology.html",
+    " M study-four-scientific-chemistry.html",
+    " M study-four-scientific-computer.html",
+    " M study-four-scientific-english.html",
+    " M study-four-scientific-islamic.html",
+    " M study-four-scientific-math.html",
+    " M study-four-scientific-physics.html",
+    " M study-library-privacy.html",
+    " M study-library-promo.html",
+    " M study-one-middle-arabic.html",
+    " M study-one-middle-biology.html",
+    " M study-one-middle-chemistry.html",
+    " M study-one-middle-computer.html",
+    " M study-one-middle-english.html",
+    " M study-one-middle-islamic.html",
+    " M study-one-middle-math.html",
+    " M study-one-middle-physics.html",
+    " M study-one-middle-social.html",
+    " M study-six-literary-arabic.html",
+    " M study-six-literary-economics.html",
+    " M study-six-literary-english.html",
+    " M study-six-literary-geography.html",
+    " M study-six-literary-history.html",
+    " M study-six-literary-islamic.html",
+    " M study-six-literary-math.html",
+    " M study-six-primary-arabic.html",
+    " M study-six-primary-english.html",
+    " M study-six-primary-islamic.html",
+    " M study-six-primary-math.html",
+    " M study-six-primary-science.html",
+    " M study-six-primary-social.html",
+    " M study-six-scientific-arabic.html",
+    " M study-six-scientific-biology.html",
+    " M study-six-scientific-chemistry.html",
+    " M study-six-scientific-english.html",
+    " M study-six-scientific-islamic.html",
+    " M study-six-scientific-math.html",
+    " M study-six-scientific-physics.html",
+    " M study-three-middle-arabic.html",
+    " M study-three-middle-biology.html",
+    " M study-three-middle-chemistry.html",
+    " M study-three-middle-computer.html",
+    " M study-three-middle-english.html",
+    " M study-three-middle-islamic.html",
+    " M study-three-middle-math.html",
+    " M study-three-middle-physics.html",
+    " M study-three-middle-social.html",
+    " M study-two-middle-arabic.html",
+    " M study-two-middle-biology.html",
+    " M study-two-middle-chemistry.html",
+    " M study-two-middle-computer.html",
+    " M study-two-middle-english.html",
+    " M study-two-middle-ethics-lesson-01.html",
+    " M study-two-middle-ethics-lesson-02.html",
+    " M study-two-middle-ethics-lesson-03.html",
+    " M study-two-middle-ethics-lesson-04.html",
+    " M study-two-middle-ethics-lesson-05.html",
+    " M study-two-middle-ethics-lesson-06.html",
+    " M study-two-middle-ethics-lesson-07.html",
+    " M study-two-middle-ethics-lesson-08.html",
+    " M study-two-middle-ethics-lesson-09.html",
+    " M study-two-middle-ethics-lesson-10.html",
+    " M study-two-middle-ethics-lesson-11.html",
+    " M study-two-middle-ethics-lesson-12.html",
+    " M study-two-middle-ethics-lesson-13.html",
+    " M study-two-middle-ethics-lesson-14.html",
+    " M study-two-middle-ethics-lesson-15.html",
+    " M study-two-middle-ethics-lesson-16.html",
+    " M study-two-middle-ethics-lesson-17.html",
+    " M study-two-middle-ethics-lesson-18.html",
+    " M study-two-middle-ethics-lesson-19.html",
+    " M study-two-middle-ethics-lesson-20.html",
+    " M study-two-middle-ethics.html",
+    " M study-two-middle-islamic.html",
+    " M study-two-middle-math.html",
+    " M study-two-middle-physics.html",
+    " M study-two-middle-social.html",
+    " M teachers.html",
+    " M video-all-grades.html",
+    " M video-grade-five-literary.html",
+    " M video-grade-five-primary.html",
+    " M video-grade-five-scientific.html",
+    " M video-grade-four-literary.html",
+    " M video-grade-four-primary.html",
+    " M video-grade-four-scientific.html",
+    " M video-grade-one-middle.html",
+    " M video-grade-one-primary.html",
+    " M video-grade-six-literary.html",
+    " M video-grade-six-primary.html",
+    " M video-grade-six-scientific.html",
+    " M video-grade-three-middle.html",
+    " M video-grade-three-primary.html",
+    " M video-grade-two-middle.html",
+    " M video-grade-two-primary.html",
+    " M video-lesson-five-literary-extra-06.html",
+    " M video-lesson-five-primary-08.html",
+    " M video-lesson-five-scientific-extra-09.html",
+    " M video-lesson-four-literary-extra-04.html",
+    " M video-lesson-four-literary-extra-05.html",
+    " M video-lesson-four-primary-05.html",
+    " M video-lesson-four-primary-06.html",
+    " M video-lesson-four-primary-07.html",
+    " M video-lesson-four-scientific-extra-08.html",
+    " M video-lesson-four-scientific-extra-10.html",
+    " M video-lesson-one-middle-11.html",
+    " M video-lesson-one-primary-01.html",
+    " M video-lesson-six-literary-extra-07.html",
+    " M video-lesson-six-primary-09.html",
+    " M video-lesson-six-primary-10.html",
+    " M video-lesson-six-scientific-12.html",
+    " M video-lesson-six-scientific-13.html",
+    " M video-lesson-six-scientific-14.html",
+    " M video-lesson-three-middle-extra-03.html",
+    " M video-lesson-three-primary-03.html",
+    " M video-lesson-three-primary-04.html",
+    " M video-lesson-two-middle-extra-01.html",
+    " M video-lesson-two-middle-extra-02.html",
+    " M video-lesson-two-primary-02.html",
+    " M video-library.html",
+    " M youtube.html",
+    "?? site-services.html"
+  ],
+  "notes": [
+    "تم فحص الملفات والروابط المحلية وعناوينها ووسومها؛ اختبار 24 حالة عرض Chromium على 8 صفحات بثلاثة قياسات مع حظر الطلبات الخارجية؛ تحميل بيانات تعريف 4 فيديوهات بنجاح. لا يعني هذا تشغيل الفيديوهات كاملة أو اختبار كل وظائف الخدمات الخارجية.",
+    "لم تُختبر 2053 إشارة خارجية؛ الأعداد تشمل تكرار الروابط، ولا تدل على وجود أعطال.",
+    "حُفظت أكواد AdSense والتحقق في الصفحات الأصلية دون فروق في الفحص؛ لم يُضف كود إعلاني جديد.",
+    "البطاقات المخفية قابلة للاسترجاع؛ الصفحات التفصيلية المباشرة ما زالت عامة. يجب معالجة أي مخالفة حقيقية لا إخفاؤها مؤقتاً للتحايل على المراجعة.",
+    "يحتاج المالك إلى تأكيد البريد وسياسة البيانات وإعدادات الإعلانات للمحتوى الموجّه للأطفال. robots.txt داخل المشروع سليم لكن Google يقرأ ملف جذر النطاق.",
+    "لم يُنشر الفرع الرئيسي ولم يُرسل طلب مراجعة جديد."
+  ],
+  "followup_fixes": {
+    "logo_alt_fixed": 14,
+    "fragment_fixed": "site-services.html#minhaji → index.html#minhaji",
+    "home_footer_contact": true,
+    "privacy_reset_restored": true,
+    "initial_catalog_count": true
+  },
+  "final_static_audit": {
+    "html_total": 555,
+    "public_content_html": 553,
+    "missing_local": [],
+    "missing_fragments": [],
+    "missing_alt": [],
+    "empty_alt": [],
+    "duplicate_ids": [],
+    "missing_meta": [],
+    "duplicate_titles": {},
+    "duplicate_descriptions": {},
+    "legal_missing": [],
+    "protected_code_differences": [],
+    "sitemap_url_count": 547,
+    "sitemap_missing_or_invalid": [],
+    "sitemap_duplicate_urls": [],
+    "local_mp4": [
+      [
+        "site-services.html",
+        "media/taha-pro-study-library-promo.mp4",
+        true
+      ],
+      [
+        "site-services.html",
+        "media/taha-android-v2-official-ad.mp4",
+        true
+      ],
+      [
+        "site-services.html",
+        "media/apps-guide.mp4",
+        true
+      ],
+      [
+        "site-services.html",
+        "media/study-guide.mp4",
+        true
+      ],
+      [
+        "study-library-promo.html",
+        "media/taha-pro-study-library-promo.mp4",
+        true
+      ]
+    ],
+    "external_references_not_tested": 2053
+  },
+  "browser_test": {
+    "external_requests_blocked": true,
+    "cases": [
+      {
+        "file": "index.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "طه أندرويد | Taha Android",
+        "hiddenVisible": 0,
+        "legal": true,
+        "hiddenAfterSearch": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "contact.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "اتصل بنا",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "about.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "من نحن",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "privacy.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "سياسة الخصوصية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "site-services.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "خدمات طه أندرويد وأخبار الموقع",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "grade-six.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "شروحات الصف السادس الابتدائي",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "library.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "📖 المكتبة الدراسية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "books/01-arabic-078.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "كتاب القراءة الأول الابتدائي 2027",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "index.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "طه أندرويد | Taha Android",
+        "hiddenVisible": 0,
+        "legal": true,
+        "hiddenAfterSearch": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "contact.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "اتصل بنا",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "about.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "من نحن",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "privacy.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "سياسة الخصوصية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "site-services.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "خدمات طه أندرويد وأخبار الموقع",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": [
+          {
+            "src": "media/taha-pro-study-library-promo.mp4",
+            "ready": 1,
+            "duration": 33.77,
+            "error": null
+          },
+          {
+            "src": "media/taha-android-v2-official-ad.mp4",
+            "ready": 1,
+            "duration": 35,
+            "error": null
+          },
+          {
+            "src": "media/apps-guide.mp4",
+            "ready": 1,
+            "duration": 20,
+            "error": null
+          },
+          {
+            "src": "media/study-guide.mp4",
+            "ready": 1,
+            "duration": 20,
+            "error": null
+          }
+        ]
+      },
+      {
+        "file": "grade-six.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "شروحات الصف السادس الابتدائي",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "library.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "📖 المكتبة الدراسية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "books/01-arabic-078.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "كتاب القراءة الأول الابتدائي 2027",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "index.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "طه أندرويد | Taha Android",
+        "hiddenVisible": 0,
+        "legal": true,
+        "hiddenAfterSearch": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "contact.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "اتصل بنا",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "about.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "من نحن",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "privacy.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "سياسة الخصوصية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "site-services.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "خدمات طه أندرويد وأخبار الموقع",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "grade-six.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "شروحات الصف السادس الابتدائي",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "library.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "📖 المكتبة الدراسية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "books/01-arabic-078.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "كتاب القراءة الأول الابتدائي 2027",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      }
+    ]
+  },
+  "final_changes": {
+    "base_commit": "eb788b5fffc2632e56d14a7d68b0c6cdbb55cbd7",
+    "branch": "adsense-review-2026-11-28",
+    "added": [
+      {
+        "file": ".github/adsense-review-report.json",
+        "change": "نتائج التحقق الآلي والقائمة الدقيقة للملفات."
+      },
+      {
+        "file": ".github/adsense-review-report.md",
+        "change": "تقرير عربي مفصل وقائمة الملفات للمراجعة."
+      },
+      {
+        "file": "contact.html",
+        "change": "صفحة التواصل المرفقة؛ بريد التواصل المنشور في الموقع."
+      },
+      {
+        "file": "legal.css",
+        "change": "تنسيق الصفحات الثلاث، وضبط التفاف البريد على الشاشات الصغيرة."
+      },
+      {
+        "file": "site-services.html",
+        "change": "صفحة داخلية للأخبار والخدمات والبوتات والفيديوهات والدليل؛ خمسة روابط أخبار مكررة أزيلت، بطاقة التمويل مخفية."
+      }
+    ],
+    "modified": [
+      {
+        "file": "about.html",
+        "change": "استبدال بملف من نحن المرفق."
+      },
+      {
+        "file": "admin.html",
+        "change": "وصف بديل للشعار فقط؛ وظائف الإدارة لم تتغير."
+      },
+      {
+        "file": "ads.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "book.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "books-index.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "books/01-arabic-078.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-arabic-152.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-arabic-184.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-arabic-187.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-arabic-188.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-arabic-189.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-english-074.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-english-151.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-ethics-150.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-islamic-080.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-math-075.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-math-076.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-science-077.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/01-science-149.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-arabic-094.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-english-003.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-english-093.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-ethics-091.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-islamic-071.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-math-001.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-math-090.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-science-089.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/02-science-092.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-arabic-069.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-english-066.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-english-097.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-islamic-098.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-math-070.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-math-096.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-science-005.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-science-064.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/03-science-095.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-arabic-002.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-arabic-068.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-english-100.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-english-103.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-islamic-105.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-math-065.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-math-104.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-science-099.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-science-102.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/04-social-101.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-arabic-067.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-arabic-073.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-english-155.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-english-156.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-islamic-153.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-math-063.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-math-072.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-science-019.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-science-083.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/05-social-154.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-arabic-018.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-arabic-020.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-arabic-085.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-english-004.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-english-157.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-islamic-034.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-math-017.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-math-041.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-math-081.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-science-016.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-science-053.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-science-084.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-science-181.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-social-021.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/06-social-182.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-arabic-030.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-arabic-033.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-biology-037.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-chemistry-039.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-computer-026.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-english-008.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-english-028.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-ethics-025.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-french-015.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-french-158.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-islamic-023.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-math-050.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-math-051.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-math-159.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-physics-045.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/07-social-024.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-arabic-035.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-arabic-107.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-biology-054.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-chemistry-112.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-computer-110.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-english-106.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-english-115.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-ethics-109.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-french-108.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-french-160.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-islamic-052.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-math-114.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-physics-111.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/08-social-113.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-arabic-046.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-arabic-047.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-arabic-086.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-arabic-183.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-biology-161.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-chemistry-062.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-english-006.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-english-162.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-french-087.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-french-163.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-islamic-038.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-islamic-088.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-math-059.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-math-082.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-physics-029.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/09-social-027.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-arabic-118.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-arabic-121.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-baath-009.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-biology-122.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-chemistry-165.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-computer-119.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-english-058.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-english-117.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-french-036.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-islamic-164.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-kurdish-012.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-math-116.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-math-185.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-math-190.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/10-physics-120.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-arabic-032.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-arabic-048.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-biology-167.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-chemistry-168.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-computer-013.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-earth-171.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-english-169.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-english-170.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-french-011.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-islamic-166.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-kurdish-010.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-math-014.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/11-physics-022.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-arabic-040.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-arabic-043.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-biology-175.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-chemistry-172.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-english-057.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-english-176.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-french-060.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-islamic-174.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-math-061.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-other-007.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/12-physics-173.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-arabic-124.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-arabic-132.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-baath-126.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-computer-129.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-english-125.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-english-131.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-french-128.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-geo-177.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-history-130.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-islamic-133.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-kurdish-127.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-math-123.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-math-186.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-math-191.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/13-sociology-079.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-arabic-135.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-arabic-141.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-computer-138.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-economics-139.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-english-134.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-english-140.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-french-136.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-geo-055.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-history-044.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-islamic-178.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-kurdish-137.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-math-031.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/14-philosophy-049.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-arabic-142.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-arabic-147.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-economics-144.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-english-143.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-english-146.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-english-179.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-english-180.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-geo-145.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-history-056.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-islamic-148.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "books/15-math-042.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى المرجع محفوظ."
+      },
+      {
+        "file": "chemistry-third-middle-atomic-models.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "chemistry-third-middle-bohr-model.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "copyright.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "curriculum-index.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "download-plus-pro.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "education-news.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "english-second-middle-unit-two-review.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "fifth-preparatory-exams.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "fourth-preparatory-exams.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-fifth-literary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-fifth-scientific.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-first-middle.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-five.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-four.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-fourth-literary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-fourth-scientific.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-one-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-one-ethics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-one-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-one-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-one-reading.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-one-science.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-one.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-second-middle.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-six-videos.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-six.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-sixth-literary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-sixth-scientific.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-third-middle.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-11.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-12.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-13.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-14.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-15.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english-lesson-16.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-11.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics-lesson-12.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-ethics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-11.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic-lesson-12.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-11.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-12.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-13.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-14.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-15.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-16.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-17.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-18.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-19.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-20.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-21.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-22.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-23.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-24.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-25.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading-lesson-26.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-reading.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-11.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-12.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-13.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-14.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-15.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-16.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-17.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-18.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-19.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-20.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science-lesson-21.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three-science.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-three.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-two-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-two-ethics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-two-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-two-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-two-reading.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-two-science.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "grade-two.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "index.html",
+        "change": "اختصار الرئيسية، إبقاء الأقسام الأساسية وإخفاء ثلاث بطاقات؛ روابط الأقسام الجديدة، فوتر، حواجز تشغيل JavaScript عند غياب الأقسام."
+      },
+      {
+        "file": "iraq-past-ministry-exams.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-fifth-scientific-functions.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-first-middle-integers.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-first-primary-addition.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-fourth-literary-subject.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-fourth-primary-nominal-sentence.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-second-middle-equations.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-second-primary-subtraction.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-sixth-literary-inna.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-sixth-primary-percentages.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-sixth-scientific-derivatives.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lesson-third-middle-difference-squares.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lessons-extra.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lessons-more.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "lessons.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "library-3d.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "library-classic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "library.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-fifth-primary-fractions.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-five-methods.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-fourth-scientific-chapter-one.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-sixth-scientific-complex.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-sixth-scientific-conics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-sixth-scientific-differential-equations.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-sixth-scientific-differentiation.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-sixth-scientific-integration.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-sixth-scientific-solid-geometry.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "math-third-primary-three-factors.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "mlazim/01-english-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/01-english-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/02-math-33.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/03-science-34.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/04-math-21.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/05-arabic-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/05-science-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/05-social-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/05-social-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/06-arabic-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/06-arabic-27.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/06-islamic-28.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/06-social-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/06-social-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/06-social-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/06-social-11.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/06-social-12.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/07-other-13.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/08-other-14.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/09-math-22.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/10-math-23.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/11-math-24.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-biology-15.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-biology-16.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-biology-17.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-biology-18.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-biology-29.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-biology-31.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-biology-35.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-english-30.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/12-other-32.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/13-math-25.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/14-geo-26.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/15-arabic-19.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "mlazim/15-islamic-20.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتعديلات عنوان/وصف أو alt أو روابط عند الحاجة؛ محتوى الملزمة محفوظ."
+      },
+      {
+        "file": "notes-index.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "privacy.html",
+        "change": "استبدال بالملف المرفق مع الحفاظ على خيار سحب موافقة القياس وإيضاح الإحصائيات والإعلانات وسياسة التطبيق."
+      },
+      {
+        "file": "science-sixth-primary-introduction.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "site-paths.js",
+        "change": "إعادة توجيه رابط قسم البوتات إلى صفحته الداخلية."
+      },
+      {
+        "file": "site.js",
+        "change": "منع ظهور البطاقات المخفية عند الفلترة والبحث، ضبط العدد الأولي، حماية رابط دليل التثبيت."
+      },
+      {
+        "file": "sitemap.xml",
+        "change": "إضافة صفحتي التواصل والخدمات إلى خريطة الموقع، مع الحفاظ على بيانات الفيديو السابقة."
+      },
+      {
+        "file": "sixth-scientific-notes.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-app-privacy.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-literary-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-literary-computer.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-literary-economics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-literary-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-literary-geography.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-literary-history.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-literary-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-literary-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-primary-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-primary-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-primary-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-primary-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-primary-science.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-primary-social.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-scientific-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-scientific-biology.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-scientific-chemistry.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-scientific-computer.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-scientific-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-scientific-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-scientific-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-five-scientific-physics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-literary-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-literary-computer.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-literary-economics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-literary-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-literary-geography.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-literary-history.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-literary-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-literary-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-primary-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-primary-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-primary-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-primary-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-primary-science.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-primary-social.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-scientific-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-scientific-biology.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-scientific-chemistry.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-scientific-computer.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-scientific-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-scientific-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-scientific-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-four-scientific-physics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-library-privacy.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-library-promo.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-biology.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-chemistry.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-computer.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-physics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-one-middle-social.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-literary-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-literary-economics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-literary-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-literary-geography.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-literary-history.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-literary-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-literary-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-primary-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-primary-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-primary-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-primary-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-primary-science.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-primary-social.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-scientific-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-scientific-biology.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-scientific-chemistry.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-scientific-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-scientific-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-scientific-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-six-scientific-physics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-biology.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-chemistry.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-computer.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-physics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-three-middle-social.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-arabic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-biology.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-chemistry.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-computer.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-english.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-11.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-12.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-13.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-14.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-15.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-16.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-17.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-18.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-19.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics-lesson-20.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-ethics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-islamic.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-math.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-physics.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "study-two-middle-social.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "teachers.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-all-grades.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-five-literary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-five-primary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-five-scientific.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-four-literary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-four-primary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-four-scientific.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-one-middle.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-one-primary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-six-literary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-six-primary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-six-scientific.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-three-middle.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-three-primary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-two-middle.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-grade-two-primary.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-five-literary-extra-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-five-primary-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-five-scientific-extra-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-four-literary-extra-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-four-literary-extra-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-four-primary-05.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-four-primary-06.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-four-primary-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-four-scientific-extra-08.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-four-scientific-extra-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-one-middle-11.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-one-primary-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-six-literary-extra-07.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-six-primary-09.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-six-primary-10.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-six-scientific-12.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-six-scientific-13.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-six-scientific-14.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-three-middle-extra-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-three-primary-03.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-three-primary-04.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-two-middle-extra-01.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-two-middle-extra-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-lesson-two-primary-02.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "video-library.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      },
+      {
+        "file": "youtube.html",
+        "change": "تنقل الصفحات القانونية وتنسيق مرن، وتحسينات عنوان/وصف أو alt أو روابط حسب الحاجة؛ نصوص الدروس محفوظة."
+      }
+    ],
+    "deleted": [],
+    "unchanged_robots": "robots.txt"
+  }
+}
