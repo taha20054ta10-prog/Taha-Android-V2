@@ -1,4 +1,4 @@
-name: Prepare AdSense review branch
+name: Final review audit
 on:
   push:
     branches:
@@ -6,20 +6,30 @@ on:
 permissions:
   contents: write
 jobs:
-  prepare:
-    if: github.event.head_commit.message == 'Prepare review inputs and one-time update'
+  audit:
+    if: github.event.head_commit.message == 'Run final static and browser review'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Apply and verify changes
-        run: python .github/adsense-review-apply.py
-      - name: Commit review-only changes
+      - run: python .github/adsense-review-audit.py
+      - name: Browser smoke test
+        continue-on-error: true
+        run: |
+          npm install --prefix /tmp/taha-review-node playwright
+          /tmp/taha-review-node/node_modules/.bin/playwright install chromium
+          mkdir -p /tmp/taha-review-web
+          ln -s "$GITHUB_WORKSPACE" /tmp/taha-review-web/Taha-Android-V2
+          python -m http.server 8765 --bind 127.0.0.1 --directory /tmp/taha-review-web >/tmp/taha-review-server.log 2>&1 &
+          node .github/adsense-review-browser.cjs
+      - name: Save final audit
         run: |
           git config user.name "Taha AdSense review"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add --all
-          git commit -m "Apply AdSense review changes and static audit"
+          git add ADSENSE-REVIEW-REPORT.json
+          git commit -m "Record final static and browser audit"
           git push origin HEAD:adsense-review-2026-11-28
