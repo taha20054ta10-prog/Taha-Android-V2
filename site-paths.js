@@ -45,7 +45,7 @@
   link('✏️ الشروحات والأسئلة','lessons.html');
   link('🎬 '+(current >= 0 ? 'فيديوهات هذا الصف':'فيديوهات كل الصفوف'),current >= 0 ? 'video-grade-'+grades[current][2]+'.html' : 'video-all-grades.html');
   link('📱 التطبيقات','./#apps');
-  link('🤖 البوتات','./#bots');
+  link('🤖 البوتات','site-services.html#bots');
   if (current >= 0) {
     const adjacent = document.createElement('div');
     adjacent.className='taha-adjacent-grades';

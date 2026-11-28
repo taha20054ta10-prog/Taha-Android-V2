@@ -20,7 +20,7 @@ function updateCatalog() {
   const query = normalized(search.value);
   let visible = 0;
   items.forEach((item, index) => {
-    const matchesStatus = filter.value === 'all' || item.dataset.status === filter.value;
+    const matchesStatus = !item.hasAttribute('data-review-hidden') && (filter.value === 'all' || item.dataset.status === filter.value);
     item.hidden = !matchesStatus || !searchable[index].includes(query);
     if (!item.hidden) visible++;
   });
