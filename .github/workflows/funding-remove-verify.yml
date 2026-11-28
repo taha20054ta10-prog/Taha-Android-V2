@@ -1,0 +1,37 @@
+name: Remove funding references and verify published pages
+on:
+  push:
+    branches: [verify-remove-funding-20261128]
+permissions:
+  contents: write
+jobs:
+  apply-and-verify:
+    if: github.event.head_commit.message == 'Run scoped funding removal and live verification'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Modify only funding references from approved main
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "9eb6fea1fa54f25ab865508b144d0e774c5e0ba3"
+          git worktree add --detach /tmp/funding-site "9eb6fea1fa54f25ab865508b144d0e774c5e0ba3"
+          cd /tmp/funding-site
+          python "$GITHUB_WORKSPACE/.github/funding-remove.py"
+          git diff --check
+          git diff --stat
+          git diff --name-only
+          python tests/site_integrity.py
+          git config user.name "Taha site maintenance"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html site-services.html youtube.html
+          git commit -m "Remove Funding Empire references from public pages"
+          git push origin HEAD:refs/heads/main
+          echo "COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Verify public pages in fresh Chromium with cache disabled
+        run: |
+          npm install --prefix /tmp/funding-check playwright
+          /tmp/funding-check/node_modules/.bin/playwright install chromium
+          node .github/funding-live.cjs
