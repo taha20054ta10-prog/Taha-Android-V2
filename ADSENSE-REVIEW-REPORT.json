@@ -54,70 +54,8 @@
     "videos"
   ],
   "missing_local": [],
-  "missing_fragments": [
-    [
-      "site-services.html",
-      "#minhaji"
-    ]
-  ],
-  "empty_alt": [
-    [
-      "fifth-preparatory-exams.html",
-      "icon.png"
-    ],
-    [
-      "download-plus-pro.html",
-      "icon.png"
-    ],
-    [
-      "iraq-past-ministry-exams.html",
-      "icon.png"
-    ],
-    [
-      "index.html",
-      "icon.png"
-    ],
-    [
-      "index.html",
-      "icon.png"
-    ],
-    [
-      "ads.html",
-      "icon.png"
-    ],
-    [
-      "fourth-preparatory-exams.html",
-      "icon.png"
-    ],
-    [
-      "admin.html",
-      "icon.png"
-    ],
-    [
-      "education-news.html",
-      "icon.png"
-    ],
-    [
-      "book.html",
-      "icon.png"
-    ],
-    [
-      "library-classic.html",
-      "icon.png"
-    ],
-    [
-      "library-classic.html",
-      "icon.png"
-    ],
-    [
-      "site-services.html",
-      "icon.png"
-    ],
-    [
-      "site-services.html",
-      "icon.png"
-    ]
-  ],
+  "missing_fragments": [],
+  "empty_alt": [],
   "duplicate_ids": [],
   "local_mp4": [
     [
@@ -706,6 +644,14 @@
     "Static audit; external sites, JS-created links, browser playback and responsive layouts not live-tested.",
     "No AdSense or verification tags removed from existing pages.",
     "Hidden cards can be restored; direct detail pages remain accessible.",
-    "Confirm privacy language, child-directed ad settings and root-domain robots with site owner."
-  ]
+    "Confirm privacy language, child-directed ad settings and root-domain robots with site owner.",
+    "Follow-up corrections verified in the source; original automated report was amended. Full final audit is pending separately."
+  ],
+  "followup_fixes": {
+    "logo_alt_fixed": 14,
+    "fragment_fixed": "site-services.html#minhaji → index.html#minhaji",
+    "home_footer_contact": true,
+    "privacy_reset_restored": true,
+    "initial_catalog_count": true
+  }
 }

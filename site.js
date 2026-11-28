@@ -29,6 +29,7 @@ function updateCatalog() {
 }
 
 tools.hidden = false;
+updateCatalog();
 search.addEventListener('input', updateCatalog);
 filter.addEventListener('change', updateCatalog);
 document.querySelector('#reset-catalog').addEventListener('click', () => {
@@ -39,7 +40,7 @@ document.querySelector('#reset-catalog').addEventListener('click', () => {
 });
 
 function openLinkedGuide() {
-  if (location.hash === '#install-guide') document.querySelector('#install-guide').open = true;
+  if (location.hash === '#install-guide') { const guide = document.querySelector('#install-guide'); if (guide) guide.open = true; }
 }
 window.addEventListener('hashchange', openLinkedGuide);
 openLinkedGuide();
