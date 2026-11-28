@@ -644,8 +644,7 @@
     "Static audit; external sites, JS-created links, browser playback and responsive layouts not live-tested.",
     "No AdSense or verification tags removed from existing pages.",
     "Hidden cards can be restored; direct detail pages remain accessible.",
-    "Confirm privacy language, child-directed ad settings and root-domain robots with site owner.",
-    "Follow-up corrections verified in the source; original automated report was amended. Full final audit is pending separately."
+    "Confirm privacy language, child-directed ad settings and root-domain robots with site owner."
   ],
   "followup_fixes": {
     "logo_alt_fixed": 14,
@@ -653,5 +652,443 @@
     "home_footer_contact": true,
     "privacy_reset_restored": true,
     "initial_catalog_count": true
+  },
+  "final_static_audit": {
+    "html_total": 555,
+    "public_content_html": 553,
+    "missing_local": [],
+    "missing_fragments": [],
+    "missing_alt": [],
+    "empty_alt": [],
+    "duplicate_ids": [],
+    "missing_meta": [],
+    "duplicate_titles": {},
+    "duplicate_descriptions": {},
+    "legal_missing": [],
+    "protected_code_differences": [],
+    "sitemap_url_count": 547,
+    "sitemap_missing_or_invalid": [],
+    "sitemap_duplicate_urls": [],
+    "local_mp4": [
+      [
+        "site-services.html",
+        "media/taha-pro-study-library-promo.mp4",
+        true
+      ],
+      [
+        "site-services.html",
+        "media/taha-android-v2-official-ad.mp4",
+        true
+      ],
+      [
+        "site-services.html",
+        "media/apps-guide.mp4",
+        true
+      ],
+      [
+        "site-services.html",
+        "media/study-guide.mp4",
+        true
+      ],
+      [
+        "study-library-promo.html",
+        "media/taha-pro-study-library-promo.mp4",
+        true
+      ]
+    ],
+    "external_references_not_tested": 2053
+  },
+  "browser_test": {
+    "external_requests_blocked": true,
+    "cases": [
+      {
+        "file": "index.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "طه أندرويد | Taha Android",
+        "hiddenVisible": 0,
+        "legal": true,
+        "hiddenAfterSearch": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "contact.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "اتصل بنا",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "about.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "من نحن",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "privacy.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "سياسة الخصوصية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "site-services.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "خدمات طه أندرويد وأخبار الموقع",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "grade-six.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "شروحات الصف السادس الابتدائي",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "library.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "📖 المكتبة الدراسية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "books/01-arabic-078.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "status": 200,
+        "width": 360,
+        "scrollWidth": 360,
+        "h1": "كتاب القراءة الأول الابتدائي 2027",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "index.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "طه أندرويد | Taha Android",
+        "hiddenVisible": 0,
+        "legal": true,
+        "hiddenAfterSearch": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "contact.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "اتصل بنا",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "about.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "من نحن",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "privacy.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "سياسة الخصوصية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "site-services.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "خدمات طه أندرويد وأخبار الموقع",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": [
+          {
+            "src": "media/taha-pro-study-library-promo.mp4",
+            "ready": 1,
+            "duration": 33.77,
+            "error": null
+          },
+          {
+            "src": "media/taha-android-v2-official-ad.mp4",
+            "ready": 1,
+            "duration": 35,
+            "error": null
+          },
+          {
+            "src": "media/apps-guide.mp4",
+            "ready": 1,
+            "duration": 20,
+            "error": null
+          },
+          {
+            "src": "media/study-guide.mp4",
+            "ready": 1,
+            "duration": 20,
+            "error": null
+          }
+        ]
+      },
+      {
+        "file": "grade-six.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "شروحات الصف السادس الابتدائي",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "library.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "📖 المكتبة الدراسية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "books/01-arabic-078.html",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "width": 390,
+        "scrollWidth": 390,
+        "h1": "كتاب القراءة الأول الابتدائي 2027",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "index.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "طه أندرويد | Taha Android",
+        "hiddenVisible": 0,
+        "legal": true,
+        "hiddenAfterSearch": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "contact.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "اتصل بنا",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "about.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "من نحن",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "privacy.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "سياسة الخصوصية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "site-services.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "خدمات طه أندرويد وأخبار الموقع",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "grade-six.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "شروحات الصف السادس الابتدائي",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "library.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "📖 المكتبة الدراسية",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      },
+      {
+        "file": "books/01-arabic-078.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "status": 200,
+        "width": 1280,
+        "scrollWidth": 1280,
+        "h1": "كتاب القراءة الأول الابتدائي 2027",
+        "hiddenVisible": 0,
+        "legal": true,
+        "pageErrors": [],
+        "media": []
+      }
+    ]
   }
 }
