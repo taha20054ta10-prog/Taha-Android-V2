@@ -34,9 +34,9 @@ errors=[]
 idx=Index()
 idx.feed((root/"index.html").read_text(encoding="utf-8"))
 if idx.h1s!=1:errors.append(f"Home should have one primary heading, found {idx.h1s}")
-for anchor in ("home","school","apps","bots","videos","articles"):
+for anchor in ("home","school","apps"):
     if anchor not in idx.ids:errors.append(f"Missing homepage section #{anchor}")
-for url in ("library.html","lessons.html","video-all-grades.html","curriculum-index.html"):
+for url in ("library.html","lessons.html","video-all-grades.html","curriculum-index.html","study-practice.html","site-services.html#bots","site-services.html#videos","site-services.html#articles"):
     if url not in idx.links:errors.append(f"Missing homepage path to {url}")
 for file in grade_files:
     if file not in idx.links:errors.append(f"Grade not linked from home: {file}")
@@ -49,7 +49,12 @@ for path in grade_files+video_files+[
         errors.append(f"Missing cross-section navigation: {path}")
 for source in ("portal-home.css","site-paths.js"):
     if not (root/source).is_file():errors.append(f"Missing asset {source}")
-sitemap=(root/"sitemap.xml").read_text(encoding="utf-8")
+services=Index()
+services.feed((root/"site-services.html").read_text(encoding="utf-8"))
+for anchor in ("bots", "videos", "articles"):
+    if anchor not in services.ids:
+        errors.append(f"Missing services section #{anchor}")
+sitemap=(root/"sitemap-education.xml").read_text(encoding="utf-8")
 for path in grade_files:
     if ("/"+path+"</loc>") not in sitemap:errors.append(f"Grade missing from sitemap: {path}")
 if errors:

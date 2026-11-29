@@ -22,3 +22,5 @@ The importer skips unapproved entries; validates PDF header, trailer, 50 MiB siz
 - Additional examination archives: https://qus.haltaelam.com/ and https://iraqiteacher.com/exams.
 
 Do not mark these discovery pages as imported PDFs. For each item, verify exact grade, subject, year, file URL, accessibility and redistribution license; preserve source attribution. Do not set `approved_for_rehosting` to true without authorization. Existing importer uploads only approved entries.
+
+For the public 3D reader, set `approvedForEmbedding: true` and record `embeddingPermissionSource` in the catalog only after the publisher authorizes in-site previews. A reachable PDF link or a public Drive preview is not evidence of permission. Catalog items remain accessible at their source while permission is unconfirmed.

@@ -1,8 +1,10 @@
+@font-face{font-family:TahaArabic;src:url(arabic-regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:TahaArabic;src:url(arabic-bold.woff) format("woff");font-weight:700 800;font-display:swap}
 :root{--bg:#0b141c;--panel:#122230;--line:#223648;--text:#e8eef3;--muted:#9fb2c2;--accent:#3fc1a5;--accent-ink:#06231d}
 @media (prefers-color-scheme:light){:root{--bg:#f4f7f9;--panel:#fff;--line:#d9e2e9;--text:#14212b;--muted:#51636f;--accent:#0f8a73;--accent-ink:#fff}}
 *{box-sizing:border-box}
 html{color-scheme:dark light}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.9 "Tajawal","Segoe UI",Tahoma,system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.9 "TahaArabic","Segoe UI",Tahoma,system-ui,sans-serif}
 a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--panel)}

@@ -15,10 +15,13 @@ class PageParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.attrs_found = []
         self.robots = ""
+        self.canonical = ""
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "meta" and attrs.get("name", "").lower() == "robots":
             self.robots = attrs.get("content", "")
+        if tag == "link" and attrs.get("rel") == "canonical":
+            self.canonical = attrs.get("href", "")
         for attr in ("href", "src"):
             if attrs.get(attr):
                 self.attrs_found.append((tag, attr, attrs[attr]))
@@ -43,7 +46,7 @@ def local_target(value, page):
         return target / 'index.html'
     return target
 
-INDEXED = set()
+INDEXED = {}
 PAGES = sorted(ROOT.rglob("*.html"))
 for path in PAGES:
     # Only public site pages (not generated cache/third-party templates).
@@ -56,14 +59,28 @@ for path in PAGES:
         ISSUES.append(f"{path.relative_to(ROOT)}: invalid UTF-8")
         continue
     if "noindex" not in parser.robots.lower():
-        INDEXED.add(path.relative_to(ROOT).as_posix())
+        INDEXED[path.relative_to(ROOT).as_posix()] = parser.canonical
     for tag, attr, value in parser.attrs_found:
         target = local_target(value, path)
         if target is not None and (not target.is_relative_to(ROOT) or not target.is_file()):
             ISSUES.append(f"{path.relative_to(ROOT)}: missing {attr}={value}")
-sitemap = ET.parse(ROOT / "sitemap.xml")
+namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+sitemap = ET.parse(ROOT / "sitemap.xml").getroot()
 urls = []
-for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc"):
+map_pages = []
+seen_maps = set()
+for node in sitemap.findall(f"{namespace}sitemap/{namespace}loc"):
+    map_url = node.text
+    map_path = local_target(map_url, ROOT / "sitemap.xml")
+    if not map_path or not map_path.is_file() or map_path.suffix != ".xml" or map_url in seen_maps:
+        ISSUES.append(f"Invalid or repeated child sitemap: {map_url}")
+        continue
+    seen_maps.add(map_url)
+    child = ET.parse(map_path).getroot()
+    if child.tag != f"{namespace}urlset":
+        ISSUES.append(f"Child sitemap must contain a urlset: {map_url}")
+    map_pages.extend(child.findall(f"{namespace}url/{namespace}loc"))
+for node in map_pages:
     link = (node.text or "").strip()
     parsed = urlsplit(link)
     if parsed.scheme != "https" or parsed.netloc != "taha20054ta10-prog.github.io" or not parsed.path.startswith(SITE_PATH):
@@ -75,9 +92,11 @@ for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc
         ISSUES.append(f"Sitemap points to absent file: {name}")
     if name.endswith(".html") and name not in INDEXED:
         ISSUES.append(f"Sitemap includes a noindex page: {name}")
+    if INDEXED.get(name) and INDEXED[name] != link:
+        ISSUES.append(f"Sitemap URL differs from canonical: {link}")
 if len(urls) != len(set(urls)):
     ISSUES.append("Duplicate sitemap entries")
-for required in ["ads.html", "library.html", "video-all-grades.html"]:
+for required in ["ads.html", "library.html", "video-all-grades.html", "about.html", "contact.html", "privacy.html", "copyright.html", "study-practice.html"]:
     if required not in urls:
         ISSUES.append(f"Public page missing from sitemap: {required}")
 if ISSUES:

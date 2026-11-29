@@ -40,11 +40,17 @@ def validate(entries):
             if key in seen:
                 raise ValueError(f"Duplicate active link within a grade and section: {key}")
             seen.add(key)
-    sitemap = ElementTree.parse(ROOT / "sitemap.xml")
-    for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc"):
-        path = urlsplit(node.text).path.removeprefix("/Taha-Android-V2/") or "index.html"
-        if not (ROOT / path).is_file():
-            raise ValueError(f"Sitemap references a missing page: {node.text}")
+    ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+    index = ElementTree.parse(ROOT / "sitemap.xml")
+    for sitemap in index.findall(f"{ns}sitemap/{ns}loc"):
+        name = urlsplit(sitemap.text).path.removeprefix("/Taha-Android-V2/")
+        if "/" in name or not (ROOT / name).is_file():
+            raise ValueError(f"Missing child sitemap: {sitemap.text}")
+        child = ElementTree.parse(ROOT / name)
+        for node in child.findall(f"{ns}url/{ns}loc"):
+            path = urlsplit(node.text).path.removeprefix("/Taha-Android-V2/") or "index.html"
+            if not (ROOT / path).is_file():
+                raise ValueError(f"Sitemap references a missing page: {node.text}")
 
 
 def request(url, limit, ranged=False):
