@@ -1,0 +1,40 @@
+{
+  "id": "./",
+  "name": "طه أندرويد – المكتبة والمدرس الذكي",
+  "short_name": "طه أندرويد",
+  "lang": "ar-IQ",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1425",
+  "theme_color": "#0b1425",
+  "icons": [
+    {
+      "src": "pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "المدرس الذكي",
+      "url": "smart-teacher.html"
+    },
+    {
+      "name": "أدوات الطالب",
+      "url": "student-tools.html"
+    },
+    {
+      "name": "المكتبة",
+      "url": "library.html"
+    }
+  ]
+}
