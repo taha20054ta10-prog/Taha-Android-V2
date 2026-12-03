@@ -15,8 +15,8 @@ body=f'''<!doctype html><html lang="ar" dir="rtl"><meta charset=utf-8><title>{ti
 <div class="credit">إعداد وإشراف: <strong>طه علي الزرجاوي</strong><br>المنفّذ والناشر: <strong>طه أندرويد</strong></div></section>
 <section><header><small>دليل الطالب</small><h2>فهرس الملزمة</h2></header><p>اقرأ الفكرة، تابع المثال، وحاول حل التدريب قبل فتح مفتاح الإجابات.</p><ol>'''
 for u in d['units']: body+=f'<li>{e(u["title"])}</li>'
-body+=f'</ol><p class=small>{e(d.get("edition_note","ملزمة تعليمية أصلية مساندة، وليست نسخة من الكتاب المدرسي."))}</p><h3>مرجع ترتيب المنهج</h3><ul>'
-for s in d.get('sources',[]): body+=f'<li><a href="{html.escape(s["url"],quote=True)}">{e(s["title"])}</a></li>'
+body+=f'</ol><p class=small>{e(d.get("edition_note","ملزمة تعليمية أصلية مساندة، وليست نسخة من الكتاب المدرسي."))}</p><ul>'
+for s in (d.get('sources',[]) if d.get('public_sources',True) else []): body+=f'<li><a href="{html.escape(s["url"],quote=True)}">{e(s["title"])}</a></li>'
 body+='</ul></section>'
 answers=[]
 for i,u in enumerate(d['units'],1):
@@ -45,7 +45,7 @@ page_count=0; visual={}
 for idx,sec in enumerate(sections):
  sec=re.sub(r"<svg.*?</svg>","",sec,flags=re.S)
  story=fitz.Story('<html dir="rtl"><body dir="rtl">'+str(sec)+'</body></html>',user_css=css,archive=basefont)
- if 'أشكال مسطحة ومجسمات ومواقع' in sec:
+ if '<h3>' in sec and ('أشكال مسطحة ومجسمات ومواقع' in sec or 'الأشكال المستوية</h3>' in sec):
   visual[page_count]='shapes'
  if 'أجزاء النبات' in sec and 'جسم الإنسان' in sec:
   visual[page_count]='plant'
@@ -65,7 +65,7 @@ with fitz.open(tmp) as doc:
  cover=doc[0]
  cover.draw_rect(fitz.Rect(25,25,size.width-25,size.height-25),color=(.65,.49,.22),width=2,fill=(.98,.96,.90),overlay=False)
  cover.draw_rect(fitz.Rect(30,30,size.width-30,91),color=None,fill=(.07,.15,.26))
- ink=(.1,.32,.36); gold=(.84,.69,.36); y=330; x=size.width/2
+ ink=(.1,.32,.36); gold=(.84,.69,.36); y=max(330,max((b[3] for b in cover.get_text("blocks") if b[3]<420),default=310)+17); x=size.width/2
  cover.draw_rect(fitz.Rect(x-75,y-12,x+75,y+79),color=ink,fill=ink,width=2)
  cover.draw_polyline([(x-54,y+10),(x-26,y+7),(x,y+17),(x+26,y+7),(x+54,y+10),(x+54,y+57),(x+26,y+54),(x,y+64),(x-26,y+54),(x-54,y+57),(x-54,y+10)],color=gold,width=3)
  cover.draw_line((x,y+16),(x,y+63),color=gold,width=2)
