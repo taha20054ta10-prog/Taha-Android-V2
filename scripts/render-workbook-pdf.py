@@ -103,6 +103,25 @@ def draw_review_diagram(pg,box,label):
   line(220,233,237,233,navy,1);line(237,233,237,250,navy,1)
   mark(184,181,1);mark(257,181,2)
   pg.insert_text(pt(165,302),'i = r',fontsize=25,color=navy)
+ elif label=='resistors':
+  def resistor(x,y,u,name):
+   line(x,y,x+13,y,navy)
+   pg.draw_rect(fitz.Rect(pt(x+13,y-11),pt(u-13,y+11)),color=teal,width=2,fill=(.9,.98,.97))
+   line(u-13,y,u,y,navy)
+   pg.insert_text(pt(x+23,y+4),name,fontsize=12,color=navy)
+  def source(x,y,u):
+   c=(x+u)/2
+   line(x,y,c-5,y,navy);line(c+5,y,u,y,navy)
+   line(c-5,y-13,c-5,y+13,navy);line(c+5,y-7,c+5,y+7,navy)
+  mark(47,82,1);mark(47,247,2)
+  for x in (100,356): line(x,67,x,128,navy)
+  resistor(100,67,228,'R1');resistor(228,67,356,'R2')
+  source(100,128,356)
+  for x in (100,356): line(x,193,x,309,navy)
+  resistor(100,193,356,'R1');resistor(100,249,356,'R2')
+  source(100,309,356)
+  for x in (100,356):
+   pg.draw_circle(pt(x,249),4,color=navy,fill=navy,width=1)
  else:
   arrow(91,63,220,177);arrow(347,62,220,177)
   arrow(220,177,282,290);arrow(282,290,321,318)
@@ -122,7 +141,7 @@ with fitz.open(tmp) as doc:
  for ix,label in visual.items():
   pg=doc[ix]
   last=max((b[3] for b in pg.get_text('blocks')),default=0)
-  if label in ('coordinate','reflection','rivers'):
+  if label in ('coordinate','reflection','rivers','resistors'):
    box=fitz.Rect(77,max(last+34,285),518,max(last+34,285)+355)
    draw_review_diagram(pg,box,label)
    continue

@@ -1,0 +1,1140 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "description": "ملزمة الإنكليزية للثالث المتوسط، شرح أصلي وأمثلة وتمارين محلولة.",
+  "edition": "ملزمة مراجعة أصلية لجميع الوحدات الثماني وفق كتاب الطالب English for Iraq 3rd Intermediate. تحقّقنا من الفهرس وصفحة النشر: Garnet، الطبعة المنقّحة 2023 (أول إصدار 2015)، في ملف متداول بعنوان 2027؛ لا ندّعي وجود طبعة مستقلة 2026-2027. النصوص والتمارين والحلول من إعداد الملزمة؛ لا تعيد نشر قطع أو قصص الكتاب أو تسجيلاته، ولا تمثل حلّ كتاب النشاط أو أسئلة الامتحان الوزاري.",
+  "units": [
+    {
+      "title": "الوحدة ١  /  Describing things",
+      "paragraphs": [
+        "المركز التجاري والسيارة: mall مركز تجاري، escalator سلّم متحرك، lift مصعد، information desk مكتب استعلامات، queue طابور، car park موقف سيارات، security guard حارس أمن، shop assistant موظف متجر. من وصف السيارة: seat belt حزام أمان، wheel عجلة، boot صندوق خلفي (في البريطانية). اسم مركب: car park أو seat belt؛ تعلّم الجزأين كوحدة واحدة.",
+        "مثال: There's an information desk by the entrance. There are two lifts. The car has a large boot, but it doesn't have a screen.",
+        "الوصف والصفات والدرجات: adjective تصف الاسم أو تأتي بعد be. quite وvery وreally تقوّي الوصف بدرجات مختلفة بحسب السياق. friendly ودود، helpful متعاون، patient صبور، curly مجعّد، medium-height متوسط القامة. يستعمل has مع السمات (hair/eyes)، وis مع الصفات.",
+        "مثال: Rasha is quite tall. She has curly hair. She's really helpful when someone asks a question.",
+        "الحاضر المستمر والماضي المستمر: am/is/are + ing لحدث جارٍ الآن، وwas/were + ing لحدث كان جارياً في الماضي. للمقاطعة في الماضي نستعمل فعلاً ماضياً بسيطاً مع when؛ يمكن استخدام while قبل خلفية جارية.",
+        "مثال: Noor is waiting at the information desk now. She was waiting at the desk when her friend arrived.",
+        "أشرح الغرض وأعطي سبباً: to + أصل الفعل يعبّر عن الغرض، وso you can / so that you can يلحقها ما يمكنك عمله. because للسبب؛ لا تخلط بين سؤال Why للدافع وسؤال What ... for? للغرض من الشيء عادة.",
+        "مثال: I went to the desk to ask for help. The map is near the door so you can find the lifts. I chose this car because it was small.",
+        "الساعة وترتيب أكثر من صفة: في الوقت نقول ten past three = 3:10، وtwenty to four = 3:40، أو three forty. عند اجتماع صفات عديدة يأتي الرأي غالباً قبل الحجم، ثم العمر أو الشكل، ثم اللون ثم الأصل والمادة بحسب ما يناسب الاسم. لا تحشد صفات كثيرة إذا كان الوصف غير واضح.",
+        "مثال: The shop opens at ten past three. He has a small, new, blue bag. She has beautiful curly black hair.",
+        "إعلان ووصف في بريد قصير: في الإعلان اذكر الشيء والصفة الأساسية والمكان والوقت. استخدم أسئلة كاملة: Where is ...? Does it have ...? What time does it open? في بريد وصف صديق، قل ما يميّزه دون بيانات شخصية أو أحكام عن المظهر.",
+        "مثال: Book fair at the school hall. It opens at nine. Visit the information desk to get a map. | Dear Sami, my new friend is patient and very helpful.",
+        "قطعة أصلية: جولة إلى مركز جديد: في القراءة حدّد صفة شخص وسمة مكان وجملة للغرض. انتبه إلى الماضي المستمر الذي سبق الحدث المفاجئ.",
+        "مثال: On Saturday, Yasir went to a new mall with his cousin. There was an information desk near the lift, but there was no supermarket. Yasir was looking at a car exhibit when a shop assistant asked him if he needed help. She was very patient. Yasir took a map so he could find the cinema and meet his cousin there."
+      ],
+      "exercises": [
+        {
+          "q": "صِف مركزاً فيه سينما ومصعدان ولا يوجد فيه موقف. ثم صِف سيارة لا تحتوي على صندوق خلفي كبير.",
+          "a": "There's a cinema and there are two lifts, but there isn't a car park. The car doesn't have a large boot."
+        },
+        {
+          "q": "اكتب وصفاً لشخص خيالي قصير القامة بشعر طويل. استخدم very مع صفة مفيدة، ثم اذكر فعلاً يدل عليها.",
+          "a": "He's quite short and has long hair. He's very helpful. He explains homework to his friends."
+        },
+        {
+          "q": "أكمل: They ___ (look) at a car now. Yesterday they ___ (look) at a car when it ___ (start) to rain.",
+          "a": "are looking؛ were looking؛ started."
+        },
+        {
+          "q": "اكتب غرض الذهاب إلى متجر رياضي، وأخبر لماذا تفضّل المصعد في مثال خيالي. صِغ سؤالاً عن الساعة.",
+          "a": "I went to the sports shop to buy a ball. I prefer the lift because it's easier for me. What time is it?"
+        },
+        {
+          "q": "اكتب 4:20 و4:45 بصيغتي past أو to. رتِّب red / small / bag.",
+          "a": "twenty past four؛ a quarter to five. | a small red bag."
+        },
+        {
+          "q": "اكتب إعلاناً لنادٍ يفتح عند الرابعة وفيه مكان للقراءة. اكتب سؤالين عن موقعه وساعة فتحه.",
+          "a": "Reading Club: It opens at four. It has a quiet reading room. Where is the club? What time does it open?"
+        },
+        {
+          "q": "1. What was near the lift? 2. What facility was missing? 3. What was Yasir doing when the assistant spoke? 4. Why did he take a map?",
+          "a": "1. An information desk. 2. A supermarket. 3. He was looking at a car exhibit. 4. So he could find the cinema and meet his cousin."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  Spare time activities",
+      "paragraphs": [
+        "الهوايات والمعدات والقصص: equipment معدّات، racket مضرب، trainers حذاء رياضي، tent خيمة، camera آلة تصوير، helmet خوذة، concert حفلة موسيقية، play مسرحية، comedy عمل فكاهي، adventure story قصة مغامرة، audience جمهور. اذكر نشاطاً ومكانه أو معداته في الجملة.",
+        "مثال: We need a racket to play tennis. A theatre is a place to see a play.",
+        "فعل ثم ing أو to + فعل: enjoy وdislike يتبعهما فعل بصيغة ing؛ want وdecide وhope يتبعها عادة to + الفعل. like وlove قد تأتي بعدهما الصيغتان بحسب المعنى. enjoy reading، want to read؛ لا تضع enjoy to read في التدريب المعتاد.",
+        "مثال: I enjoy reading adventure stories, but I want to watch a comedy this evening.",
+        "التفضيل والاقتراح والرأي والنصيحة: prefer X to Y للمقارنة بين شيئين، وI'd rather + أصل الفعل لتفضيل فعل. من الاقتراح: Let's + فعل، What about + ing؟ أو Why don't we + فعل؟ . should للنصيحة، وbecause لتوضيح السبب.",
+        "مثال: I prefer tennis to football. I'd rather stay home. What about reading a story? You should choose a quiet place.",
+        "أسئلة المضارع والماضي وربط الجمل: الحاضر: What does he do? الماضي: What did he do? يبقى الفعل مجرداً بعد does/did. الجملة المركّبة قد تربط فكرتين مستقلّتين بـ and/but؛ وفي الجملة المعقّدة يبيّن because/when علاقة السبب أو الزمن بفكرة أخرى.",
+        "مثال: I like chess, but my brother likes tennis. I stayed home because it was raining. Did he go to a concert?",
+        "بطاقة فيلم وإعلان أو دعوة: رتب بطاقة fact file: title، type، place، time، opinion. اكتب دعوة قصيرة باسم نشاط وتاريخ ومكان ورد مناسب. عند القراءة استخرج الاسم والوقت من الإعلان، لا من رقم آخر في الصفحة.",
+        "مثال: Title: The Blue Bicycle. Type: comedy. Place: the school hall. Time: Thursday, 4 p.m. Would you like to come?",
+        "قطعة أصلية: عرض يوم الجمعة: رتّب جدول الفيلم والمسرحية ذهنياً. اذكر ما يفضّله كل شخص وما اتفقوا عليه. أي سياق يصلح لفهم equipment؟",
+        "مثال: Nour likes watching comedies, and Hadi enjoys reading adventure stories. On Friday they went to the school hall for a film at four. At five thirty there was a short play. Hadi decided to stay because he liked the story, but Nour wanted to go home. They agreed to meet again on Saturday for tennis; they will need rackets."
+      ],
+      "exercises": [
+        {
+          "q": "اذكر أين نشاهد مسرحية وماذا نحتاج للتخييم، ثم ترجم audience.",
+          "a": "At a theatre. We need a tent to go camping. الجمهور."
+        },
+        {
+          "q": "أكمل: She enjoys ___ (draw). We decided ___ (visit) the museum. He hopes ___ (see) a play.",
+          "a": "drawing؛ to visit؛ to see."
+        },
+        {
+          "q": "اقترح مشاهدة فيلم بصيغتين. قل إنك تفضّل الكوميديا على المغامرة. اكتب نصيحة عن الوقت.",
+          "a": "Let's watch a film. What about watching a film? I prefer comedies to adventure films. You should check the time before you go."
+        },
+        {
+          "q": "صحح: Did she watched the film? اربط «كنت تعباناً، لكن ذهبت للمسرح». ثم اربط «اخترت الفيلم، لأنه مضحك».",
+          "a": "Did she watch the film? I was tired, but I went to the theatre. I chose the film because it was funny."
+        },
+        {
+          "q": "اكتب دعوة مختصرة لمسرحية خيالية في المدرسة السبت الساعة الخامسة، وردّ بقبول مهذّب.",
+          "a": "Would you like to see a play at school on Saturday at five?  -  Yes, I'd love to."
+        },
+        {
+          "q": "1. When did the film start? 2. Why did Hadi stay? 3. What did Nour want to do? 4. What equipment will they need on Saturday?",
+          "a": "1. At four on Friday. 2. Because he liked the story. 3. Go home. 4. Rackets."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  Our world",
+      "paragraphs": [
+        "الحيوان وموطنه: habitat موطن، marsh أهوار، mountain جبل، forest غابة، desert صحراء، insect حشرة، mammal ثدييّ، wild بريّ، endangered مهدّد. useful مفيد، harmless غير مؤذٍ، peaceful هادئ. في بطاقة الحيوان اذكر المكان، وصفاً، وغذاءً أو سلوكاً بعد التحري من المصدر. في القراءة الجهرية أبرز المقطع الأول في HAB-i-tat والمقطع الأوسط في en-DAN-gered.",
+        "مثال: Some wild birds live in marshes. A habitat gives animals food and shelter.",
+        "المقارنة والتفضيل والتساوي: short → shorter → the shortest؛ beautiful → more beautiful → the most beautiful؛ good → better → the best. التساوي as + adjective + as، وعدم التساوي not as ... as. الذي يتغيّر هو تركيب الجملة لا ترتيب أسماء الحيوانات فقط.",
+        "مثال: A horse is bigger than a rabbit. This trail is not as long as that one. The green path is the shortest of the three.",
+        "الشرط الأول والثاني: الأول لنتيجة مستقبلية محتملة: If + present، will + فعل. الثاني لموقف تخيّلي أو أقلّ احتمالاً: If + past، would + فعل. في النمط التدريبي كن ثابتاً: do/does أو were حسب الجملة، ولا تضف will أو would داخل شرط if ذاته.",
+        "مثال: If it rains tomorrow, we will stay indoors. If I were a bird, I would fly over the marshes.",
+        "عادات الماضي والملكيّة: used to + فعل لعادة في الماضي تغيّرت؛ مثال used to live. صفات الملكية my/your/his/her/our/their قبل الاسم، والضمائر mine/yours/his/hers/ours/theirs من دون الاسم. its صفة لا تستعمل معها فاصلة الملكيّة، وit's اختصار it is.",
+        "مثال: My uncle used to live near a forest. That camera is his. The bird has a white mark on its wing.",
+        "المبني للمجهول مع can؛ أسئلة الاستبيان: صيغة can be + past participle تعطي إمكاناً أو وصف إجراء. يمكن أن تسأل عن حماية البيئة بـ How can ... be protected? وتنظم استبياناً قصيراً بأسئلة مثل How often do you ...? وDo you agree that ...? . وثّق الرأي دون أسماء شخصية.",
+        "مثال: Wildlife can be protected by keeping habitats clean. Do you agree that schools should have paper bins?",
+        "قطعة أصلية: أصوات الأهوار: اسأل نفسك لماذا شُبِّه المشهد بمرآة؛ هذه صورة لغوية وليست معلومة حرفية. ميّز بين ما تفعله الأسرة عادة وما ستفعله بشرط تحسن الطقس.",
+        "مثال: On Friday, Huda and her brother stood by the marsh. The water was as smooth as a mirror. Their grandfather used to watch birds there every week. He said that birds can be protected when people keep the water clean. If the wind drops tomorrow, the children will return with their notebooks."
+      ],
+      "exercises": [
+        {
+          "q": "اكتب بطاقة قصيرة لطائر خيالي في الأهوار: موطنه الأهوار، يعيش قرب الماء، ويستطيع الطيران. ترجم insect وdesert.",
+          "a": "Habitat: marshes. It lives near water. It can fly. | حشرة؛ صحراء."
+        },
+        {
+          "q": "حوّل A is shorter than B إلى جملة بـ not as ... as عن A وB. واختر: This is the (better / best) of the three pictures.",
+          "a": "A is not as long as B. | best."
+        },
+        {
+          "q": "أكمل: If we ___ (find) a guide tomorrow, we ___ (visit) the marshes. وإذا كنت خيالياً أملك أجنحة: If I ___ (have) wings, I ___ (fly).",
+          "a": "find؛ will visit. | had؛ would fly."
+        },
+        {
+          "q": "اختر their/theirs: This house is ___. حوّل She lived near a lake in the past, but not now باستخدام used to. اكتب أن كتاب الصور لها دون تكرار الاسم.",
+          "a": "theirs. She used to live near a lake. The photo book is hers."
+        },
+        {
+          "q": "حوّل إلى المجهول: We can protect birds. اكتب سؤال استبيان عن عدد مرات زيارة الحديقة. ثم صِغ جملة موافقة مع سبب.",
+          "a": "Birds can be protected. How often do you visit the park? I agree that parks should be protected because animals live there."
+        },
+        {
+          "q": "1. What was compared to a mirror? 2. What did their grandfather use to do? 3. How can birds be protected according to him? 4. When will the children return?",
+          "a": "1. The water. 2. Watch birds there every week. 3. By keeping the water clean. 4. Tomorrow if the wind drops."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  Review 1",
+      "paragraphs": [
+        "مراجعة الوصف والغرض والزمن: there is للمفرد، there are للجمع؛ has للوصف بملكيّة؛ to / so you can للغرض، because للسبب. am/is/are + ing للحاضر الجاري وwas/were + ing لخلفية ماضية.",
+        "مثال: There are three plants in the hall. I took a map to find the cinema. I was reading the map when the bus arrived.",
+        "مراجعة المقارنة والشرط والهواية: enjoy + ing، want + to + فعل. نقول shorter than وnot as long as للمقارنة. راجع الشرطين: إذا كانت الحالة محتملة غداً، present + will؛ وإذا كانت خيالية، past + would.",
+        "مثال: I enjoy swimming, but I want to learn tennis. If I were a fish, I would live in water.",
+        "استماع مكتوب: الفكرة والوقت: يقرأ زميل النص مرتين دون أن تراه. في المرة الأولى حدّد موضوع الرسالة، وفي الثانية دوّن ساعة ونشاطاً وما يجب فعله عند المطر.",
+        "مثال: The school nature club meets at five on Thursday. We will watch a short film about birds. If it rains, we will stay in the library. Bring a notebook to write down two new words.",
+        "قطعة أصلية: رحلة الصف القصيرة: ابحث بسرعة عن موعدين ثم اقرأ لتفهم قراراً وسببه. استنتج من الدقيقة الواردة أن لديهم نصف ساعة بين الوصول والعرض.",
+        "مثال: We arrived at the park at half past nine. A wildlife film started at ten. While I was looking for a seat, I saw an old friend. We enjoyed watching the film because it showed rare birds. Later we went outside to draw the trees. If the park is open next week, we will visit again.",
+        "كتابة واختبار ذاتي قصير: تدريب مراجعة أصلي: صحح، ثم اكتب رسالة من ثلاث جمل فيها فعل ماضٍ وغرض وتفضيل. اقرأ القصة المقرّرة بكتابك على حدة واستخدم هذا النمط للأسئلة عنها: مَن؟ ماذا؟ كيف؟ لماذا؟.",
+        "مثال: I went to the mall to buy a notebook. I was looking at the books when the shop closed. I prefer small bookshops."
+      ],
+      "exercises": [
+        {
+          "q": "صحح There is two lifts. أكمل: I was taking a photo when my friend ___ (call). اكتب غرض زيارة المكتبة.",
+          "a": "There are two lifts. called. I went to the library to borrow a book."
+        },
+        {
+          "q": "صحح He enjoys to read. حوّل River A is longer than River B إلى not as long as. أتمّ تخيّلاً: If I had a camera, ... .",
+          "a": "He enjoys reading. River B is not as long as River A. If I had a camera, I would take photos."
+        },
+        {
+          "q": "ما الموضوع؟ متى اللقاء؟ ماذا يحدث إذا أمطرت؟ ولماذا يحضر التلميذ دفتراً؟",
+          "a": "A nature club meeting. At five on Thursday. They will stay in the library. To write two new words."
+        },
+        {
+          "q": "1. When did they arrive? 2. What was the writer doing when they saw their friend? 3. Why did they enjoy the film? 4. How long was it between arrival and the film?",
+          "a": "1. At half past nine. 2. Looking for a seat. 3. Because it showed rare birds. 4. Thirty minutes."
+        },
+        {
+          "q": "صحح Did she visited? وThe notebook is my. ثم اكتب ثلاث جمل عن ذهابك إلى نادٍ رياضي وأنت تحب أن تتعلم السباحة.",
+          "a": "Did she visit? The notebook is mine. I went to a sports club to meet a coach. I enjoy swimming. I'd like to learn how to swim better."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥  /  The media",
+      "paragraphs": [
+        "أقسام الصحيفة والبحث فيها: newspaper صحيفة، magazine مجلة، headline عنوان خبر، index فهرس، article مقال، interview مقابلة، report تقرير، page صفحة، second-hand مستعمل، advert إعلان. الفهرس يقود إلى رقم القسم، والعنوان يعطي موضوع الخبر دون كل تفاصيله.",
+        "مثال: The sports page is on page six. The headline says the school team won. A second-hand advert gives the price and condition.",
+        "حدث قصير وسط خلفية: was/were + ing لعمل مستمر في الماضي؛ past simple لحدث محدد أو متتابع. سؤال الماضي يحتاج did + الفعل، أو was/were في سؤال العمل الجاري. Who called? لا يحتاج did عندما نسأل عن فاعل الحدث نفسه.",
+        "مثال: We were reading the sports page when the bell rang. What were you reading? Who rang the bell?",
+        "ضمائر الفاعل والمفعول وصيغ الأسئلة: I/he/she/we/they قبل الفعل بوصفها فاعلاً عادة. me/him/her/us/them بعد الفعل أو حرف الجر حين تكون مفعولاً. سؤال مباشر: What did they sell? وسؤال الفاعل: Who sold the tickets?",
+        "مثال: Sara interviewed him. He gave her a photo. They told us the result.",
+        "المستقبل بـ will والكميات: will + أصل الفعل للمستقبل أو التنبّؤ، won’t نفيه. most الغالبية، some بعض، a few عدد قليل مع الجمع. the least popular الأقل شعبية؛ the fewest votes أقل عدد من الأصوات. لا تقرأ «بعض» على أنه «معظم».",
+        "مثال: Most readers liked sport; a few chose fashion. Fashion got the fewest votes. We will share the results tomorrow.",
+        "قراءة أصلية: إعلان دراجة: استخرج السعر وحال السلعة والوقت من النص، ثم لاحظ الجملة المستقبلية؛ لا تضع تفاصيل اتصال شخصية في الإعلان التدريبي.",
+        "مثال: Sale notice: a blue second-hand bicycle, in good condition, for 60,000 dinars. Last week, Huda was looking at the adverts when she saw the notice. She showed it to her brother. He checked the bicycle with an adult and bought it. The school magazine will publish a short article about buying used things next Monday.",
+        "مهمة: خبر أو استبيان: اكتب عنواناً، ونتيجة من رقم حقيقي في بيانات تمرينك، وجملة عن خبر وقع، وتوقّعاً. اقرأ العنوان ثم ارفع صوتك قليلاً عند الكلمة المهمة دون أن تغيّر المعنى المقروء.",
+        "مثال: Library survey: Most pupils chose adventure stories. A few chose news articles. The class interviewed two readers. The results will appear on Friday."
+      ],
+      "exercises": [
+        {
+          "q": "فهرس خيالي: news 2، sport 6، adverts 9. أين تبحث عن نتيجة مباراة؟ وعن دراجة مستعملة؟",
+          "a": "Page six for the result; page nine for a second-hand bicycle advert."
+        },
+        {
+          "q": "أكمل: While Lina ___ (write) a report, her friend ___ (arrive). اكتب سؤالاً يطلب ماذا كانت تكتب.",
+          "a": "was writing؛ arrived. What was Lina writing?"
+        },
+        {
+          "q": "أكمل he/him: ___ interviewed the player. She phoned ___. صحّح: Did they sold the book?",
+          "a": "He؛ him. Did they sell the book?"
+        },
+        {
+          "q": "تصويت ٢٠ تلميذاً: رياضة ١٣، فن ٥، إعلان ٢. من حصل على الغالبية والأقل؟ تنبّأ بما ستنشره المجلة غداً.",
+          "a": "Sport got most votes. Adverts got the fewest votes. مثال: The magazine will publish the survey results tomorrow."
+        },
+        {
+          "q": "1. What was for sale? 2. How much did it cost? 3. What was Huda doing when she saw the notice? 4. What will appear next Monday?",
+          "a": "1. A blue second-hand bicycle. 2. 60,000 dinars. 3. She was looking at the adverts. 4. A short article about buying used things."
+        },
+        {
+          "q": "تصويت عشرين شخصاً: ١٥ اختاروا الرياضة و٥ القراءة. اكتب عنواناً وجملتين عن النتيجة وجملة مستقبلية.",
+          "a": "Spare-Time Survey. Most pupils chose sport. Five pupils chose reading. We will print the results on Friday."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦  /  Jobs and careers",
+      "paragraphs": [
+        "المهن وأماكن العمل والتعليم: career مسار مهني، occupation مهنة، qualifications مؤهلات، workplace مكان عمل، education تعليم، firefighter رجل/امرأة إطفاء، mechanic ميكانيكي، lawyer محامٍ، engineer مهندس، receptionist موظف استقبال. اذكر أين يعمل الشخص وما يفعله، لا اسم المهنة فقط.",
+        "مثال: A mechanic works in a garage and repairs vehicles. A librarian works in a library and helps readers.",
+        "الخطط: going to + مصدر: be going to + أصل الفعل لخطة أو نية: I'm going to study. للاستفهام قدّم am/is/are. عند ذكر وقت بخطة مرتبطة بـ when يأتي المضارع غالباً بعدها. هذه أمثلة لدراسة اللغة لا وصفة لمسار مهني واحد.",
+        "مثال: What are you going to study?  -  I'm going to study science. When I finish school, I'm going to ask about training courses.",
+        "جملة الصلة: who وwhich وthat: جملة الصلة التحديدية تميّز الشخص أو الشيء ولا تُفصل عنها بفاصلة. who للأشخاص، which للأشياء، ويمكن استعمال that في كثير من هذه الحالات. لا تكرر الضمير إذا كان اسم الصلة نفسه فاعل الجملة: the pupil who writes ... لا who she writes.",
+        "مثال: A firefighter is a person who helps in emergencies. This is the tool which fixes the problem. I read a guide that explains the course.",
+        "أدوات الأسماء: a/an أو دون أداة: a/an للوظيفة المفردة حسب أول صوت: a mechanic، an engineer، a university student. نقول Engineers work ... بلا أداة إذا نتكلم عن المهنة عموماً، وكذلك Education is important حين نستعمل education بصورة عامّة. لا تضع a/an قبل جمع.",
+        "مثال: She's an electrician. Her brother is a teacher. Mechanics often use tools.",
+        "قطعة أصلية: نصيحة للمتدرّب: حدّد من ينصح مَن وما خطته، واستخرج من النص الجملة التي تصف المِهنة بدل ترجمة كلمات منفردة.",
+        "مثال: Amir wants a job that lets him help people. He spoke to a nurse who works near his school. She explained that nurses often work in teams. Amir is going to learn more about health careers at a school event next month. He also plans to ask his teacher for advice about useful subjects.",
+        "كتابة خطة أو تدوينة مهنية: أجزاء قصيرة: المهنة والسبب، مهارة تمتلكها، خطة محددة وتوقيت، وسؤال طلب نصيحة. صيغة الطلب: Could you tell me ...? . لا تكتب اسماً حقيقياً أو رقم هاتف عند مشاركة التمرين.",
+        "مثال: I want to be a journalist because I like asking questions. I'm good at writing. I'm going to join the school magazine next term. Could you tell me which subjects would help?"
+      ],
+      "exercises": [
+        {
+          "q": "اذكر أين تعمل ممرضة غالباً وماذا تفعل. ثم صفّ مهنة صحفي بجملة واحدة.",
+          "a": "A nurse often works in a hospital and cares for patients. A journalist writes or reports news."
+        },
+        {
+          "q": "حوّل She is going to visit the fire station إلى سؤال. اكتب خطة لدراسة الإنكليزية بعد المدرسة.",
+          "a": "Is she going to visit the fire station? When I finish school, I'm going to study English."
+        },
+        {
+          "q": "صِل: This is a technician. He repairs computers. ثم صِل: It's a book. It describes jobs.",
+          "a": "This is the technician who repairs computers. It's a book which describes jobs. ويصح that في المثالين."
+        },
+        {
+          "q": "أكمل a/an/∅: She's ___ architect. ___ Lawyers study law. He is ___ university student.",
+          "a": "an؛ بلا أداة ∅؛ a."
+        },
+        {
+          "q": "1. What kind of job does Amir want? 2. Who did he talk to? 3. Where will he learn more? 4. What advice does he want from his teacher?",
+          "a": "1. A job that lets him help people. 2. A nurse who works near his school. 3. At a school event next month. 4. Advice about useful subjects."
+        },
+        {
+          "q": "اكتب تدوينة لفتاة خيالية تحب التصميم وتريد أن تكون مهندسة وتسأل عن مواد مناسبة.",
+          "a": "I want to be an engineer because I enjoy design. I'm good at drawing plans. I'm going to practise more next term. Could you tell me which school subjects might help?"
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧  /  Other countries",
+      "paragraphs": [
+        "الدول والجنسيات ووسائل السفر: Iraq/Iraqi، France/French، Turkey/Turkish، Japan/Japanese، Egypt/Egyptian. airport مطار، railway station محطة قطار، fare أجرة، journey رحلة، passenger راكب. by train/plane/bus عادةً لوسيلة التنقل؛ on foot للمشي. اسأل عن الجنسية بـ What nationality ...? وعن البلد بـ Where ... from? .",
+        "مثال: Mira is from Iraq. She's Iraqi. She is travelling by train.",
+        "الظروف وترتيبها: ظرف التكرار مثل often يأتي قبل الفعل العادي وبعد be غالباً. ظروف المكان والوقت التي تأتي في النهاية تُكتب كثيراً بترتيب مكان ثم وقت؛ يمكن تقديم الوقت للتوكيد. already وjust توضعان عادة بعد have وقبل التصريف الثالث، وyet غالباً في آخر النفي أو السؤال.",
+        "مثال: I often travel by bus. She is always on time. They met at the airport yesterday. He has just called.",
+        "المضارع التام أو الماضي المحدد: have/has + past participle للتجربة دون تعيين وقت منتهٍ، أو لنتيجة مرتبطة بالحاضر. إذا ذكرت أمس أو وقتاً ماضياً منتهياً فاستعمل الماضي البسيط. Have you ever ...? يسأل عن أي وقت حتى الآن، وWhen did ...? يطلب تاريخاً.",
+        "مثال: I've been to Basra twice. I went there in April last year. Have you seen the timetable yet?",
+        "المجهول في الحاضر والماضي: am/is/are + past participle للمضارع؛ was/were + past participle للماضي. استخدم المجهول عند وصف وسيلة أو شيء أو عملية من دون التركيز على المنفّذ. متى يجب تعيين الفاعل؟ إذا كان ضرورياً لفهم الخبر أضفه بعد by.",
+        "مثال: Tickets are sold at the station. The old bridge was built in 1980. The guide is printed in two languages.",
+        "الاعتذار والردّ واختيار الرحلة: I'm sorry I’m late أو I'm sorry about the delay للاعتذار؛ That's all right / No problem ردّ. Could you tell me ...? للسؤال بأدب. قارن بطاقة سفر خيالية بحسب الأجرة، المدّة وحاجات المسافر، لا السعر وحده.",
+        "مثال: I'm sorry about the delay. Could you tell me when the bus leaves?  -  That's all right. It leaves at ten.",
+        "قطعة أصلية: رحلة دراسية: استخرج وقتاً وظرفاً، وميّز بين جملة في الماضي المجهول وجملة في المضارع التام. استخدم were في جواب جمع إذا لزم.",
+        "مثال: Mariam has been to Basra three times. Last Friday she went there by bus for a class trip. The tickets were bought the day before. A short guide is printed in Arabic and English. Mariam arrived at the bus station at seven, but her cousin was late. He said, ‘I'm sorry about the delay.’ They reached the museum before nine."
+      ],
+      "exercises": [
+        {
+          "q": "اكتب جنسية مصريّ ويابانيّ، واسأل كيف سافر الفتى ثم أجب بأنه سافر بالحافلة.",
+          "a": "He's Egyptian. He's Japanese. How did he travel?  -  He travelled by bus."
+        },
+        {
+          "q": "رتِّب often / travels / Aya. أعد ترتيب arrived / yesterday / at the station / We. أين تضع yet في He hasn't called؟",
+          "a": "Aya often travels. We arrived at the station yesterday. He hasn't called yet."
+        },
+        {
+          "q": "اختر: I (have visited / visited) the museum yesterday. اكتب سؤالاً عن تجربة السفر بالطائرة، ثم جواباً قصيراً ووقتاً للسفر الماضي.",
+          "a": "visited. Have you ever travelled by plane?  -  Yes, I have. I travelled by plane last summer."
+        },
+        {
+          "q": "حوّل إلى المجهول: People speak French in many places. They opened the station in 2010.",
+          "a": "French is spoken in many places. The station was opened in 2010."
+        },
+        {
+          "q": "حافلة: ٣٠ دقيقة و٥ آلاف؛ قطار: ٤٥ دقيقة و٣ آلاف. أيّهما أسرع؟ أيّهما أرخص؟ اعتذر عن التأخر.",
+          "a": "The bus is faster. The train is cheaper. I'm sorry I'm late."
+        },
+        {
+          "q": "1. How many times has she been to Basra? 2. How did she go last Friday? 3. When were the tickets bought? 4. What did her cousin say?",
+          "a": "1. Three times. 2. By bus. 3. The day before. 4. He said he was sorry about the delay."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨  /  Review 2",
+      "paragraphs": [
+        "أربط الزمن بالسياق: عادة: present simple، حدث سابق منتهٍ: past simple، خلفية مستمرة: past continuous، تجربة بلا تاريخ: present perfect، خطة: going to، تنبؤ: will. انتبه إلى الصيغة النحوية والقرينة لا إلى كلمة واحدة فقط.",
+        "مثال: I've visited the museum. I went there last May. I was looking at the map when I saw my friend. I'm going to visit it again.",
+        "تصحيح شامل: الصلة والتماثل والمجهول: who للشخص وwhich/that للشيء في الجمل التحديدية، as ... as للتساوي، والمجهول يستخدم be + التصريف الثالث. أسئلة الماضي بعد did تأخذ المصدر. لا تخلط would للشرط التخييلي مع will للشرط المحتمل.",
+        "مثال: The guide who helps us is kind. This trip is as long as the last one. The tickets were printed yesterday.",
+        "استماع مكتوب ونطق: يقرأ زميل الفقرة مرتين. ركز أولاً على الفكرة، ثم دوّن زمن الوصول والطريقة. في نطق الأعداد الإنجليزية لاحظ نبر نهاية thirteen ونبر بداية thirty في كثير من السياقات؛ يقرأ الزميل 13 و30 متعاقبين ثم تشير إلى الرقم الصحيح.",
+        "مثال: The club trip is on Thursday. Thirteen pupils are going. The bus leaves at seven thirty and arrives at eight fifteen. The guide will meet the pupils at the door.",
+        "قطعة أصلية: فقرة لعدد جديد: استخرج الحدث وسبب العمل وما سيفعلونه لاحقاً. في سؤال inference اربط وجود استبيان برغبة الفريق في إعطاء القراء ما يفضّلون.",
+        "مثال: The school magazine was printed on Monday. It includes a report about where pupils like to travel. Most voted for trips by bus, but a few selected train journeys. While Salim was interviewing a teacher, the photographer arrived with a map. The team is going to use it in the next issue so readers can compare the routes.",
+        "إنشاء ختامي ومراجعة الترقيم: اكتب خمس جمل: خبر ماضٍ، سبب، شيء تمّ طبعه أو إرساله، خطة مستقبلية، وسؤال قصير. إذا أردت مراجعة قصص الكتاب، دوّن عنوان القصة المقرّرة، شخصياتها، حدثين ونتيجة؛ الأنشطة هنا ليست إعادة نشر للقصص أو الأسئلة الوزارية.",
+        "مثال: I went to a museum. I wanted to learn about birds. A map was given to me. I'm going to write a report. Would you like to read it?"
+      ],
+      "exercises": [
+        {
+          "q": "اختر: She (has arrived / arrived) yesterday. We (were reading / read) while the guide was talking لوصف فعلين جاريين. احكِ خطة باستخدام going to.",
+          "a": "arrived؛ were reading. مثال: I'm going to read a book about wildlife tomorrow."
+        },
+        {
+          "q": "صحح The poster was print. Who did took the photo? ثم اكتب شرطاً: لو كنت طائراً لطرت فوق النهر.",
+          "a": "The poster was printed. Who took the photo? If I were a bird, I would fly over the river."
+        },
+        {
+          "q": "كم تلميذاً؟ كيف يسافرون؟ وقت المغادرة؟ ووقت الوصول؟ وأي كلمة هي ٣٠: thirteen أو thirty؟",
+          "a": "Thirteen. By bus. At seven thirty. At eight fifteen. thirty = 30."
+        },
+        {
+          "q": "1. When was the magazine printed? 2. Which way of travelling was the most popular? 3. What was Salim doing when the photographer arrived? 4. Why will the team use the map?",
+          "a": "1. On Monday. 2. Travelling by bus. 3. Interviewing a teacher. 4. So readers can compare the routes."
+        },
+        {
+          "q": "اكتب عن زيارة معرض للسيارات بهدف التعرف إلى المهن؛ قل إن الصور أُرسلت أمس، وستكتب عنها إعلاناً، واسأل إن أراد صديق قراءته.",
+          "a": "I went to a car show. I wanted to learn about jobs. The photos were sent yesterday. I'm going to write an advert. Would you like to read it?"
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "اشرح المركز التجاري والسيارة",
+      "a": "mall مركز تجاري، escalator سلّم متحرك، lift مصعد، information desk مكتب استعلامات، queue طابور، car park موقف سيارات، security guard حارس أمن، shop assistant موظف متجر. من وصف السيارة: seat belt حزام أمان، wheel عجلة، boot صندوق خلفي (في البريطانية). اسم مركب: car park أو seat belt؛ تعلّم الجزأين كوحدة واحدة. مثال: There's an information desk by the entrance. There are two lifts. The car has a large boot, but it doesn't have a screen.",
+      "keywords": [
+        "المركز",
+        "التجاري",
+        "والسيارة"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "صِف مركزاً فيه سينما ومصعدان ولا يوجد فيه موقف. ثم صِف سيارة لا تحتوي على صندوق خلفي كبير.",
+      "a": "There's a cinema and there are two lifts, but there isn't a car park. The car doesn't have a large boot.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الوصف والصفات والدرجات",
+      "a": "adjective تصف الاسم أو تأتي بعد be. quite وvery وreally تقوّي الوصف بدرجات مختلفة بحسب السياق. friendly ودود، helpful متعاون، patient صبور، curly مجعّد، medium-height متوسط القامة. يستعمل has مع السمات (hair/eyes)، وis مع الصفات. مثال: Rasha is quite tall. She has curly hair. She's really helpful when someone asks a question.",
+      "keywords": [
+        "الوصف",
+        "والصفات",
+        "والدرجات"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب وصفاً لشخص خيالي قصير القامة بشعر طويل. استخدم very مع صفة مفيدة، ثم اذكر فعلاً يدل عليها.",
+      "a": "He's quite short and has long hair. He's very helpful. He explains homework to his friends.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الحاضر المستمر والماضي المستمر",
+      "a": "am/is/are + ing لحدث جارٍ الآن، وwas/were + ing لحدث كان جارياً في الماضي. للمقاطعة في الماضي نستعمل فعلاً ماضياً بسيطاً مع when؛ يمكن استخدام while قبل خلفية جارية. مثال: Noor is waiting at the information desk now. She was waiting at the desk when her friend arrived.",
+      "keywords": [
+        "الحاضر",
+        "المستمر",
+        "والماضي",
+        "المستمر"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "أكمل: They ___ (look) at a car now. Yesterday they ___ (look) at a car when it ___ (start) to rain.",
+      "a": "are looking؛ were looking؛ started.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح أشرح الغرض وأعطي سبباً",
+      "a": "to + أصل الفعل يعبّر عن الغرض، وso you can / so that you can يلحقها ما يمكنك عمله. because للسبب؛ لا تخلط بين سؤال Why للدافع وسؤال What ... for? للغرض من الشيء عادة. مثال: I went to the desk to ask for help. The map is near the door so you can find the lifts. I chose this car because it was small.",
+      "keywords": [
+        "أشرح",
+        "الغرض",
+        "وأعطي",
+        "سببا"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب غرض الذهاب إلى متجر رياضي، وأخبر لماذا تفضّل المصعد في مثال خيالي. صِغ سؤالاً عن الساعة.",
+      "a": "I went to the sports shop to buy a ball. I prefer the lift because it's easier for me. What time is it?",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الساعة وترتيب أكثر من صفة",
+      "a": "في الوقت نقول ten past three = 3:10، وtwenty to four = 3:40، أو three forty. عند اجتماع صفات عديدة يأتي الرأي غالباً قبل الحجم، ثم العمر أو الشكل، ثم اللون ثم الأصل والمادة بحسب ما يناسب الاسم. لا تحشد صفات كثيرة إذا كان الوصف غير واضح. مثال: The shop opens at ten past three. He has a small, new, blue bag. She has beautiful curly black hair.",
+      "keywords": [
+        "الساعة",
+        "وترتيب",
+        "أكثر",
+        "صفة"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب 4:20 و4:45 بصيغتي past أو to. رتِّب red / small / bag.",
+      "a": "twenty past four؛ a quarter to five. | a small red bag.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح إعلان ووصف في بريد قصير",
+      "a": "في الإعلان اذكر الشيء والصفة الأساسية والمكان والوقت. استخدم أسئلة كاملة: Where is ...? Does it have ...? What time does it open? في بريد وصف صديق، قل ما يميّزه دون بيانات شخصية أو أحكام عن المظهر. مثال: Book fair at the school hall. It opens at nine. Visit the information desk to get a map. | Dear Sami, my new friend is patient and very helpful.",
+      "keywords": [
+        "إعلان",
+        "ووصف",
+        "بريد",
+        "قصير"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب إعلاناً لنادٍ يفتح عند الرابعة وفيه مكان للقراءة. اكتب سؤالين عن موقعه وساعة فتحه.",
+      "a": "Reading Club: It opens at four. It has a quiet reading room. Where is the club? What time does it open?",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح قطعة أصلية: جولة إلى مركز جديد",
+      "a": "في القراءة حدّد صفة شخص وسمة مكان وجملة للغرض. انتبه إلى الماضي المستمر الذي سبق الحدث المفاجئ. مثال: On Saturday, Yasir went to a new mall with his cousin. There was an information desk near the lift, but there was no supermarket. Yasir was looking at a car exhibit when a shop assistant asked him if he needed help. She was very patient. Yasir took a map so he could find the cinema and meet his cousin there.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "جولة",
+        "إلى",
+        "مركز",
+        "جديد"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "1. What was near the lift? 2. What facility was missing? 3. What was Yasir doing when the assistant spoke? 4. Why did he take a map?",
+      "a": "1. An information desk. 2. A supermarket. 3. He was looking at a car exhibit. 4. So he could find the cinema and meet his cousin.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الهوايات والمعدات والقصص",
+      "a": "equipment معدّات، racket مضرب، trainers حذاء رياضي، tent خيمة، camera آلة تصوير، helmet خوذة، concert حفلة موسيقية، play مسرحية، comedy عمل فكاهي، adventure story قصة مغامرة، audience جمهور. اذكر نشاطاً ومكانه أو معداته في الجملة. مثال: We need a racket to play tennis. A theatre is a place to see a play.",
+      "keywords": [
+        "الهوايات",
+        "والمعدات",
+        "والقصص"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اذكر أين نشاهد مسرحية وماذا نحتاج للتخييم، ثم ترجم audience.",
+      "a": "At a theatre. We need a tent to go camping. الجمهور.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح فعل ثم ing أو to + فعل",
+      "a": "enjoy وdislike يتبعهما فعل بصيغة ing؛ want وdecide وhope يتبعها عادة to + الفعل. like وlove قد تأتي بعدهما الصيغتان بحسب المعنى. enjoy reading، want to read؛ لا تضع enjoy to read في التدريب المعتاد. مثال: I enjoy reading adventure stories, but I want to watch a comedy this evening.",
+      "keywords": [
+        "فعل",
+        "ing",
+        "فعل"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "أكمل: She enjoys ___ (draw). We decided ___ (visit) the museum. He hopes ___ (see) a play.",
+      "a": "drawing؛ to visit؛ to see.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح التفضيل والاقتراح والرأي والنصيحة",
+      "a": "prefer X to Y للمقارنة بين شيئين، وI'd rather + أصل الفعل لتفضيل فعل. من الاقتراح: Let's + فعل، What about + ing؟ أو Why don't we + فعل؟ . should للنصيحة، وbecause لتوضيح السبب. مثال: I prefer tennis to football. I'd rather stay home. What about reading a story? You should choose a quiet place.",
+      "keywords": [
+        "التفضيل",
+        "والاقتراح",
+        "والرأي",
+        "والنصيحة"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اقترح مشاهدة فيلم بصيغتين. قل إنك تفضّل الكوميديا على المغامرة. اكتب نصيحة عن الوقت.",
+      "a": "Let's watch a film. What about watching a film? I prefer comedies to adventure films. You should check the time before you go.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح أسئلة المضارع والماضي وربط الجمل",
+      "a": "الحاضر: What does he do? الماضي: What did he do? يبقى الفعل مجرداً بعد does/did. الجملة المركّبة قد تربط فكرتين مستقلّتين بـ and/but؛ وفي الجملة المعقّدة يبيّن because/when علاقة السبب أو الزمن بفكرة أخرى. مثال: I like chess, but my brother likes tennis. I stayed home because it was raining. Did he go to a concert?",
+      "keywords": [
+        "أسئلة",
+        "المضارع",
+        "والماضي",
+        "وربط",
+        "الجمل"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "صحح: Did she watched the film? اربط «كنت تعباناً، لكن ذهبت للمسرح». ثم اربط «اخترت الفيلم، لأنه مضحك».",
+      "a": "Did she watch the film? I was tired, but I went to the theatre. I chose the film because it was funny.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح بطاقة فيلم وإعلان أو دعوة",
+      "a": "رتب بطاقة fact file: title، type، place، time، opinion. اكتب دعوة قصيرة باسم نشاط وتاريخ ومكان ورد مناسب. عند القراءة استخرج الاسم والوقت من الإعلان، لا من رقم آخر في الصفحة. مثال: Title: The Blue Bicycle. Type: comedy. Place: the school hall. Time: Thursday, 4 p.m. Would you like to come?",
+      "keywords": [
+        "بطاقة",
+        "فيلم",
+        "وإعلان",
+        "دعوة"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اكتب دعوة مختصرة لمسرحية خيالية في المدرسة السبت الساعة الخامسة، وردّ بقبول مهذّب.",
+      "a": "Would you like to see a play at school on Saturday at five?  -  Yes, I'd love to.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح قطعة أصلية: عرض يوم الجمعة",
+      "a": "رتّب جدول الفيلم والمسرحية ذهنياً. اذكر ما يفضّله كل شخص وما اتفقوا عليه. أي سياق يصلح لفهم equipment؟ مثال: Nour likes watching comedies, and Hadi enjoys reading adventure stories. On Friday they went to the school hall for a film at four. At five thirty there was a short play. Hadi decided to stay because he liked the story, but Nour wanted to go home. They agreed to meet again on Saturday for tennis; they will need rackets.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "عرض",
+        "يوم",
+        "الجمعة"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "1. When did the film start? 2. Why did Hadi stay? 3. What did Nour want to do? 4. What equipment will they need on Saturday?",
+      "a": "1. At four on Friday. 2. Because he liked the story. 3. Go home. 4. Rackets.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الحيوان وموطنه",
+      "a": "habitat موطن، marsh أهوار، mountain جبل، forest غابة، desert صحراء، insect حشرة، mammal ثدييّ، wild بريّ، endangered مهدّد. useful مفيد، harmless غير مؤذٍ، peaceful هادئ. في بطاقة الحيوان اذكر المكان، وصفاً، وغذاءً أو سلوكاً بعد التحري من المصدر. في القراءة الجهرية أبرز المقطع الأول في HAB-i-tat والمقطع الأوسط في en-DAN-gered. مثال: Some wild birds live in marshes. A habitat gives animals food and shelter.",
+      "keywords": [
+        "الحيوان",
+        "وموطنه"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اكتب بطاقة قصيرة لطائر خيالي في الأهوار: موطنه الأهوار، يعيش قرب الماء، ويستطيع الطيران. ترجم insect وdesert.",
+      "a": "Habitat: marshes. It lives near water. It can fly. | حشرة؛ صحراء.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح المقارنة والتفضيل والتساوي",
+      "a": "short → shorter → the shortest؛ beautiful → more beautiful → the most beautiful؛ good → better → the best. التساوي as + adjective + as، وعدم التساوي not as ... as. الذي يتغيّر هو تركيب الجملة لا ترتيب أسماء الحيوانات فقط. مثال: A horse is bigger than a rabbit. This trail is not as long as that one. The green path is the shortest of the three.",
+      "keywords": [
+        "المقارنة",
+        "والتفضيل",
+        "والتساوي"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "حوّل A is shorter than B إلى جملة بـ not as ... as عن A وB. واختر: This is the (better / best) of the three pictures.",
+      "a": "A is not as long as B. | best.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح الشرط الأول والثاني",
+      "a": "الأول لنتيجة مستقبلية محتملة: If + present، will + فعل. الثاني لموقف تخيّلي أو أقلّ احتمالاً: If + past، would + فعل. في النمط التدريبي كن ثابتاً: do/does أو were حسب الجملة، ولا تضف will أو would داخل شرط if ذاته. مثال: If it rains tomorrow, we will stay indoors. If I were a bird, I would fly over the marshes.",
+      "keywords": [
+        "الشرط",
+        "الأول",
+        "والثاني"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "أكمل: If we ___ (find) a guide tomorrow, we ___ (visit) the marshes. وإذا كنت خيالياً أملك أجنحة: If I ___ (have) wings, I ___ (fly).",
+      "a": "find؛ will visit. | had؛ would fly.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح عادات الماضي والملكيّة",
+      "a": "used to + فعل لعادة في الماضي تغيّرت؛ مثال used to live. صفات الملكية my/your/his/her/our/their قبل الاسم، والضمائر mine/yours/his/hers/ours/theirs من دون الاسم. its صفة لا تستعمل معها فاصلة الملكيّة، وit's اختصار it is. مثال: My uncle used to live near a forest. That camera is his. The bird has a white mark on its wing.",
+      "keywords": [
+        "عادات",
+        "الماضي",
+        "والملكي"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اختر their/theirs: This house is ___. حوّل She lived near a lake in the past, but not now باستخدام used to. اكتب أن كتاب الصور لها دون تكرار الاسم.",
+      "a": "theirs. She used to live near a lake. The photo book is hers.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح المبني للمجهول مع can؛ أسئلة الاستبيان",
+      "a": "صيغة can be + past participle تعطي إمكاناً أو وصف إجراء. يمكن أن تسأل عن حماية البيئة بـ How can ... be protected? وتنظم استبياناً قصيراً بأسئلة مثل How often do you ...? وDo you agree that ...? . وثّق الرأي دون أسماء شخصية. مثال: Wildlife can be protected by keeping habitats clean. Do you agree that schools should have paper bins?",
+      "keywords": [
+        "المبني",
+        "للمجهول",
+        "can",
+        "أسئلة",
+        "الاستبيان"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "حوّل إلى المجهول: We can protect birds. اكتب سؤال استبيان عن عدد مرات زيارة الحديقة. ثم صِغ جملة موافقة مع سبب.",
+      "a": "Birds can be protected. How often do you visit the park? I agree that parks should be protected because animals live there.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح قطعة أصلية: أصوات الأهوار",
+      "a": "اسأل نفسك لماذا شُبِّه المشهد بمرآة؛ هذه صورة لغوية وليست معلومة حرفية. ميّز بين ما تفعله الأسرة عادة وما ستفعله بشرط تحسن الطقس. مثال: On Friday, Huda and her brother stood by the marsh. The water was as smooth as a mirror. Their grandfather used to watch birds there every week. He said that birds can be protected when people keep the water clean. If the wind drops tomorrow, the children will return with their notebooks.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "أصوات",
+        "الأهوار"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "1. What was compared to a mirror? 2. What did their grandfather use to do? 3. How can birds be protected according to him? 4. When will the children return?",
+      "a": "1. The water. 2. Watch birds there every week. 3. By keeping the water clean. 4. Tomorrow if the wind drops.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح مراجعة الوصف والغرض والزمن",
+      "a": "there is للمفرد، there are للجمع؛ has للوصف بملكيّة؛ to / so you can للغرض، because للسبب. am/is/are + ing للحاضر الجاري وwas/were + ing لخلفية ماضية. مثال: There are three plants in the hall. I took a map to find the cinema. I was reading the map when the bus arrived.",
+      "keywords": [
+        "مراجعة",
+        "الوصف",
+        "والغرض",
+        "والزمن"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "صحح There is two lifts. أكمل: I was taking a photo when my friend ___ (call). اكتب غرض زيارة المكتبة.",
+      "a": "There are two lifts. called. I went to the library to borrow a book.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح مراجعة المقارنة والشرط والهواية",
+      "a": "enjoy + ing، want + to + فعل. نقول shorter than وnot as long as للمقارنة. راجع الشرطين: إذا كانت الحالة محتملة غداً، present + will؛ وإذا كانت خيالية، past + would. مثال: I enjoy swimming, but I want to learn tennis. If I were a fish, I would live in water.",
+      "keywords": [
+        "مراجعة",
+        "المقارنة",
+        "والشرط",
+        "والهواية"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "صحح He enjoys to read. حوّل River A is longer than River B إلى not as long as. أتمّ تخيّلاً: If I had a camera, ... .",
+      "a": "He enjoys reading. River B is not as long as River A. If I had a camera, I would take photos.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح استماع مكتوب: الفكرة والوقت",
+      "a": "يقرأ زميل النص مرتين دون أن تراه. في المرة الأولى حدّد موضوع الرسالة، وفي الثانية دوّن ساعة ونشاطاً وما يجب فعله عند المطر. مثال: The school nature club meets at five on Thursday. We will watch a short film about birds. If it rains, we will stay in the library. Bring a notebook to write down two new words.",
+      "keywords": [
+        "استماع",
+        "مكتوب",
+        "الفكرة",
+        "والوقت"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "ما الموضوع؟ متى اللقاء؟ ماذا يحدث إذا أمطرت؟ ولماذا يحضر التلميذ دفتراً؟",
+      "a": "A nature club meeting. At five on Thursday. They will stay in the library. To write two new words.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح قطعة أصلية: رحلة الصف القصيرة",
+      "a": "ابحث بسرعة عن موعدين ثم اقرأ لتفهم قراراً وسببه. استنتج من الدقيقة الواردة أن لديهم نصف ساعة بين الوصول والعرض. مثال: We arrived at the park at half past nine. A wildlife film started at ten. While I was looking for a seat, I saw an old friend. We enjoyed watching the film because it showed rare birds. Later we went outside to draw the trees. If the park is open next week, we will visit again.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "رحلة",
+        "الصف",
+        "القصيرة"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "1. When did they arrive? 2. What was the writer doing when they saw their friend? 3. Why did they enjoy the film? 4. How long was it between arrival and the film?",
+      "a": "1. At half past nine. 2. Looking for a seat. 3. Because it showed rare birds. 4. Thirty minutes.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح كتابة واختبار ذاتي قصير",
+      "a": "تدريب مراجعة أصلي: صحح، ثم اكتب رسالة من ثلاث جمل فيها فعل ماضٍ وغرض وتفضيل. اقرأ القصة المقرّرة بكتابك على حدة واستخدم هذا النمط للأسئلة عنها: مَن؟ ماذا؟ كيف؟ لماذا؟. مثال: I went to the mall to buy a notebook. I was looking at the books when the shop closed. I prefer small bookshops.",
+      "keywords": [
+        "كتابة",
+        "واختبار",
+        "ذاتي",
+        "قصير"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "صحح Did she visited? وThe notebook is my. ثم اكتب ثلاث جمل عن ذهابك إلى نادٍ رياضي وأنت تحب أن تتعلم السباحة.",
+      "a": "Did she visit? The notebook is mine. I went to a sports club to meet a coach. I enjoy swimming. I'd like to learn how to swim better.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح أقسام الصحيفة والبحث فيها",
+      "a": "newspaper صحيفة، magazine مجلة، headline عنوان خبر، index فهرس، article مقال، interview مقابلة، report تقرير، page صفحة، second-hand مستعمل، advert إعلان. الفهرس يقود إلى رقم القسم، والعنوان يعطي موضوع الخبر دون كل تفاصيله. مثال: The sports page is on page six. The headline says the school team won. A second-hand advert gives the price and condition.",
+      "keywords": [
+        "أقسام",
+        "الصحيفة",
+        "والبحث",
+        "فيها"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "فهرس خيالي: news 2، sport 6، adverts 9. أين تبحث عن نتيجة مباراة؟ وعن دراجة مستعملة؟",
+      "a": "Page six for the result; page nine for a second-hand bicycle advert.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح حدث قصير وسط خلفية",
+      "a": "was/were + ing لعمل مستمر في الماضي؛ past simple لحدث محدد أو متتابع. سؤال الماضي يحتاج did + الفعل، أو was/were في سؤال العمل الجاري. Who called? لا يحتاج did عندما نسأل عن فاعل الحدث نفسه. مثال: We were reading the sports page when the bell rang. What were you reading? Who rang the bell?",
+      "keywords": [
+        "حدث",
+        "قصير",
+        "وسط",
+        "خلفية"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "أكمل: While Lina ___ (write) a report, her friend ___ (arrive). اكتب سؤالاً يطلب ماذا كانت تكتب.",
+      "a": "was writing؛ arrived. What was Lina writing?",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح ضمائر الفاعل والمفعول وصيغ الأسئلة",
+      "a": "I/he/she/we/they قبل الفعل بوصفها فاعلاً عادة. me/him/her/us/them بعد الفعل أو حرف الجر حين تكون مفعولاً. سؤال مباشر: What did they sell? وسؤال الفاعل: Who sold the tickets? مثال: Sara interviewed him. He gave her a photo. They told us the result.",
+      "keywords": [
+        "ضمائر",
+        "الفاعل",
+        "والمفعول",
+        "وصيغ",
+        "الأسئلة"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "أكمل he/him: ___ interviewed the player. She phoned ___. صحّح: Did they sold the book?",
+      "a": "He؛ him. Did they sell the book?",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح المستقبل بـ will والكميات",
+      "a": "will + أصل الفعل للمستقبل أو التنبّؤ، won’t نفيه. most الغالبية، some بعض، a few عدد قليل مع الجمع. the least popular الأقل شعبية؛ the fewest votes أقل عدد من الأصوات. لا تقرأ «بعض» على أنه «معظم». مثال: Most readers liked sport; a few chose fashion. Fashion got the fewest votes. We will share the results tomorrow.",
+      "keywords": [
+        "المستقبل",
+        "will",
+        "والكميات"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "تصويت ٢٠ تلميذاً: رياضة ١٣، فن ٥، إعلان ٢. من حصل على الغالبية والأقل؟ تنبّأ بما ستنشره المجلة غداً.",
+      "a": "Sport got most votes. Adverts got the fewest votes. مثال: The magazine will publish the survey results tomorrow.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح قراءة أصلية: إعلان دراجة",
+      "a": "استخرج السعر وحال السلعة والوقت من النص، ثم لاحظ الجملة المستقبلية؛ لا تضع تفاصيل اتصال شخصية في الإعلان التدريبي. مثال: Sale notice: a blue second-hand bicycle, in good condition, for 60,000 dinars. Last week, Huda was looking at the adverts when she saw the notice. She showed it to her brother. He checked the bicycle with an adult and bought it. The school magazine will publish a short article about buying used things next Monday.",
+      "keywords": [
+        "قراءة",
+        "أصلية",
+        "إعلان",
+        "دراجة"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "1. What was for sale? 2. How much did it cost? 3. What was Huda doing when she saw the notice? 4. What will appear next Monday?",
+      "a": "1. A blue second-hand bicycle. 2. 60,000 dinars. 3. She was looking at the adverts. 4. A short article about buying used things.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح مهمة: خبر أو استبيان",
+      "a": "اكتب عنواناً، ونتيجة من رقم حقيقي في بيانات تمرينك، وجملة عن خبر وقع، وتوقّعاً. اقرأ العنوان ثم ارفع صوتك قليلاً عند الكلمة المهمة دون أن تغيّر المعنى المقروء. مثال: Library survey: Most pupils chose adventure stories. A few chose news articles. The class interviewed two readers. The results will appear on Friday.",
+      "keywords": [
+        "مهمة",
+        "خبر",
+        "استبيان"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "تصويت عشرين شخصاً: ١٥ اختاروا الرياضة و٥ القراءة. اكتب عنواناً وجملتين عن النتيجة وجملة مستقبلية.",
+      "a": "Spare-Time Survey. Most pupils chose sport. Five pupils chose reading. We will print the results on Friday.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح المهن وأماكن العمل والتعليم",
+      "a": "career مسار مهني، occupation مهنة، qualifications مؤهلات، workplace مكان عمل، education تعليم، firefighter رجل/امرأة إطفاء، mechanic ميكانيكي، lawyer محامٍ، engineer مهندس، receptionist موظف استقبال. اذكر أين يعمل الشخص وما يفعله، لا اسم المهنة فقط. مثال: A mechanic works in a garage and repairs vehicles. A librarian works in a library and helps readers.",
+      "keywords": [
+        "المهن",
+        "وأماكن",
+        "العمل",
+        "والتعليم"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "اذكر أين تعمل ممرضة غالباً وماذا تفعل. ثم صفّ مهنة صحفي بجملة واحدة.",
+      "a": "A nurse often works in a hospital and cares for patients. A journalist writes or reports news.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح الخطط: going to + مصدر",
+      "a": "be going to + أصل الفعل لخطة أو نية: I'm going to study. للاستفهام قدّم am/is/are. عند ذكر وقت بخطة مرتبطة بـ when يأتي المضارع غالباً بعدها. هذه أمثلة لدراسة اللغة لا وصفة لمسار مهني واحد. مثال: What are you going to study?  -  I'm going to study science. When I finish school, I'm going to ask about training courses.",
+      "keywords": [
+        "الخطط",
+        "going",
+        "مصدر"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "حوّل She is going to visit the fire station إلى سؤال. اكتب خطة لدراسة الإنكليزية بعد المدرسة.",
+      "a": "Is she going to visit the fire station? When I finish school, I'm going to study English.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح جملة الصلة: who وwhich وthat",
+      "a": "جملة الصلة التحديدية تميّز الشخص أو الشيء ولا تُفصل عنها بفاصلة. who للأشخاص، which للأشياء، ويمكن استعمال that في كثير من هذه الحالات. لا تكرر الضمير إذا كان اسم الصلة نفسه فاعل الجملة: the pupil who writes ... لا who she writes. مثال: A firefighter is a person who helps in emergencies. This is the tool which fixes the problem. I read a guide that explains the course.",
+      "keywords": [
+        "جملة",
+        "الصلة",
+        "who",
+        "وwhich",
+        "وthat"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "صِل: This is a technician. He repairs computers. ثم صِل: It's a book. It describes jobs.",
+      "a": "This is the technician who repairs computers. It's a book which describes jobs. ويصح that في المثالين.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح أدوات الأسماء: a/an أو دون أداة",
+      "a": "a/an للوظيفة المفردة حسب أول صوت: a mechanic، an engineer، a university student. نقول Engineers work ... بلا أداة إذا نتكلم عن المهنة عموماً، وكذلك Education is important حين نستعمل education بصورة عامّة. لا تضع a/an قبل جمع. مثال: She's an electrician. Her brother is a teacher. Mechanics often use tools.",
+      "keywords": [
+        "أدوات",
+        "الأسماء",
+        "دون",
+        "أداة"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "أكمل a/an/∅: She's ___ architect. ___ Lawyers study law. He is ___ university student.",
+      "a": "an؛ بلا أداة ∅؛ a.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح قطعة أصلية: نصيحة للمتدرّب",
+      "a": "حدّد من ينصح مَن وما خطته، واستخرج من النص الجملة التي تصف المِهنة بدل ترجمة كلمات منفردة. مثال: Amir wants a job that lets him help people. He spoke to a nurse who works near his school. She explained that nurses often work in teams. Amir is going to learn more about health careers at a school event next month. He also plans to ask his teacher for advice about useful subjects.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "نصيحة",
+        "للمتدر"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "1. What kind of job does Amir want? 2. Who did he talk to? 3. Where will he learn more? 4. What advice does he want from his teacher?",
+      "a": "1. A job that lets him help people. 2. A nurse who works near his school. 3. At a school event next month. 4. Advice about useful subjects.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح كتابة خطة أو تدوينة مهنية",
+      "a": "أجزاء قصيرة: المهنة والسبب، مهارة تمتلكها، خطة محددة وتوقيت، وسؤال طلب نصيحة. صيغة الطلب: Could you tell me ...? . لا تكتب اسماً حقيقياً أو رقم هاتف عند مشاركة التمرين. مثال: I want to be a journalist because I like asking questions. I'm good at writing. I'm going to join the school magazine next term. Could you tell me which subjects would help?",
+      "keywords": [
+        "كتابة",
+        "خطة",
+        "تدوينة",
+        "مهنية"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "اكتب تدوينة لفتاة خيالية تحب التصميم وتريد أن تكون مهندسة وتسأل عن مواد مناسبة.",
+      "a": "I want to be an engineer because I enjoy design. I'm good at drawing plans. I'm going to practise more next term. Could you tell me which school subjects might help?",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح الدول والجنسيات ووسائل السفر",
+      "a": "Iraq/Iraqi، France/French، Turkey/Turkish، Japan/Japanese، Egypt/Egyptian. airport مطار، railway station محطة قطار، fare أجرة، journey رحلة، passenger راكب. by train/plane/bus عادةً لوسيلة التنقل؛ on foot للمشي. اسأل عن الجنسية بـ What nationality ...? وعن البلد بـ Where ... from? . مثال: Mira is from Iraq. She's Iraqi. She is travelling by train.",
+      "keywords": [
+        "الدول",
+        "والجنسيات",
+        "ووسائل",
+        "السفر"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "اكتب جنسية مصريّ ويابانيّ، واسأل كيف سافر الفتى ثم أجب بأنه سافر بالحافلة.",
+      "a": "He's Egyptian. He's Japanese. How did he travel?  -  He travelled by bus.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح الظروف وترتيبها",
+      "a": "ظرف التكرار مثل often يأتي قبل الفعل العادي وبعد be غالباً. ظروف المكان والوقت التي تأتي في النهاية تُكتب كثيراً بترتيب مكان ثم وقت؛ يمكن تقديم الوقت للتوكيد. already وjust توضعان عادة بعد have وقبل التصريف الثالث، وyet غالباً في آخر النفي أو السؤال. مثال: I often travel by bus. She is always on time. They met at the airport yesterday. He has just called.",
+      "keywords": [
+        "الظروف",
+        "وترتيبها"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "رتِّب often / travels / Aya. أعد ترتيب arrived / yesterday / at the station / We. أين تضع yet في He hasn't called؟",
+      "a": "Aya often travels. We arrived at the station yesterday. He hasn't called yet.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح المضارع التام أو الماضي المحدد",
+      "a": "have/has + past participle للتجربة دون تعيين وقت منتهٍ، أو لنتيجة مرتبطة بالحاضر. إذا ذكرت أمس أو وقتاً ماضياً منتهياً فاستعمل الماضي البسيط. Have you ever ...? يسأل عن أي وقت حتى الآن، وWhen did ...? يطلب تاريخاً. مثال: I've been to Basra twice. I went there in April last year. Have you seen the timetable yet?",
+      "keywords": [
+        "المضارع",
+        "التام",
+        "الماضي",
+        "المحدد"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "اختر: I (have visited / visited) the museum yesterday. اكتب سؤالاً عن تجربة السفر بالطائرة، ثم جواباً قصيراً ووقتاً للسفر الماضي.",
+      "a": "visited. Have you ever travelled by plane?  -  Yes, I have. I travelled by plane last summer.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح المجهول في الحاضر والماضي",
+      "a": "am/is/are + past participle للمضارع؛ was/were + past participle للماضي. استخدم المجهول عند وصف وسيلة أو شيء أو عملية من دون التركيز على المنفّذ. متى يجب تعيين الفاعل؟ إذا كان ضرورياً لفهم الخبر أضفه بعد by. مثال: Tickets are sold at the station. The old bridge was built in 1980. The guide is printed in two languages.",
+      "keywords": [
+        "المجهول",
+        "الحاضر",
+        "والماضي"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "حوّل إلى المجهول: People speak French in many places. They opened the station in 2010.",
+      "a": "French is spoken in many places. The station was opened in 2010.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح الاعتذار والردّ واختيار الرحلة",
+      "a": "I'm sorry I’m late أو I'm sorry about the delay للاعتذار؛ That's all right / No problem ردّ. Could you tell me ...? للسؤال بأدب. قارن بطاقة سفر خيالية بحسب الأجرة، المدّة وحاجات المسافر، لا السعر وحده. مثال: I'm sorry about the delay. Could you tell me when the bus leaves?  -  That's all right. It leaves at ten.",
+      "keywords": [
+        "الاعتذار",
+        "والرد",
+        "واختيار",
+        "الرحلة"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "حافلة: ٣٠ دقيقة و٥ آلاف؛ قطار: ٤٥ دقيقة و٣ آلاف. أيّهما أسرع؟ أيّهما أرخص؟ اعتذر عن التأخر.",
+      "a": "The bus is faster. The train is cheaper. I'm sorry I'm late.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح قطعة أصلية: رحلة دراسية",
+      "a": "استخرج وقتاً وظرفاً، وميّز بين جملة في الماضي المجهول وجملة في المضارع التام. استخدم were في جواب جمع إذا لزم. مثال: Mariam has been to Basra three times. Last Friday she went there by bus for a class trip. The tickets were bought the day before. A short guide is printed in Arabic and English. Mariam arrived at the bus station at seven, but her cousin was late. He said, ‘I'm sorry about the delay.’ They reached the museum before nine.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "رحلة",
+        "دراسية"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "1. How many times has she been to Basra? 2. How did she go last Friday? 3. When were the tickets bought? 4. What did her cousin say?",
+      "a": "1. Three times. 2. By bus. 3. The day before. 4. He said he was sorry about the delay.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح أربط الزمن بالسياق",
+      "a": "عادة: present simple، حدث سابق منتهٍ: past simple، خلفية مستمرة: past continuous، تجربة بلا تاريخ: present perfect، خطة: going to، تنبؤ: will. انتبه إلى الصيغة النحوية والقرينة لا إلى كلمة واحدة فقط. مثال: I've visited the museum. I went there last May. I was looking at the map when I saw my friend. I'm going to visit it again.",
+      "keywords": [
+        "أربط",
+        "الزمن",
+        "بالسياق"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "اختر: She (has arrived / arrived) yesterday. We (were reading / read) while the guide was talking لوصف فعلين جاريين. احكِ خطة باستخدام going to.",
+      "a": "arrived؛ were reading. مثال: I'm going to read a book about wildlife tomorrow.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح تصحيح شامل: الصلة والتماثل والمجهول",
+      "a": "who للشخص وwhich/that للشيء في الجمل التحديدية، as ... as للتساوي، والمجهول يستخدم be + التصريف الثالث. أسئلة الماضي بعد did تأخذ المصدر. لا تخلط would للشرط التخييلي مع will للشرط المحتمل. مثال: The guide who helps us is kind. This trip is as long as the last one. The tickets were printed yesterday.",
+      "keywords": [
+        "تصحيح",
+        "شامل",
+        "الصلة",
+        "والتماثل",
+        "والمجهول"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "صحح The poster was print. Who did took the photo? ثم اكتب شرطاً: لو كنت طائراً لطرت فوق النهر.",
+      "a": "The poster was printed. Who took the photo? If I were a bird, I would fly over the river.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح استماع مكتوب ونطق",
+      "a": "يقرأ زميل الفقرة مرتين. ركز أولاً على الفكرة، ثم دوّن زمن الوصول والطريقة. في نطق الأعداد الإنجليزية لاحظ نبر نهاية thirteen ونبر بداية thirty في كثير من السياقات؛ يقرأ الزميل 13 و30 متعاقبين ثم تشير إلى الرقم الصحيح. مثال: The club trip is on Thursday. Thirteen pupils are going. The bus leaves at seven thirty and arrives at eight fifteen. The guide will meet the pupils at the door.",
+      "keywords": [
+        "استماع",
+        "مكتوب",
+        "ونطق"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "كم تلميذاً؟ كيف يسافرون؟ وقت المغادرة؟ ووقت الوصول؟ وأي كلمة هي ٣٠: thirteen أو thirty؟",
+      "a": "Thirteen. By bus. At seven thirty. At eight fifteen. thirty = 30.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح قطعة أصلية: فقرة لعدد جديد",
+      "a": "استخرج الحدث وسبب العمل وما سيفعلونه لاحقاً. في سؤال inference اربط وجود استبيان برغبة الفريق في إعطاء القراء ما يفضّلون. مثال: The school magazine was printed on Monday. It includes a report about where pupils like to travel. Most voted for trips by bus, but a few selected train journeys. While Salim was interviewing a teacher, the photographer arrived with a map. The team is going to use it in the next issue so readers can compare the routes.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "فقرة",
+        "لعدد",
+        "جديد"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "1. When was the magazine printed? 2. Which way of travelling was the most popular? 3. What was Salim doing when the photographer arrived? 4. Why will the team use the map?",
+      "a": "1. On Monday. 2. Travelling by bus. 3. Interviewing a teacher. 4. So readers can compare the routes.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح إنشاء ختامي ومراجعة الترقيم",
+      "a": "اكتب خمس جمل: خبر ماضٍ، سبب، شيء تمّ طبعه أو إرساله، خطة مستقبلية، وسؤال قصير. إذا أردت مراجعة قصص الكتاب، دوّن عنوان القصة المقرّرة، شخصياتها، حدثين ونتيجة؛ الأنشطة هنا ليست إعادة نشر للقصص أو الأسئلة الوزارية. مثال: I went to a museum. I wanted to learn about birds. A map was given to me. I'm going to write a report. Would you like to read it?",
+      "keywords": [
+        "إنشاء",
+        "ختامي",
+        "ومراجعة",
+        "الترقيم"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "اكتب عن زيارة معرض للسيارات بهدف التعرف إلى المهن؛ قل إن الصور أُرسلت أمس، وستكتب عنها إعلاناً، واسأل إن أراد صديق قراءته.",
+      "a": "I went to a car show. I wanted to learn about jobs. The photos were sent yesterday. I'm going to write an advert. Would you like to read it?",
+      "keywords": [],
+      "unit": 8
+    }
+  ],
+  "sources": []
+}

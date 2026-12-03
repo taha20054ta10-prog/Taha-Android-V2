@@ -88,7 +88,8 @@ for(const [id,books] of filesByGrade){
   if(!books.length)continue;
   const grade=labels.get(id);
   const listing='<section class="taha-sheet"><h2>المواد المنشورة</h2><div class="taha-grid">'+books.map(b=>'<article class="taha-card"><h3><a href="'+esc(b.file)+'">'+esc(b.title)+'</a></h3><p>'+esc(b.description)+'</p>'+(b.legacy?'<span class="taha-tag">إصدار سابق</span>':'<span class="taha-tag">PDF A4 · '+new Intl.NumberFormat('ar-IQ').format(b.pages)+' صفحة</span>')+'</article>').join('')+'</div></section>';
-  add(gradePath(id),layout(gradePath(id),'ملازم '+grade,'الملازم الأصلية المنشورة لمواد '+grade+'.','<a href="by-grade.html">كل الصفوف</a>',cover(series,grade,'<p>نتائج النشر المؤكدة لهذا الصف. لا تُعرض روابط لملفات غير متاحة.</p>',true)+listing));
+  const scopeNote=typeof manifest.gradeNotes?.[id]==='string' ? '<p>'+esc(manifest.gradeNotes[id])+'</p>' : '';
+  add(gradePath(id),layout(gradePath(id),'ملازم '+grade,'الملازم الأصلية المنشورة لمواد '+grade+'.','<a href="by-grade.html">كل الصفوف</a>',cover(series,grade,'<p>نتائج النشر المؤكدة لهذا الصف. لا تُعرض روابط لملفات غير متاحة.</p>'+scopeNote,true)+listing));
   for(const b of books.filter(b=>!b.legacy)){
     const ids=new Set();
     const units=b.units.map((unit,i)=>{
