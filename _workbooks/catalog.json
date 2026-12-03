@@ -295,6 +295,94 @@
       "ratingRegistered": true,
       "verifiedVersion": "الإصدار الأول",
       "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "islamic",
+      "pages": 15,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "arabic",
+      "pages": 41,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "english",
+      "pages": 21,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "math",
+      "pages": 19,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "physics",
+      "pages": 10,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "chemistry",
+      "pages": 10,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "biology",
+      "pages": 12,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "social",
+      "pages": 30,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "computer",
+      "pages": 17,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "ethics",
+      "pages": 14,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-1",
+      "slug": "french",
+      "pages": 12,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     }
   ]
 }

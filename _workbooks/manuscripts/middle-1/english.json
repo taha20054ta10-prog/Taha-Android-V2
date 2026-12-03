@@ -1,0 +1,388 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "grade": "الأول المتوسط",
+  "subject": "اللغة الإنكليزية",
+  "author": "طه علي الزرجاوي",
+  "publisher": "طه أندرويد",
+  "description": "ملزمة مراجعة أصلية للوحدات الثماني من English for Iraq 1st Intermediate Student’s Book. تحقّقنا من شعار وزارة التربية العراقية، وفهرس طبعة Garnet المنقّحة 2021 (صدرت أولاً 2014) وصفحة النشر في النسخة المتداولة بعنوان 2027. لا ندّعي نسخة مستقلة 2026-2027. القراءات والشروح والتدريبات من إعداد الملزمة، لا نصوص الكتاب أو تسجيلاته، ولا حلّ لكتاب النشاط.",
+  "units": [
+    {
+      "title": "الوحدة ١  /  My spare time",
+      "topics": [
+        {
+          "title": "الهوايات والعطلة",
+          "explain": "spare time وقت الفراغ، scrapbook ألبوم ذكريات، camping التخييم، fishing صيد السمك، go away يسافر، stay at home يبقى في البيت، visit a museum يزور متحفاً. استخدم boring لوصف شيء مملّ وbored لوصف شعور شخص بالملل.",
+          "example": "In my spare time, I collect old postcards. Last holiday, we stayed at home. The film was boring, so I felt bored.",
+          "practice": "ترجم scrapbook. اكتب جملة عن هوايتك الآن وجملة عن عطلتك الماضية. أكمل: The long wait was (bored / boring).",
+          "answer": "ألبوم ذكريات. مثال: I draw in my spare time. Last summer, I went camping. | boring."
+        },
+        {
+          "title": "المضارع والماضي البسيط",
+          "explain": "المضارع البسيط للعادة: I walk / she walks. الماضي البسيط لحدث انتهى: I walked / she went. في سؤال الماضي نستعمل did ثم أصل الفعل، وكذلك بعد didn't: Did she go? ولماذا؟ Why did she go?",
+          "example": "I usually read at night. Yesterday I read a comic. Did you read it yesterday?  -  No, I didn't.",
+          "practice": "صحّح: Did Ali went to the zoo? اختر: She usually (visits / visited) her aunt on Fridays. حوّل We played chess إلى نفي.",
+          "answer": "Did Ali go to the zoo? | visits. | We didn't play chess."
+        },
+        {
+          "title": "الماضي المستمر وخلفية القصة",
+          "explain": "was/were + verb-ing لعمل كان جارياً في الماضي. نستخدم الماضي البسيط لحدث قصير وقع وسطه. يمكن استعمال while قبل العمل الجاري وwhen قبل لحظة الحدث.",
+          "example": "While Huda was drawing by the river, it started to rain. We were packing our bags when the bus arrived.",
+          "practice": "أكمل: I ___ (read) when the lights ___ (go) out. اكتب جملة while عن رؤية صديق أثناء المشي.",
+          "answer": "was reading؛ went. مثال: While I was walking home, I saw my friend."
+        },
+        {
+          "title": "السؤال عن التكرار والملكيّة",
+          "explain": "How often? يسأل عن التكرار؛ once a week مرّة أسبوعياً؛ twice a month مرتين شهرياً. always/usually/often/sometimes/never تأتي غالباً قبل الفعل العادي وبعد be. للملكيّة ’s مع الاسم أو mine/yours/his/hers/ours/theirs من دون اسم بعده.",
+          "example": "I usually read after lunch. We are often at home on Fridays. Whose scrapbook is this?  -  It's Salim's. It's his.",
+          "practice": "أعد ترتيب: draws / often / Rasha. حوّل This is my notebook إلى مقابل بلا notebook. صِغ سؤال تكرار الذهاب إلى الحديقة.",
+          "answer": "Rasha often draws. It's mine. How often do you go to the park?"
+        },
+        {
+          "title": "صوت الكلمة وطريقة القراءة",
+          "explain": "النبر هو إبراز مقطع من الكلمة. example: HOL-i-day يبدأ بمقطع منبور. استمع للفارق بين s في see وsh في she. في السؤال اقرأ العبارة كاملة وميّز بين الكلمات الخبرية والكلمات المفتاحية.",
+          "example": "Say: see / she; sip / ship. Read aloud: How often do you go swimming?",
+          "practice": "ضع see أو she: ___ is taking photos. I can ___ a boat. طبّق القراءة بصوت واضح على السؤال ثم أجب بعبارة once a week.",
+          "answer": "She؛ see. I go swimming once a week."
+        },
+        {
+          "title": "قطعة أصلية: دفتر العطلة",
+          "explain": "اقرأ مرة للفكرة العامة، ثم ضع خطاً تحت جملة فيها عمل جارٍ قطعه حدث. ابحث بعدها عن دليل الملكيّة والعادة.",
+          "example": "Last holiday, Rana and her cousin Sami visited a village near a river. Rana was putting a photo in her scrapbook when a gust of wind blew it onto the path. Sami picked it up. Rana usually takes photos on trips, but Sami prefers drawing. He drew the river and gave the picture to her.",
+          "practice": "1. Where did they go? 2. What was Rana doing when the wind blew? 3. Whose scrapbook was it? 4. What does Sami prefer?",
+          "answer": "1. A village near a river. 2. She was putting a photo in her scrapbook. 3. It was Rana's. 4. He prefers drawing."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  Dates and seasons",
+      "topics": [
+        {
+          "title": "المواسم ونشرة الطقس",
+          "explain": "spring ربيع، summer صيف، autumn خريف، winter شتاء؛ forecast توقّع الطقس، fog ضباب، snow ثلج، cloudy غائم، windy عاصف، freezing شديد البرودة، mild معتدل. صِف الطقس بـ It's + صفة؛ وسيكون في المستقبل بـ It will be.",
+          "example": "It's cloudy this evening. It will be cold tomorrow morning. It won't be windy.",
+          "practice": "حوّل «اليوم ضبابي» إلى توقّع للغد. اسأل إن كان الطقس ممطراً غداً وأجب بالنفي.",
+          "answer": "It will be foggy tomorrow. Will it be rainy tomorrow?  -  No, it won't."
+        },
+        {
+          "title": "الشهور وتوقيت الموعد",
+          "explain": "January، February، March، April، May، June، July، August، September، October، November، December. نستعمل in مع الشهر أو الفصل، on للتاريخ أو اليوم، at للساعة؛ in the morning / in the evening لكن at night.",
+          "example": "The festival is on 21 March at nine o'clock. It is in spring.",
+          "practice": "أكمل in/on/at: ___ January، ___ Friday، ___ 8:30. اكتب ٢١ آذار بصيغة إنكليزية ثم اقرأه ترتيبيّاً.",
+          "answer": "in January؛ on Friday؛ at 8:30. 21 March / the twenty-first of March."
+        },
+        {
+          "title": "التواريخ والأعداد الترتيبيّة",
+          "explain": "first، second، third، fourth؛ fifth، eighth، ninth، twelfth؛ twentieth، twenty-first، thirty-first. يحتاج معظمها th، لكن هناك استثناءات في الكتابة. أسماء الشهور وأيام الأسبوع تبدأ بحرف كبير.",
+          "example": "The first lesson is on 2 October (the second of October). The second meeting is on 31 October.",
+          "practice": "اكتب 3rd و12th و20th بالكلمات. صحّح تاريخاً مع حرف الجر: in 8 may.",
+          "answer": "third، twelfth، twentieth. on 8 May."
+        },
+        {
+          "title": "قارن بين أماكن وأزمنة",
+          "explain": "صفة قصيرة: cold → colder → the coldest. صفة طويلة: exciting → more exciting → the most exciting. good → better → the best. نستعمل than للمقارنة، وthe قبل التفضيل المعتاد. مثال على رياضة شتاء: bobsleighing سباق زلّاجات جماعي على مضمار جليدي.",
+          "example": "Winter is colder than autumn. That is the fastest team in the race.",
+          "practice": "قارن سرعة أ وب: أ أسرع. اختر: It is the (more / most) exciting event. اكتب صيغة التفضيل من good.",
+          "answer": "A is faster than B. | most. | the best."
+        },
+        {
+          "title": "وصف مناسبة أو يوم خاص",
+          "explain": "اكتب تاريخاً، ومكاناً، وما يحدث عادةً، ثم عبارة مستقبلية عند الحاجة. كلمات: festival مهرجان أو مناسبة، celebration احتفال، visit relatives يزور الأقارب، greetings تحيّات. قد تختلف عادات المناسبة بين الأسر، فصف مثالاً محدّداً.",
+          "example": "This year, our family will visit our relatives for Eid. We will meet in the afternoon.",
+          "practice": "اكتب ثلاثة أسطر عن سوق شتوي يوم السبت، سيُقام الساعة الرابعة، وقد يكون الجو بارداً.",
+          "answer": "Our winter market is on Saturday. It will open at four in the afternoon. It will probably be cold."
+        },
+        {
+          "title": "قطعة أصلية: طقس المعرض المدرسي",
+          "explain": "حدّد في قراءة جدول متخيّل العرض الداخلي والخارجي. استخرج من النص سبب اختيار الصف نشاطاً داخليّاً.",
+          "example": "The school fair is on 17 November. It will open at ten in the morning. The weather forecast says it will be windy. The teachers will move the art show indoors, but the sports race will still be outdoors if it is safe. Rana thinks the art show will be the most interesting part.",
+          "practice": "1. When will the fair open? 2. What is the forecast? 3. Which activity will move indoors? 4. Which part interests Rana most?",
+          "answer": "1. On 17 November at ten. 2. It will be windy. 3. The art show. 4. The art show."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  What have you done today?",
+      "topics": [
+        {
+          "title": "المضارع التام: الإثبات والنفي",
+          "explain": "have/has + التصريف الثالث. نستعمله لخبر ماضٍ له علاقة بالحاضر أو وقت لم يُحدّد أو لم ينتهِ. finished, cleaned للتصريفات المنتظمة؛ done, made, seen, written للتصريفات غير المنتظمة. I have → I've، He has → He's قبل التصريف الثالث.",
+          "example": "I've finished my poster. She hasn't written the title yet. He's made a new plan.",
+          "practice": "أكمل: Rana ___ (finish) the work. We ___ (not/write) the questions yet. اذكر التصريف الثالث لـ see وdo.",
+          "answer": "has finished؛ haven't written؛ seen، done."
+        },
+        {
+          "title": "سؤال وجواب قصير",
+          "explain": "قدّم Have أو Has على الفاعل: Have they cleaned the room? الجواب Yes, they have أو No, they haven't. already لعمل تمّ من قبل، yet شائع في السؤال والنفي بمعنى «بعد/حتى الآن».",
+          "example": "Has Amir started the project yet?  -  Yes, he has. He's already drawn the plan.",
+          "practice": "اسأل إن كانت سلمى قد غسلت الأكواب وأجب بالنفي. اكتب أن الأطفال انتهوا من إعداد اللوحة.",
+          "answer": "Has Salma washed the cups yet?  -  No, she hasn't. The children have finished making the poster."
+        },
+        {
+          "title": "الشعور والتعبير عن العمل",
+          "explain": "worried قَلِق، tired متعب، proud فخور، upset منزعج، helpful متعاون، clever ذكي. الصفات بعد feel أو look تصف الحال. يُمكن فتح حديث لطيف بـ What's the matter? وإظهار الدعم بـ Can I help?",
+          "example": "What's the matter?  -  I'm worried about my work. Can I help you with the first question?",
+          "practice": "اختر: Sara seems (careful / carefully) with school equipment. اكتب عرض مساعدة لصديق متعب.",
+          "answer": "careful، لأنها صفة تصف سارة بعد seems. Can I help you with the work?"
+        },
+        {
+          "title": "ظرف الطريقة ونهايات الماضي",
+          "explain": "careful → carefully، quiet → quietly، angry → angrily، fast → fast وليس fastly. في نطق -ed: /t/ في walked، /d/ في played، /ɪd/ في wanted. القاعدة الصوتية تعتمد على آخر صوت في أصل الكلمة، لا على آخر حرف مكتوب.",
+          "example": "She opened the box carefully. He spoke quietly. We moved fast.",
+          "practice": "حوّل quick وslow وhappy إلى ظروف. صَنِّف looked وcleaned وneeded حسب /t/ و/d/ و/ɪd/.",
+          "answer": "quickly؛ slowly؛ happily. looked: /t/؛ cleaned: /d/؛ needed: /ɪd/."
+        },
+        {
+          "title": "تعاون وحل مشكلة بأسلوب قصصي",
+          "explain": "problem مشكلة، solution حلّ، invention اختراع، carry يحمل، collect يجمع، idea فكرة، share يشارك. لعرض رأيك قل I think ... because ... . في قصة قصيرة: قرّر من الشخصية، المشكلة، المحاولة، النتيجة.",
+          "example": "I think the wheel will help because it makes the cart easier to move.",
+          "practice": "صف مشكلة كتب ثقيلة. اقترح استخدام عربة مع سبب. اكتب ثانيةً جملة ماضٍ تبيّن النتيجة.",
+          "answer": "The books are heavy. I think we should use a cart because it can carry several books. We moved the books quickly."
+        },
+        {
+          "title": "قطعة أصلية: عربة المكتبة",
+          "explain": "استخرج ما أنجزه الأطفال حتى الآن والمشكلة التي واجهوها. في سؤال الظرف ابحث عن كلمة تجيب عن «كيف؟».",
+          "example": "The library class has collected thirty books. They haven't put them on the shelf yet because the boxes are heavy. Muna has drawn a simple plan for a cart. Her friends have found a cart and moved the boxes carefully. They feel proud because they have helped each other.",
+          "practice": "1. How many books have they collected? 2. Why haven't they put them on the shelf yet? 3. What has Muna drawn? 4. How did they move the boxes?",
+          "answer": "1. Thirty. 2. Because the boxes are heavy. 3. A simple plan for a cart. 4. Carefully."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  Review 1",
+      "topics": [
+        {
+          "title": "اختيار الزمن من السياق",
+          "explain": "عادة = مضارع بسيط؛ وقت منتهٍ مثل yesterday = ماضٍ بسيط؛ خلفية مقاطَعة = ماضٍ مستمر؛ نتيجة مرتبطة بالحاضر أو تجربة دون وقت محدد = مضارع تام؛ تنبؤ = will. افحص معنى الجملة قبل اختيار علامة الزمن.",
+          "example": "We usually walk. Yesterday, it rained while we were walking. We've dried our coats. I think tomorrow will be sunny.",
+          "practice": "اختر: Yesterday she (went / has gone). I (was reading / read) when the bell rang. We (have finished / finished) the task, so it's ready now من دون وقت ماضٍ محدّد.",
+          "answer": "went؛ was reading؛ have finished."
+        },
+        {
+          "title": "كلمة مجهولة؟ خمّن بالدليل",
+          "explain": "أحياناً يشرح السياق معنى كلمة بالضد أو المثال أو نتيجة الفعل. لا تَعُدّ التخمين يقيناً؛ افحص هل ينسجم المعنى مع بقية الجمل. دوّن الكلمة مع جملة لا تُحفَظ وحدها.",
+          "example": "The room was tiny: two chairs filled most of it. يمكن استنتاج أن tiny تعني صغير جداً.",
+          "practice": "اختر معنى soaked من هذا السياق: The bags were soaked after the heavy rain; water dripped from them. هل تعني جافة، مبللة جداً، أم ثقيلة فقط؟ ما الدليل؟",
+          "answer": "مبللة جداً؛ المطر الغزير والماء المتساقط من الحقائب."
+        },
+        {
+          "title": "اجعل الكتابة أقرب إلى قصة",
+          "explain": "ابدأ بوقت ومكان. صف خلفية بالماضي المستمر وأدخل حدثاً بالماضي البسيط. أضف صفة أو ظرفاً يوضح ولا يكرّر؛ استعمل then أو finally. في القراءة الجهرية غيّر نبرة الصوت عند انتقال الشعور من القلق إلى الارتياح.",
+          "example": "At noon, we were waiting at the bus stop when a dog ran past. It looked worried. Then its owner called, and the dog stopped.",
+          "practice": "اكتب ثلاث جمل عن دفتر سقط بينما كنت تمشي، ثم ساعدك صديق. استعمل carefully أو quickly.",
+          "answer": "I was walking home when my notebook fell. My friend picked it up quickly. I thanked her and checked the pages carefully."
+        },
+        {
+          "title": "قطعة أصلية: الدفتر على المقعد",
+          "explain": "اقرأ لتعرف الحدث الذي قطع عمل علي؛ ثم استنتج من الفقرة كيف تبدّل شعوره. لا تجب بكلمة من خارج سياق القصة.",
+          "example": "Ali was waiting for the bus when he saw a notebook on a bench. He was worried because the owner's name looked wet and hard to read. He opened the dry last page and found a class number. At school, a teacher helped him return it. Ali felt pleased when the owner smiled.",
+          "practice": "1. What was Ali doing? 2. Why was he worried? 3. What helped him find the class? 4. How did he feel at the end?",
+          "answer": "1. Waiting for the bus. 2. The owner's name was hard to read. 3. A class number on the last page. 4. Pleased."
+        },
+        {
+          "title": "تثبيت سريع: التكرار والموعد والملكيّة",
+          "explain": "ضع ظرف التكرار في موضعه، وon مع التاريخ، وmine/hers إذا حذف الاسم. ثم راجع قول الفعل بصوت واضح قبل الإجابة عن صح/خطأ.",
+          "example": "She's often in the library. The meeting is on 7 June. That green bag is hers.",
+          "practice": "رتّب always / he / visits / his grandpa. صحّح at 12 July. حوّل That is our room إلى صيغة ضمير الملكيّة دون room.",
+          "answer": "He always visits his grandpa. on 12 July. That is ours."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥  /  Other countries",
+      "topics": [
+        {
+          "title": "الدول والطبيعة والمنتجات",
+          "explain": "country دولة، capital عاصمة، coast ساحل، mountain range سلسلة جبال، industry صناعة، product مُنتَج، export يصدّر، grow يزرع، produce ينتج. استعمل ما تتحقق منه من خريطة أو جدول، لا تستنتج منتَج بلد من موقعه وحده.",
+          "example": "Iraq is in Western Asia. Baghdad is its capital. Our practice chart lists rice as a product of Country A.",
+          "practice": "ترجم industry وproduct. استعمل الجدول التدريبي: بلد أ يزرع الشاي، بلد ب ينتج سيارات. اكتب جملتين.",
+          "answer": "صناعة، منتج. Country A grows tea. Country B produces cars."
+        },
+        {
+          "title": "تجارب بلا وقت: ever وnever",
+          "explain": "نسأل Have you ever + past participle? لمعرفة إن حدثت تجربة في أي وقت إلى الآن. never تعني أنه لم يحدث مطلقاً؛ لا تجمعها مع haven't عند هذا المعنى. been to زار وعاد في السياق المعتاد، أما gone to فقد ذهب ولا يزال غائباً في سياق الفرق.",
+          "example": "Have you ever been to Erbil?  -  Yes, I have. I've never been to Japan.",
+          "practice": "صِغ سؤالاً عن تجربة السفر بالقطار وأجب بالنفي مع never. صحح: I haven't never visited a museum.",
+          "answer": "Have you ever travelled by train?  -  No, I've never travelled by train. I've never visited a museum."
+        },
+        {
+          "title": "حين أذكر الموعد: ماضٍ بسيط",
+          "explain": "Have you seen ...? يسأل عن وجود تجربة. إذا تبيّن وقتها المنتهي مثل last May أو in 2024 قل I saw ... لا I have seen ... last May. التبديل بين الزمنين طبيعي من سؤال التجربة إلى تفاصيلها.",
+          "example": "Have you ever visited a castle?  -  Yes, I have. I visited one last spring.",
+          "practice": "صحح: I have travelled there in 2023. اسأل عن تجربة زيارة متحف وأجب أنك زرته أمس.",
+          "answer": "I travelled there in 2023. Have you ever visited a museum?  -  Yes, I have. I visited one yesterday."
+        },
+        {
+          "title": "مقارنة من أرقام وجدول",
+          "explain": "cold → colder → the coldest، dry → drier → the driest، beautiful → more beautiful → the most beautiful، bad → worse → the worst. اقصر المقارنة على ما يثبته الجدول: كمية المطر لا تُمكّن دائماً من تحديد الحرارة.",
+          "example": "Table: Town A 24°C; Town B 19°C; Town C 27°C. A is warmer than B. C is the warmest.",
+          "practice": "باستخدام الجدول نفسه، أي بلدة الأبرد؟ اكتب مقارنة باردة بين ب وج. حوّل bad إلى صيغة المقارنة.",
+          "answer": "Town B is the coldest. B is colder than C. | worse."
+        },
+        {
+          "title": "الأسئلة التي تنتهي بحرف جر",
+          "explain": "في الأسئلة اليومية يمكن أن يبقى حرف الجر في النهاية: Where are you from?؛ Who did you travel with?؛ What is this place famous for? لا تحذف الحرف إذا كان الفعل يحتاجه.",
+          "example": "Who did Huda go with?  -  With her sister. What is this town famous for?  -  Its old market.",
+          "practice": "كوّن سؤالاً عن الشخص الذي تحدثت معه وعن المكان الذي عاد منه أحمد. أجب بإجابتين خياليتين.",
+          "answer": "Who did you speak to?  -  To my friend. Where did Ahmed come back from?  -  From Mosul."
+        },
+        {
+          "title": "قطعة أصلية: معرض خرائط في المدرسة",
+          "explain": "أجِب عن تجربة نور بصيغة ملائمة ثم حدّد متى حصلت. فرّق بين ما يرد في الخريطة وما يرغب فيه أصحابه.",
+          "example": "Noor has visited a museum in Baghdad. She went there last May with her class. For this week's map fair, she is making a poster about museums in Iraq. Danial has never been to a museum; he wants to visit one next year. In their class chart, Town A is nearer than Town B, but Town B has an older museum.",
+          "practice": "1. Has Noor ever visited a museum? 2. When did she go? 3. What has Danial never done? 4. Which town has an older museum?",
+          "answer": "1. Yes, she has. 2. Last May. 3. He has never visited a museum. 4. Town B."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦  /  Friends abroad",
+      "topics": [
+        {
+          "title": "أصدقاء بالمراسلة ووصف شخص",
+          "explain": "penfriend صديق بالمراسلة، abroad في الخارج، nationality جنسية، custom عادة، polite مهذّب، friendly ودود، curly hair شعر مجعّد، straight hair شعر مستقيم. للوصف use is مع الصفة (is tall) وhas مع اسم صفة جسدية (has short hair). أسماء الجنسيات تبدأ بكبير مثل Japanese وIraqi.",
+          "example": "Zayn is friendly and tall. He has curly hair. His penfriend Riku is Japanese.",
+          "practice": "اكتب وصفاً لشخص خيالي هادئ بشعر مستقيم. ما الفرق بين He's from Japan وHe's Japanese؟",
+          "answer": "He is quiet and has straight hair. الأولى تذكر البلد، والثانية تذكر الجنسية."
+        },
+        {
+          "title": "الربط: إضافة، مقابل، خيار، سبب",
+          "explain": "and للإضافة، as well as تعني «فضلاً عن/بالإضافة إلى»، but للمقابلة، or للاختيار، because للسبب. تأكّد أن الجزء بعد because يفسّر ما قبله.",
+          "example": "I like drawing as well as reading. I would like to travel, but I have exams. I stayed home because it was raining.",
+          "practice": "اختر and/but/or/because: I like tea, ___ I don't like coffee. Do you want water ___ juice? She was late ___ the bus was slow. اكتب جملة and.",
+          "answer": "but؛ or؛ because. مثال: I like chess and basketball."
+        },
+        {
+          "title": "المستقبل المستمر",
+          "explain": "will be + verb-ing لنشاط متوقع أن يكون جارياً في لحظة مستقبلية. النفي won't be + ing. يمكن تحديد الوقت بـ At this time tomorrow أو When you arrive. في جملة الزمن بعد when المستقبلي عادة نستعمل المضارع، لا will.",
+          "example": "At nine tomorrow, I will be taking my exam. When you arrive, we'll be having lunch.",
+          "practice": "أكمل: Tomorrow at three, she ___ (write) her letter. حوّل إلى سؤال: You will be studying at six. صحح: When you will arrive, I'll be waiting.",
+          "answer": "will be writing. Will you be studying at six? When you arrive, I'll be waiting."
+        },
+        {
+          "title": "التعارف وآداب الزيارة",
+          "explain": "في تعارف رسمي نسبيّاً: May I introduce ...? وNice to meet you. استخدم How do you usually ...? عند السؤال عن العادة. الأفضل السؤال بأدب عن عادة معينة، لا افتراض أنها تنطبق على الجميع.",
+          "example": "May I introduce my friend Noor?  -  Nice to meet you. How do you usually greet guests?",
+          "practice": "اكتب تحيّة لصديق جديد في نشاط صفّي. واسأل عمّا يفعل قبل دخول البيت دون افتراض الجواب.",
+          "answer": "Nice to meet you! Do you usually take off your shoes before going inside?"
+        },
+        {
+          "title": "قطعة أصلية: أول رسالة وبطاقة سفر",
+          "explain": "فرّق بين عادة واحدة عند المضيف وبين خطة وقتها محدد. اذكر أي كلمة تربط السبب بالفعل.",
+          "example": "Dear Karim, my class is going on a short trip tomorrow. At this time tomorrow, we'll be visiting a science centre. I often write postcards when I travel because my cousins like reading them. At my friend's house, we usually leave our shoes by the door. I'll send you a postcard with a drawing of our visit. Best wishes, Hana.",
+          "practice": "1. What place will the class be visiting? 2. Why does Hana write postcards? 3. Where do they usually leave their shoes? 4. What will Karim get?",
+          "answer": "1. A science centre. 2. Because her cousins like reading them. 3. By the door. 4. A postcard with a drawing."
+        },
+        {
+          "title": "كتابة بطاقة بريدية والتعبير بصوت واضح",
+          "explain": "بطاقة قصيرة: تحيّة، وصف مكان أو عادة، خبر أو خطة، خاتمة. في تمرين المحادثة ركّز على نبرة الترحيب، ودرِّب نفسك ببطء على نطق أسماء الجنسيات. لا تضع عنواناً أو أسماء شخصية حقيقية إن شاركت التمرين.",
+          "example": "Dear Sara, I am by the sea. It's cool, but the sky is clear. At four tomorrow, I'll be walking along the coast. Best wishes, Noor.",
+          "practice": "اكتب من أربع جمل إلى صديق خيالي تصف فيها متحفاً، وتقول إنه صغير لكنّه ممتع، وتحدد ما ستفعله غداً عند الثانية.",
+          "answer": "Dear Hadi, I'm visiting a small museum. It's small, but it's interesting. At two tomorrow, I'll be drawing its old doors. Best wishes, Amal."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧  /  Danger!",
+      "topics": [
+        {
+          "title": "لغة التعليمات والتحذير",
+          "explain": "imperative فعل أمر يبدأ بأصل الفعل؛ للنهي Don't + فعل، مثل Don't run. Keep away from تعني ابتعد عن. Be careful للحذر، وWatch out! تحذير سريع من خطر مباشر. اكتب الأوامر قصيرة وواضحة.",
+          "example": "Walk on the pavement. Don't run into the road. Watch out for the wet floor!",
+          "practice": "حوّل: لا تعبث بأعواد الثقاب، وامشِ على الرصيف، وانتبه للأرضية المبللة.",
+          "answer": "Don't play with matches. Walk on the pavement. Watch out for the wet floor!"
+        },
+        {
+          "title": "الأمان في البيت والشارع",
+          "explain": "danger خطر، pavement رصيف، zebra crossing معبر مشاة، seat belt حزام أمان، accident حادث، warning تحذير، safe آمن، slippery زَلِق. إذا رأيت خطراً ابتعد وأخبر بالغاً موثوقاً؛ لا يُطلب من التلميذ إصلاح جهاز أو سلك.",
+          "example": "Use the zebra crossing where it is safe. If you see a damaged wire, keep away and tell an adult.",
+          "practice": "اكتب تحذيراً من أرضية زلقة، ثم تعليمات بارتداء حزام الأمان. ترجم Don't touch the wire.",
+          "answer": "Watch out! The floor is slippery. Put on your seat belt. | لا تلمس السلك."
+        },
+        {
+          "title": "ضمائر الانعكاس",
+          "explain": "I → myself، you → yourself (مفرد) أو yourselves (جمع)، he → himself، she → herself، it → itself، we → ourselves، they → themselves. الضمير الانعكاسي يعود إلى فاعل الجملة حين يتلقى الفعل أو يؤكده.",
+          "example": "She saw herself in the mirror. We drew the sign ourselves. Be careful not to hurt yourselves.",
+          "practice": "املأ: Sara taught ___ to draw. They made the poster ___. I saw ___ in the glass.",
+          "answer": "herself؛ themselves؛ myself."
+        },
+        {
+          "title": "الشرط الأول: إذا حدث كذا",
+          "explain": "First conditional: if + مضارع بسيط، ثم will/won't + فعل أصلي لنتيجة متوقّعة. يمكن تقديم أي شق؛ نضع فاصلة غالباً عند تقديم شق if. لا نضع will في جملة if في النمط الأساسي.",
+          "example": "If it rains, we'll wait indoors. We won't go out if the road is unsafe.",
+          "practice": "صحح: If it will rain, we will stay inside. أكمل: If the floor ___ (be) wet, someone ___ (can slip / slip). اكتب نظيراً بنتيجة will.",
+          "answer": "If it rains, we will stay inside. If the floor is wet, someone can slip. جواب بالنمط المستهدف: If the floor is wet, there will be a risk of slipping."
+        },
+        {
+          "title": "قطعة أصلية: قرب المرسى",
+          "explain": "لاحظ أن الشخصيات غيّرت خطتها لأن مكاناً لم يكن آمناً. استخرج مَن أصدر التحذير وما البديل، ثم اكتب شرطاً يلخّص الاختيار.",
+          "example": "Our class was going fishing with an adult. At the lake, a sign said the old steps were slippery. Rami nearly moved towards them, but the guide called, ‘Keep away from the steps.’ The group waited on the path and chose a safe area with the guide. If it rains again, they will cancel the trip.",
+          "practice": "1. What did the sign warn about? 2. Who called a warning? 3. Where did the group wait? 4. What will happen if it rains again?",
+          "answer": "1. The old steps were slippery. 2. The guide. 3. On the path. 4. They will cancel the trip."
+        },
+        {
+          "title": "ملصق تحذيري ومسموع قصير",
+          "explain": "اكتب عنواناً، وقاعدة مثبتة وأخرى منفية وسلوكاً آمناً. اقرأ Watch out! بالنبرة المناسبة لتنبيهٍ سريع دون صراخ. دع زميلاً يقرأ سطرين، ثم أعد الفكرة لا كل الكلمات.",
+          "example": "Wet floor. Walk slowly. Don't run. Tell a teacher if you see a spill.",
+          "practice": "اكتب ملصقاً عن الطريق: امشِ على الرصيف، لا تلعب قرب الطريق، وإن لم يكن العبور آمناً فانتظر.",
+          "answer": "Road safety. Walk on the pavement. Don't play near the road. If it isn't safe to cross, wait."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨  /  Review 2",
+      "topics": [
+        {
+          "title": "أسئلة نعم/لا: النبرة ومعنى الجواب",
+          "explain": "في تدريب الاستماع كثيراً ما تصعد النبرة في سؤال yes/no المحايد مثل Have you finished? وقد تختلف بحسب المقصد والسياق. استمع للجواب كله لا لكلمة Yes وحدها؛ Yes, I can غير Yes, I have.",
+          "example": "Can you use the website?  -  Yes, I can. Have you written your postcard?  -  Yes, I have.",
+          "practice": "أجب بنفي قصير: Can you draw a map? Have you ever travelled by plane? ثم اقرأ السؤالين بنبرة طبيعية.",
+          "answer": "No, I can't. No, I haven't."
+        },
+        {
+          "title": "استراتيجية القراءة: توقّع وافحص",
+          "explain": "توقّع موضوع النص من العنوان؛ اقرأ سريعاً للفكرة العامة ثم امسح السطور لرقم أو اسم؛ وأعد القراءة ببطء للسؤال الاستنتاجي وابحث عن دليل. لا تجعل التوقّع جواباً نهائياً إذا خالف النص.",
+          "example": "عنوان A different trip يوحي برحلة غير معتادة؛ تحقق من الطريقة والمكان قبل تقرير ما المختلف.",
+          "practice": "إذا كان السؤال When? فهل تبحث أولاً عن صفة الإعجاب أم عن اليوم والوقت؟ إذا كان Why? فماذا تفعل؟",
+          "answer": "When: ابحث عن اليوم والوقت. Why: ابحث عن سبب صريح أو استنتجه من دليل."
+        },
+        {
+          "title": "قطعة أصلية: عطلة مختلفة",
+          "explain": "اقرأ للفكرة أولاً، ثم للوقت والمكان، ثم استنتج لماذا أعجب ياسر بنوع جديد من العطلة. الفقرة رسالة خيالية للتدريب.",
+          "example": "For our winter holiday we did not stay in a hotel. My aunt took us to a village where we helped count birds. On Saturday, we got up before sunrise and walked quietly to the river. I thought I would be bored, but the morning was exciting. My penfriend wants to see my drawing. If the weather is good next week, I'll post it to him.",
+          "practice": "1. Where did they help count birds? 2. When did they walk to the river? 3. Was the writer bored? Quote or paraphrase the evidence. 4. What will the writer do if the weather is good?",
+          "answer": "1. In a village. 2. On Saturday, before sunrise. 3. No. The writer said the morning was exciting. 4. Post the drawing to the penfriend."
+        },
+        {
+          "title": "استماع من قراءة زميل وتسجيل الأفكار",
+          "explain": "يقرأ زميل النص القصير أدناه ببطء مرتين، من دون أن تراه: ركّز أولاً على الموضوع، ثم دوّن وقتاً ورأيين مختلفين عند القراءة الثانية. هذا تمرين محلي، وليس التسجيل الرسمي.",
+          "example": "At ten, our class will discuss transport. Mariam thinks bikes are cheap and useful. Salim likes buses because he can use one when it rains.",
+          "practice": "موضوع الحديث؟ الساعة؟ ما رأي مريم؟ وما سبب تفضيل سالم للحافلة؟",
+          "answer": "Transport. At ten. Bikes are cheap and useful. He can use a bus when it rains."
+        },
+        {
+          "title": "كتابة رسالة لصديق ثم تدقيقها",
+          "explain": "اجمع تحية وحدثاً سابقاً ووصفاً وخطة مع شرط إن أمكن. راجع حرف الاسم، ونهايات الأفعال، وتصريف الماضي، وعلامة الترقيم. استعمل توقيعاً خيالياً إن ستشارك التدريب.",
+          "example": "Dear Rima, I went to a village last Friday. It was quiet and cool. I'll send a photo if I finish my project. Best wishes, Hana.",
+          "practice": "اكتب رسالة عن زيارة حديقة الأسبوع الماضي، وما شاهدته، وأنك ستشارك رسماً إذا أكملته. ثم ضع دائرة على فعل الماضي وخطاً تحت الشرط.",
+          "answer": "Dear Ali, I went to a park last week. I saw some birds near the trees. If I finish my drawing, I'll share it. Best wishes, Karim. أفعال الماضي went وsaw؛ الشرط If I finish my drawing."
+        },
+        {
+          "title": "اختبار ختامي تدريبي متنوع",
+          "explain": "جرّب أولاً دون النظر للمفتاح. غطّ إجابات الكلمات، ثم اشرح لماذا اخترت كل زمن؛ هذا تدريب أصلي لا يمثل امتحاناً رسمياً.",
+          "example": "I have visited a museum. I visited one last year. الأولى تجربة بلا وقت؛ الثانية تفاصيل بوقت منتهٍ.",
+          "practice": "1. While he ___ (ride), it started to rain. 2. ___ you ever ___ (be) to a museum? 3. At this time tomorrow, I ___ (study). 4. If she ___ (call), I will answer. 5. Whose books are these? اجب بأنها كتبهم دون تكرار الاسم.",
+          "answer": "1. was riding. 2. Have / been. 3. will be studying. 4. calls. 5. They're theirs."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "English for Iraq 1st Intermediate Student’s Book؛ Terry O’Neill, Peter Snow and Paul Drury؛ وزارة التربية العراقية وGarnet، الطبعة المنقحة 2021؛ فهرس ص 2-3، مرجع القواعد ص 97-99، بيانات النشر في الورقة الأخيرة.",
+      "url": "https://drive.google.com/file/d/1ZZCtB87xc1Q9Dr4JXrxodCM6XeTBucA3/view"
+    }
+  ],
+  "public_sources": false,
+  "year": "سلسلة ملازم طه برو",
+  "edition_note": "مراجعة أصلية مطابقة للموضوعات في الفهرس الذي أمكن تدقيقه."
+}

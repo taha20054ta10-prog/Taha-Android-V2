@@ -1,0 +1,574 @@
+{
+  "title": "ملزمة اللغة الفرنسية للمدارس التي تدرّسها",
+  "description": "للمدارس التي تدرّس الفرنسية: قراءة وحوار وقواعد وتمارين أصلية بإجاباتها.",
+  "edition": "للمدارس التي تدرّس اللغة الفرنسية. ",
+  "units": [
+    {
+      "title": "الوحدة ١  /  Présentons-nous !",
+      "paragraphs": [
+        "أُحيّي وأودّع: Bonjour تحيّة نهارية مؤدّبة، Bonsoir في المساء، Salut تحيّة بين الأصدقاء ويمكن أن تكون وداعاً غير رسمي. Au revoir إلى اللقاء، À bientôt أراك قريباً، À demain أراك غداً. Ça va ? مع صديق، وComment allez-vous ? في خطاب مهذّب. Bonne journée لتمنّي يوم طيّب، Bonne soirée لأمسية طيبة، Bonne nuit قبل النوم أو وداع آخر الليل.",
+        "مثال: Bonjour, Madame ! Comment allez-vous ?  -  Très bien, merci. Au revoir !",
+        "الاسم وطريقة السؤال: prénom الاسم الشخصي، nom اسم العائلة في الاستمارة. Je m’appelle ... يعني اسمي ... . مع صديق Comment t’appelles-tu ?، وبصيغة مهذّبة Comment vous appelez-vous ? . للاسم دون حوار: Mon prénom est ... .",
+        "مثال: Comment t’appelles-tu ?  -  Je m’appelle Mariam. Mon prénom est Mariam.",
+        "أعرف الحروف وأهجّي الاسم: الأبجدية الفرنسية ٢٦ حرفاً. راجع كتابة الحروف A B C D E F G H I J K L M N O P Q R S T U V W X Y Z. «Comment ça s’écrit ?» تسأل عن طريقة الكتابة، و«Ça s’écrit ...» تجيب. اقرأ الحروف ببطء وارجع لتسجيل المعلّم للنطق.",
+        "مثال: Comment ça s’écrit, Lina ?  -  L, I, N, A.",
+        "أعدّ وأذكر عمري: zéro ٠، un ١، deux ٢، trois ٣، quatre ٤، cinq ٥، six ٦، sept ٧، huit ٨، neuf ٩، dix ١٠، onze ١١، douze ١٢، treize ١٣، quatorze ١٤، quinze ١٥، seize ١٦، dix-sept ١٧، dix-huit ١٨، dix-neuf ١٩، vingt ٢٠. في العمر: J’ai ... ans، لا Je suis ... ans.",
+        "مثال: Quel âge as-tu ?  -  J’ai treize ans. Quel âge avez-vous ? سؤال مهذّب.",
+        "حوار وقراءة: بطاقة نادي: اقرأ إعلاناً وحواراً جديدين. أجب دون نقل أسماء حقيقية. الكلمات المفاتيح: âge، prénom، date، bienvenue.",
+        "مثال: Club de lecture : mardi 12 mars, à l’école. Lina : Bonjour ! Je m’appelle Lina. J’ai douze ans. Et toi ? Sami : Salut ! Moi, c’est Sami. J’ai treize ans. À bientôt !",
+        "مهمّة ختامية: أستقبل زائراً: كوّن بطاقة خيالية باسم شخصي وعمر، ثم حواراً فيه تحيّة وسؤالان. استعمل un/une عند الحاجة لكن لا تحوّل التعريف إلى بيانات شخصية؛ أعطِ اسم اللعبة أو النادي فقط.",
+        "مثال: Bonjour ! Je m’appelle Nour. J’ai onze ans. Comment t’appelles-tu ? Quel âge as-tu ?"
+      ],
+      "exercises": [
+        {
+          "q": "اختر تحية صباحية للمعلّم، وتحية غير رسمية لصديق. اكتب وداعاً يفيد أنكما ستلتقيان غداً.",
+          "a": "Bonjour, Monsieur ! | Salut ! | À demain !"
+        },
+        {
+          "q": "اكتب سؤال الاسم لصديق، ثم سؤالاً مهذّباً لمعلّمة. أجب باسم خيالي.",
+          "a": "Comment t’appelles-tu ? | Comment vous appelez-vous ? | Je m’appelle Samira."
+        },
+        {
+          "q": "تهجَّ Nora وRami. اسأل زميلاً عن طريقة كتابة اسمه دون مشاركة اسم حقيقي إذا كان التمرين منشوراً.",
+          "a": "N, O, R, A. | R, A, M, I. | Comment ça s’écrit ?"
+        },
+        {
+          "q": "اكتب ١٢ و١٨ بالكلمات. قل إن عمرك التخيّلي ١٤ سنة. اختر j’ai/je suis قبل treize ans.",
+          "a": "douze؛ dix-huit؛ J’ai quatorze ans. | j’ai."
+        },
+        {
+          "q": "1. Quel est le prénom de la fille ? 2. Quel âge a Sami ? 3. Où est le club ? 4. Quel jour est le rendez-vous ?",
+          "a": "1. Lina. 2. Il a treize ans. 3. À l’école. 4. Mardi 12 mars."
+        },
+        {
+          "q": "اكتب بطاقة مصغّرة لاسم مريم وعمر ١٥، ثم جملتي سؤال عن اسم الزائر وعمره.",
+          "a": "Prénom : Mariam. Âge : quinze ans. Comment t’appelles-tu ? Quel âge as-tu ?"
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  Parlons des pays et des nationalités !",
+      "paragraphs": [
+        "البلد والصفة: لا تخلط بينهما: l’Irak العراق، la France فرنسا، la Belgique بلجيكا، le Canada كندا، la Suisse سويسرا. البلد اسم بحرف كبير مثل Irak، أما صفة الجنسية فتُكتب عادة بحرف صغير: irakien/irakienne؛ français/française؛ belge (للجنسين)؛ canadien/canadienne؛ suisse (للجنسين). وفي فهرس الدروس أيضاً: japonais/japonaise ياباني، algérien/algérienne جزائري، italien/italienne إيطالي، libanais/libanaise لبناني، allemand/allemande ألماني، russe روسي (للجنسين)، marocain/marocaine مغربي.",
+        "مثال: Lina est irakienne. Hugo est français. Mila est belge.",
+        "أسأل عن الجنسية وأجيب: Quelle est ta nationalité ? مع صديق. Quelle est votre nationalité ? أو De quelle nationalité êtes-vous ? بصيغة مهذّبة أو لجمع. Je suis للمُتكلم، tu es للمخاطب المفرد، il est/elle est للغائب، vous êtes للمخاطب المهذّب أو الجمع.",
+        "مثال: Quelle est ta nationalité ?  -  Je suis irakien. Et Lina ? Elle est irakienne.",
+        "أفرّق بين البلد واللغة: Je suis irakien/irakienne للجنسية، وJe parle arabe/français للّغة. في نشاط تبادل نذكر البلد بعنوان pays، والجنسيّة بعنوان nationalité، واللغة بعنوان langue. francophone يعني ناطقاً بالفرنسيّة، ولا يعني أن الشخص بالضرورة فرنسي.",
+        "مثال: Nora est irakienne. Elle parle arabe et un peu français. Luc est belge. Il parle français.",
+        "ألوان الأعلام: drapeau عَلَم، bleu أزرق، blanc أبيض، rouge أحمر، vert أخضر، noir أسود، jaune أصفر. الألوان تعمل صفات؛ مع bande المؤنثة شائع bleue / blanche / rouge / verte / noire / jaune. صفّ أعلاماً من صور مستقلة أو أعلاماً خيالية.",
+        "مثال: Le drapeau français est bleu, blanc et rouge. Le drapeau belge est noir, jaune et rouge.",
+        "قراءة أصلية: يوم تبادل: استخرج جنسية كل شخص من صفة لا من اسم المدينة، ثم استخرج وصف العلم كما ورد. هذا نص تدريبي جديد.",
+        "مثال: À l’école, il y a une rencontre. Sara est irakienne. Zoé est belge et Sami est canadien. Zoé montre le drapeau belge : il est noir, jaune et rouge. Sara parle arabe et elle apprend le français.",
+        "مهمّة: بطاقة بلد ولقاء: اكتب بطاقة قصيرة: prénom، pays، nationalité، couleurs du drapeau. ثم قدّم الشخصية بجملتين واسأل صديقاً عن جنسيته. يمكن أن ترسم ثلاثة شرائط بدلاً من وضع صورة علم.",
+        "مثال: Prénom : Hugo. Pays : la France. Nationalité : français. Drapeau : bleu, blanc et rouge."
+      ],
+      "exercises": [
+        {
+          "q": "حوّل للمؤنث: irakien، français، canadien، japonais، allemand، marocain. اختر: Léa est (France / française).",
+          "a": "irakienne؛ française؛ canadienne؛ japonaise؛ allemande؛ marocaine. | française."
+        },
+        {
+          "q": "اسأل طالبة عن جنسيتها بصيغة مهذبة. أجب بصوتها بأنها عراقية. ثم صف صديقاً كنديّاً.",
+          "a": "Quelle est votre nationalité ?  -  Je suis irakienne. Mon ami est canadien."
+        },
+        {
+          "q": "اكتب عن شخصيّة عراقيّة تتكلم العربية وتتعلم الفرنسية. هل كل francophone فرنسي الجنسية؟",
+          "a": "Amal est irakienne. Elle parle arabe et apprend le français. | لا؛ يمكن أن يكون من بلدان عديدة."
+        },
+        {
+          "q": "ترجم ألوان علم فرنسا بالترتيب المذكور. اكتب «شريط أخضر» و«شريط أبيض».",
+          "a": "أزرق وأبيض وأحمر. | une bande verte؛ une bande blanche."
+        },
+        {
+          "q": "1. Quelle est la nationalité de Sara ? 2. Zoé est-elle belge ? 3. Quelles sont les couleurs du drapeau montré ? 4. Quelle langue Sara apprend-elle ?",
+          "a": "1. Elle est irakienne. 2. Oui, elle est belge. 3. Noir, jaune et rouge. 4. Le français."
+        },
+        {
+          "q": "كوّن بطاقة لشخصٍ من العراق، واذكر الأحمر والأبيض والأسود المساحات الرئيسية، والأخضر لون الكتابة. اختم بسؤال عن الجنسيّة.",
+          "a": "Pays : l’Irak. Nationalité : irakien. Drapeau : rouge, blanc et noir, avec une inscription verte. Quelle est ta nationalité ?"
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  Amusons-nous ensemble !",
+      "paragraphs": [
+        "أُسمّي هواياتي: les loisirs الهوايات/أنشطة وقت الفراغ، le football كرة القدم، le tennis التنس، le volleyball الكرة الطائرة، la musique الموسيقى، la lecture القراءة، la peinture الرسم بالألوان، la danse الرقص، la natation السباحة، le dessin الرسم. le مع اسم مذكّر، la مع مؤنّث، l’ قبل حرف صوتي أو h صامتة، les للجمع. le théâtre المسرح، le vélo ركوب الدراجة، la randonnée المشي لمسافات طويلة.",
+        "مثال: J’aime le dessin et la lecture. Le football est un sport.",
+        "التفضيل والنفي: J’aime أحبّ، J’adore أحب جدّاً، Je n’aime pas لا أحبّ، Je déteste أكره. في النفي يحاصر ne ... pas الفعل، ونكتب n’ قبل a في aime. إذا سُئلت عن شيء تفضّله يمكنك القول Mon loisir préféré, c’est ... .",
+        "مثال: J’adore la musique, mais je n’aime pas le tennis. Elle aime la peinture.",
+        "أسأل صديقي وأجيب: Quels sont tes loisirs ? ما هواياتك؟ Qu’est-ce que tu aimes faire ? ماذا تحب أن تعمل؟ Est-ce que tu aimes ... ? سؤال نعم/لا. بعد aimer يمكنك وضع اسم مع أداته أو فعل في المصدر: J’aime dessiner.",
+        "مثال: Est-ce que tu aimes le volley ?  -  Oui, j’aime le volley. Qu’est-ce que tu aimes faire ?  -  J’aime lire.",
+        "توسّع اختياري: أذكر النشاط: إضافة للتمارين الأساسية عن تفضيل الهوايات: jouer à مع ألعاب مثل jouer au football وjouer au tennis، وfaire de مع أنشطة مثل faire de la natation وfaire du sport. للآلات يمكن أن تقول jouer de la guitare. au = à + le؛ du = de + le. لا تخلط بين نشاط وتمرير أداة الاسم.",
+        "مثال: Je joue au tennis. Aya fait de la natation. Nous jouons au football.",
+        "قطعة أصلية: ملصق الهوايات: اقرأ إعلان النادي ثم أجب عن نشاط كل شخصية وما لا تحبّه. الفرق بين adorer وne pas aimer مهم هنا.",
+        "مثال: Le club de loisirs ouvre samedi. Yara adore la lecture et la musique. Elle n’aime pas le football. Rami joue au tennis et aime le dessin. Nour préfère la natation. Après le club, ils font une affiche sur leurs loisirs.",
+        "مهمّة: استبيان بثلاثة أسئلة: اسأل زميلين خياليين أسئلة قصيرة، ثم سجّل الاسم والنشاط وشيئاً لا يحبّه كلٌّ منهما. في العرض الشفهي استعمل Il/Elle aime، ولا تضف s إلى aime مع il/elle.",
+        "مثال: Nour : Elle aime la peinture. Elle n’aime pas le tennis. Sami : Il adore la musique."
+      ],
+      "exercises": [
+        {
+          "q": "ترجم la natation وla peinture. اختر le أو la: ___ tennis، ___ musique، ___ lecture.",
+          "a": "السباحة، الرسم بالألوان. | le tennis؛ la musique؛ la lecture."
+        },
+        {
+          "q": "رتّب pas / je / aime / le football لتكوين نفي صحيح. اكتب أنك تحب القراءة جداً ولا تحبّ السباحة.",
+          "a": "Je n’aime pas le football. J’adore la lecture et je n’aime pas la natation."
+        },
+        {
+          "q": "اسأل هل تحب مريم الرسم وأجب بالإيجاب. اكتب سؤالاً مفتوحاً عن الهوايات.",
+          "a": "Est-ce que tu aimes la peinture, Mariam ?  -  Oui, j’aime la peinture. Quels sont tes loisirs ?"
+        },
+        {
+          "q": "أكمل au/de la: Je joue ___ tennis. Lina fait ___ natation. اذكر أنك تحب أن ترسم.",
+          "a": "au؛ de la. J’aime dessiner."
+        },
+        {
+          "q": "1. Quand ouvre le club ? 2. Quel sport Yara n’aime-t-elle pas ? 3. À quoi joue Rami ? 4. Quel est le loisir préféré de Nour ?",
+          "a": "1. Samedi. 2. Le football. 3. Au tennis. 4. La natation."
+        },
+        {
+          "q": "اسأل عن هوايتين. اكتب نتيجة تخيّلية: ليلى تحب الرسم بالألوان ولا تحب التنس؛ عادل يعشق كرة القدم.",
+          "a": "Est-ce que tu aimes la peinture ? Est-ce que tu aimes le tennis ? Leïla aime la peinture et n’aime pas le tennis. Adel adore le football."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  Découvrons nos familles !",
+      "paragraphs": [
+        "العائلة وشجرة القرابة: père أب، mère أمّ، frère أخ، sœur أخت، parents والدان، grand-père جدّ، grand-mère جدّة، oncle عمّ أو خال، tante عمّة أو خالة، cousin/cousine ابن/بنت العمّ أو الخال أو العمّة أو الخالة، fils ابن، fille بنت، enfants أطفال. arbre généalogique شجرة العائلة. Qui est-ce ? من هذا/هذه؟",
+        "مثال: Qui est-ce ?  -  C’est ma grand-mère. C’est la mère de mon père.",
+        "الملكيّة: mon وma وmes: mon مع اسم مفرد مذكّر، ma مع اسم مفرد مؤنث، mes مع جمع. يتّبع الاختيار الاسم، لا جنس المتحدث. قبل اسم مؤنث يبدأ بحرف صوتي نكتب mon لسهولة النطق، مثل mon amie. ونقول ton/ta/tes لك، son/sa/ses له/لها بحسب الاسم الذي بعدها.",
+        "مثال: mon père, ma sœur, mes parents. Voici ma tante et son fils.",
+        "العمر مع avoir والأعداد: j’ai، tu as، il/elle a، nous avons، vous avez، ils/elles ont. «ans» سنوات في صيغة العمر. مفردات الوحدة من ٢١ إلى ٤٠: 21 vingt et un؛ 22 vingt-deux؛ 23 vingt-trois؛ 24 vingt-quatre؛ 25 vingt-cinq؛ 26 vingt-six؛ 27 vingt-sept؛ 28 vingt-huit؛ 29 vingt-neuf؛ 30 trente؛ 31 trente et un؛ 32 trente-deux؛ 33 trente-trois؛ 34 trente-quatre؛ 35 trente-cinq؛ 36 trente-six؛ 37 trente-sept؛ 38 trente-huit؛ 39 trente-neuf؛ 40 quarante. الصيغة الموصولة vingt-et-un مقبولة كذلك. اسأل Quel âge a ... ?.",
+        "مثال: Quel âge a ton frère ?  -  Il a vingt-deux ans. Ma tante a quarante ans.",
+        "أقدّم المفرد والجمع: C’est + شخص مفرد أو اسم (C’est mon oncle). Ce sont + جمع (Ce sont mes cousins). Qui est-ce ? صيغة سؤال ممكنة للواحد أو أكثر. للتوضيح لكلمة de: la fille de ma tante بنت عمّتي أو خالتي.",
+        "مثال: Ce sont mes grands-parents. Lina, c’est la fille de ma tante.",
+        "قطعة أصلية: صورة الأسرة: ابحث عن عمر من ظهر في الصورة والعلاقة المصرّح بها. جرّب وضع الأسماء على خريطة قرابة بسيطة (اسم الوالد ثم الأبناء).",
+        "مثال: Je m’appelle Saïd. Voici ma famille. Mon père, Omar, a quarante ans. Ma sœur Lina a treize ans. Dans la photo, il y a aussi ma tante Hana : c’est la sœur de ma mère. Hana a un fils, Karim. Il a douze ans. Karim et moi, nous aimons le dessin.",
+        "مهمّة نهائية: شجرة عائلة خيالية: ارسم مربّعاً للأجداد، أسفلَه الوالدان ثم الأولاد، واكتب بجانب اسمين العمر والقرابة. صِغ سؤالين لشخص يعرض الخريطة. لا تستعمل صوراً أو أعماراً خاصة إذا نُشر التمرين.",
+        "مثال: C’est ma tante : elle a trente-six ans. Voici mon cousin : il a quatorze ans. Qui est-ce ? Quel âge a-t-il ?"
+      ],
+      "exercises": [
+        {
+          "q": "ابنِ علاقة: أخو أمي = ؟ أمّ أبي = ؟ صفّ كلّ علاقة بجملة فرنسية.",
+          "a": "C’est mon oncle. C’est le frère de ma mère. | C’est ma grand-mère. C’est la mère de mon père."
+        },
+        {
+          "q": "أكمل mon/ma/mes: ___ frère، ___ cousine، ___ grands-parents. اكتب «هذه صديقتي» بالفرنسية.",
+          "a": "mon frère؛ ma cousine؛ mes grands-parents. C’est mon amie."
+        },
+        {
+          "q": "اكتب العمر ٣٥ و٣٨ بالفرنسية. اكتب سؤال العمر عن أختك وأجب أنها ١١.",
+          "a": "trente-cinq؛ trente-huit. Quel âge a ta sœur ?  -  Elle a onze ans."
+        },
+        {
+          "q": "أكمل C’est/Ce sont: ___ ma mère. ___ mes deux frères. اكتب «هذا والد صديقي».",
+          "a": "C’est ma mère. Ce sont mes deux frères. C’est le père de mon ami."
+        },
+        {
+          "q": "1. Quel âge a le père de Saïd ? 2. Qui est Lina ? 3. Qui est Hana ? 4. Qu’est-ce que Karim et Saïd aiment ?",
+          "a": "1. Il a quarante ans. 2. C’est sa sœur. 3. C’est sa tante, la sœur de sa mère. 4. Ils aiment le dessin."
+        },
+        {
+          "q": "صفّ شخصيْن خياليين: خالتك مها عمرها ٣٠، وابنها مروان عمره ١٢. اكتب سؤالاً عن عمر مروان.",
+          "a": "C’est ma tante Maha : elle a trente ans. Marwan est son fils. Il a douze ans. Quel âge a Marwan ?"
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "اشرح أُحيّي وأودّع",
+      "a": "Bonjour تحيّة نهارية مؤدّبة، Bonsoir في المساء، Salut تحيّة بين الأصدقاء ويمكن أن تكون وداعاً غير رسمي. Au revoir إلى اللقاء، À bientôt أراك قريباً، À demain أراك غداً. Ça va ? مع صديق، وComment allez-vous ? في خطاب مهذّب. Bonne journée لتمنّي يوم طيّب، Bonne soirée لأمسية طيبة، Bonne nuit قبل النوم أو وداع آخر الليل. مثال: Bonjour, Madame ! Comment allez-vous ?  -  Très bien, merci. Au revoir !",
+      "keywords": [
+        "وأود"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اختر تحية صباحية للمعلّم، وتحية غير رسمية لصديق. اكتب وداعاً يفيد أنكما ستلتقيان غداً.",
+      "a": "Bonjour, Monsieur ! | Salut ! | À demain !",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الاسم وطريقة السؤال",
+      "a": "prénom الاسم الشخصي، nom اسم العائلة في الاستمارة. Je m’appelle ... يعني اسمي ... . مع صديق Comment t’appelles-tu ?، وبصيغة مهذّبة Comment vous appelez-vous ? . للاسم دون حوار: Mon prénom est ... . مثال: Comment t’appelles-tu ?  -  Je m’appelle Mariam. Mon prénom est Mariam.",
+      "keywords": [
+        "الاسم",
+        "وطريقة",
+        "السؤال"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب سؤال الاسم لصديق، ثم سؤالاً مهذّباً لمعلّمة. أجب باسم خيالي.",
+      "a": "Comment t’appelles-tu ? | Comment vous appelez-vous ? | Je m’appelle Samira.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح أعرف الحروف وأهجّي الاسم",
+      "a": "الأبجدية الفرنسية ٢٦ حرفاً. راجع كتابة الحروف A B C D E F G H I J K L M N O P Q R S T U V W X Y Z. «Comment ça s’écrit ?» تسأل عن طريقة الكتابة، و«Ça s’écrit ...» تجيب. اقرأ الحروف ببطء وارجع لتسجيل المعلّم للنطق. مثال: Comment ça s’écrit, Lina ?  -  L, I, N, A.",
+      "keywords": [
+        "أعرف",
+        "الحروف",
+        "وأهج",
+        "الاسم"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "تهجَّ Nora وRami. اسأل زميلاً عن طريقة كتابة اسمه دون مشاركة اسم حقيقي إذا كان التمرين منشوراً.",
+      "a": "N, O, R, A. | R, A, M, I. | Comment ça s’écrit ?",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح أعدّ وأذكر عمري",
+      "a": "zéro ٠، un ١، deux ٢، trois ٣، quatre ٤، cinq ٥، six ٦، sept ٧، huit ٨، neuf ٩، dix ١٠، onze ١١، douze ١٢، treize ١٣، quatorze ١٤، quinze ١٥، seize ١٦، dix-sept ١٧، dix-huit ١٨، dix-neuf ١٩، vingt ٢٠. في العمر: J’ai ... ans، لا Je suis ... ans. مثال: Quel âge as-tu ?  -  J’ai treize ans. Quel âge avez-vous ? سؤال مهذّب.",
+      "keywords": [
+        "أعد",
+        "وأذكر",
+        "عمري"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب ١٢ و١٨ بالكلمات. قل إن عمرك التخيّلي ١٤ سنة. اختر j’ai/je suis قبل treize ans.",
+      "a": "douze؛ dix-huit؛ J’ai quatorze ans. | j’ai.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح حوار وقراءة: بطاقة نادي",
+      "a": "اقرأ إعلاناً وحواراً جديدين. أجب دون نقل أسماء حقيقية. الكلمات المفاتيح: âge، prénom، date، bienvenue. مثال: Club de lecture : mardi 12 mars, à l’école. Lina : Bonjour ! Je m’appelle Lina. J’ai douze ans. Et toi ? Sami : Salut ! Moi, c’est Sami. J’ai treize ans. À bientôt !",
+      "keywords": [
+        "حوار",
+        "وقراءة",
+        "بطاقة",
+        "نادي"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "1. Quel est le prénom de la fille ? 2. Quel âge a Sami ? 3. Où est le club ? 4. Quel jour est le rendez-vous ?",
+      "a": "1. Lina. 2. Il a treize ans. 3. À l’école. 4. Mardi 12 mars.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح مهمّة ختامية: أستقبل زائراً",
+      "a": "كوّن بطاقة خيالية باسم شخصي وعمر، ثم حواراً فيه تحيّة وسؤالان. استعمل un/une عند الحاجة لكن لا تحوّل التعريف إلى بيانات شخصية؛ أعطِ اسم اللعبة أو النادي فقط. مثال: Bonjour ! Je m’appelle Nour. J’ai onze ans. Comment t’appelles-tu ? Quel âge as-tu ?",
+      "keywords": [
+        "مهم",
+        "ختامية",
+        "أستقبل",
+        "زائرا"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب بطاقة مصغّرة لاسم مريم وعمر ١٥، ثم جملتي سؤال عن اسم الزائر وعمره.",
+      "a": "Prénom : Mariam. Âge : quinze ans. Comment t’appelles-tu ? Quel âge as-tu ?",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح البلد والصفة: لا تخلط بينهما",
+      "a": "l’Irak العراق، la France فرنسا، la Belgique بلجيكا، le Canada كندا، la Suisse سويسرا. البلد اسم بحرف كبير مثل Irak، أما صفة الجنسية فتُكتب عادة بحرف صغير: irakien/irakienne؛ français/française؛ belge (للجنسين)؛ canadien/canadienne؛ suisse (للجنسين). وفي فهرس الدروس أيضاً: japonais/japonaise ياباني، algérien/algérienne جزائري، italien/italienne إيطالي، libanais/libanaise لبناني، allemand/allemande ألماني، russe روسي (للجنسين)، marocain/marocaine مغربي. مثال: Lina est irakienne. Hugo est français. Mila est belge.",
+      "keywords": [
+        "البلد",
+        "والصفة",
+        "تخلط",
+        "بينهما"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "حوّل للمؤنث: irakien، français، canadien، japonais، allemand، marocain. اختر: Léa est (France / française).",
+      "a": "irakienne؛ française؛ canadienne؛ japonaise؛ allemande؛ marocaine. | française.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح أسأل عن الجنسية وأجيب",
+      "a": "Quelle est ta nationalité ? مع صديق. Quelle est votre nationalité ? أو De quelle nationalité êtes-vous ? بصيغة مهذّبة أو لجمع. Je suis للمُتكلم، tu es للمخاطب المفرد، il est/elle est للغائب، vous êtes للمخاطب المهذّب أو الجمع. مثال: Quelle est ta nationalité ?  -  Je suis irakien. Et Lina ? Elle est irakienne.",
+      "keywords": [
+        "أسأل",
+        "الجنسية",
+        "وأجيب"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اسأل طالبة عن جنسيتها بصيغة مهذبة. أجب بصوتها بأنها عراقية. ثم صف صديقاً كنديّاً.",
+      "a": "Quelle est votre nationalité ?  -  Je suis irakienne. Mon ami est canadien.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح أفرّق بين البلد واللغة",
+      "a": "Je suis irakien/irakienne للجنسية، وJe parle arabe/français للّغة. في نشاط تبادل نذكر البلد بعنوان pays، والجنسيّة بعنوان nationalité، واللغة بعنوان langue. francophone يعني ناطقاً بالفرنسيّة، ولا يعني أن الشخص بالضرورة فرنسي. مثال: Nora est irakienne. Elle parle arabe et un peu français. Luc est belge. Il parle français.",
+      "keywords": [
+        "أفر",
+        "بين",
+        "البلد",
+        "واللغة"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اكتب عن شخصيّة عراقيّة تتكلم العربية وتتعلم الفرنسية. هل كل francophone فرنسي الجنسية؟",
+      "a": "Amal est irakienne. Elle parle arabe et apprend le français. | لا؛ يمكن أن يكون من بلدان عديدة.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح ألوان الأعلام",
+      "a": "drapeau عَلَم، bleu أزرق، blanc أبيض، rouge أحمر، vert أخضر، noir أسود، jaune أصفر. الألوان تعمل صفات؛ مع bande المؤنثة شائع bleue / blanche / rouge / verte / noire / jaune. صفّ أعلاماً من صور مستقلة أو أعلاماً خيالية. مثال: Le drapeau français est bleu, blanc et rouge. Le drapeau belge est noir, jaune et rouge.",
+      "keywords": [
+        "ألوان",
+        "الأعلام"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "ترجم ألوان علم فرنسا بالترتيب المذكور. اكتب «شريط أخضر» و«شريط أبيض».",
+      "a": "أزرق وأبيض وأحمر. | une bande verte؛ une bande blanche.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح قراءة أصلية: يوم تبادل",
+      "a": "استخرج جنسية كل شخص من صفة لا من اسم المدينة، ثم استخرج وصف العلم كما ورد. هذا نص تدريبي جديد. مثال: À l’école, il y a une rencontre. Sara est irakienne. Zoé est belge et Sami est canadien. Zoé montre le drapeau belge : il est noir, jaune et rouge. Sara parle arabe et elle apprend le français.",
+      "keywords": [
+        "قراءة",
+        "أصلية",
+        "يوم",
+        "تبادل"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "1. Quelle est la nationalité de Sara ? 2. Zoé est-elle belge ? 3. Quelles sont les couleurs du drapeau montré ? 4. Quelle langue Sara apprend-elle ?",
+      "a": "1. Elle est irakienne. 2. Oui, elle est belge. 3. Noir, jaune et rouge. 4. Le français.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح مهمّة: بطاقة بلد ولقاء",
+      "a": "اكتب بطاقة قصيرة: prénom، pays، nationalité، couleurs du drapeau. ثم قدّم الشخصية بجملتين واسأل صديقاً عن جنسيته. يمكن أن ترسم ثلاثة شرائط بدلاً من وضع صورة علم. مثال: Prénom : Hugo. Pays : la France. Nationalité : français. Drapeau : bleu, blanc et rouge.",
+      "keywords": [
+        "مهم",
+        "بطاقة",
+        "بلد",
+        "ولقاء"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "كوّن بطاقة لشخصٍ من العراق، واذكر الأحمر والأبيض والأسود المساحات الرئيسية، والأخضر لون الكتابة. اختم بسؤال عن الجنسيّة.",
+      "a": "Pays : l’Irak. Nationalité : irakien. Drapeau : rouge, blanc et noir, avec une inscription verte. Quelle est ta nationalité ?",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح أُسمّي هواياتي",
+      "a": "les loisirs الهوايات/أنشطة وقت الفراغ، le football كرة القدم، le tennis التنس، le volleyball الكرة الطائرة، la musique الموسيقى، la lecture القراءة، la peinture الرسم بالألوان، la danse الرقص، la natation السباحة، le dessin الرسم. le مع اسم مذكّر، la مع مؤنّث، l’ قبل حرف صوتي أو h صامتة، les للجمع. le théâtre المسرح، le vélo ركوب الدراجة، la randonnée المشي لمسافات طويلة. مثال: J’aime le dessin et la lecture. Le football est un sport.",
+      "keywords": [
+        "هواياتي"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "ترجم la natation وla peinture. اختر le أو la: ___ tennis، ___ musique، ___ lecture.",
+      "a": "السباحة، الرسم بالألوان. | le tennis؛ la musique؛ la lecture.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح التفضيل والنفي",
+      "a": "J’aime أحبّ، J’adore أحب جدّاً، Je n’aime pas لا أحبّ، Je déteste أكره. في النفي يحاصر ne ... pas الفعل، ونكتب n’ قبل a في aime. إذا سُئلت عن شيء تفضّله يمكنك القول Mon loisir préféré, c’est ... . مثال: J’adore la musique, mais je n’aime pas le tennis. Elle aime la peinture.",
+      "keywords": [
+        "التفضيل",
+        "والنفي"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "رتّب pas / je / aime / le football لتكوين نفي صحيح. اكتب أنك تحب القراءة جداً ولا تحبّ السباحة.",
+      "a": "Je n’aime pas le football. J’adore la lecture et je n’aime pas la natation.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح أسأل صديقي وأجيب",
+      "a": "Quels sont tes loisirs ? ما هواياتك؟ Qu’est-ce que tu aimes faire ? ماذا تحب أن تعمل؟ Est-ce que tu aimes ... ? سؤال نعم/لا. بعد aimer يمكنك وضع اسم مع أداته أو فعل في المصدر: J’aime dessiner. مثال: Est-ce que tu aimes le volley ?  -  Oui, j’aime le volley. Qu’est-ce que tu aimes faire ?  -  J’aime lire.",
+      "keywords": [
+        "أسأل",
+        "صديقي",
+        "وأجيب"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اسأل هل تحب مريم الرسم وأجب بالإيجاب. اكتب سؤالاً مفتوحاً عن الهوايات.",
+      "a": "Est-ce que tu aimes la peinture, Mariam ?  -  Oui, j’aime la peinture. Quels sont tes loisirs ?",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح توسّع اختياري: أذكر النشاط",
+      "a": "إضافة للتمارين الأساسية عن تفضيل الهوايات: jouer à مع ألعاب مثل jouer au football وjouer au tennis، وfaire de مع أنشطة مثل faire de la natation وfaire du sport. للآلات يمكن أن تقول jouer de la guitare. au = à + le؛ du = de + le. لا تخلط بين نشاط وتمرير أداة الاسم. مثال: Je joue au tennis. Aya fait de la natation. Nous jouons au football.",
+      "keywords": [
+        "توس",
+        "اختياري",
+        "أذكر",
+        "النشاط"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "أكمل au/de la: Je joue ___ tennis. Lina fait ___ natation. اذكر أنك تحب أن ترسم.",
+      "a": "au؛ de la. J’aime dessiner.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح قطعة أصلية: ملصق الهوايات",
+      "a": "اقرأ إعلان النادي ثم أجب عن نشاط كل شخصية وما لا تحبّه. الفرق بين adorer وne pas aimer مهم هنا. مثال: Le club de loisirs ouvre samedi. Yara adore la lecture et la musique. Elle n’aime pas le football. Rami joue au tennis et aime le dessin. Nour préfère la natation. Après le club, ils font une affiche sur leurs loisirs.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "ملصق",
+        "الهوايات"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "1. Quand ouvre le club ? 2. Quel sport Yara n’aime-t-elle pas ? 3. À quoi joue Rami ? 4. Quel est le loisir préféré de Nour ?",
+      "a": "1. Samedi. 2. Le football. 3. Au tennis. 4. La natation.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح مهمّة: استبيان بثلاثة أسئلة",
+      "a": "اسأل زميلين خياليين أسئلة قصيرة، ثم سجّل الاسم والنشاط وشيئاً لا يحبّه كلٌّ منهما. في العرض الشفهي استعمل Il/Elle aime، ولا تضف s إلى aime مع il/elle. مثال: Nour : Elle aime la peinture. Elle n’aime pas le tennis. Sami : Il adore la musique.",
+      "keywords": [
+        "مهم",
+        "استبيان",
+        "بثلاثة",
+        "أسئلة"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اسأل عن هوايتين. اكتب نتيجة تخيّلية: ليلى تحب الرسم بالألوان ولا تحب التنس؛ عادل يعشق كرة القدم.",
+      "a": "Est-ce que tu aimes la peinture ? Est-ce que tu aimes le tennis ? Leïla aime la peinture et n’aime pas le tennis. Adel adore le football.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح العائلة وشجرة القرابة",
+      "a": "père أب، mère أمّ، frère أخ، sœur أخت، parents والدان، grand-père جدّ، grand-mère جدّة، oncle عمّ أو خال، tante عمّة أو خالة، cousin/cousine ابن/بنت العمّ أو الخال أو العمّة أو الخالة، fils ابن، fille بنت، enfants أطفال. arbre généalogique شجرة العائلة. Qui est-ce ? من هذا/هذه؟ مثال: Qui est-ce ?  -  C’est ma grand-mère. C’est la mère de mon père.",
+      "keywords": [
+        "العائلة",
+        "وشجرة",
+        "القرابة"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "ابنِ علاقة: أخو أمي = ؟ أمّ أبي = ؟ صفّ كلّ علاقة بجملة فرنسية.",
+      "a": "C’est mon oncle. C’est le frère de ma mère. | C’est ma grand-mère. C’est la mère de mon père.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح الملكيّة: mon وma وmes",
+      "a": "mon مع اسم مفرد مذكّر، ma مع اسم مفرد مؤنث، mes مع جمع. يتّبع الاختيار الاسم، لا جنس المتحدث. قبل اسم مؤنث يبدأ بحرف صوتي نكتب mon لسهولة النطق، مثل mon amie. ونقول ton/ta/tes لك، son/sa/ses له/لها بحسب الاسم الذي بعدها. مثال: mon père, ma sœur, mes parents. Voici ma tante et son fils.",
+      "keywords": [
+        "الملكي",
+        "mon",
+        "وma",
+        "وmes"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "أكمل mon/ma/mes: ___ frère، ___ cousine، ___ grands-parents. اكتب «هذه صديقتي» بالفرنسية.",
+      "a": "mon frère؛ ma cousine؛ mes grands-parents. C’est mon amie.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح العمر مع avoir والأعداد",
+      "a": "j’ai، tu as، il/elle a، nous avons، vous avez، ils/elles ont. «ans» سنوات في صيغة العمر. مفردات الوحدة من ٢١ إلى ٤٠: 21 vingt et un؛ 22 vingt-deux؛ 23 vingt-trois؛ 24 vingt-quatre؛ 25 vingt-cinq؛ 26 vingt-six؛ 27 vingt-sept؛ 28 vingt-huit؛ 29 vingt-neuf؛ 30 trente؛ 31 trente et un؛ 32 trente-deux؛ 33 trente-trois؛ 34 trente-quatre؛ 35 trente-cinq؛ 36 trente-six؛ 37 trente-sept؛ 38 trente-huit؛ 39 trente-neuf؛ 40 quarante. الصيغة الموصولة vingt-et-un مقبولة كذلك. اسأل Quel âge a ... ?. مثال: Quel âge a ton frère ?  -  Il a vingt-deux ans. Ma tante a quarante ans.",
+      "keywords": [
+        "العمر",
+        "avoir",
+        "والأعداد"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "اكتب العمر ٣٥ و٣٨ بالفرنسية. اكتب سؤال العمر عن أختك وأجب أنها ١١.",
+      "a": "trente-cinq؛ trente-huit. Quel âge a ta sœur ?  -  Elle a onze ans.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح أقدّم المفرد والجمع",
+      "a": "C’est + شخص مفرد أو اسم (C’est mon oncle). Ce sont + جمع (Ce sont mes cousins). Qui est-ce ? صيغة سؤال ممكنة للواحد أو أكثر. للتوضيح لكلمة de: la fille de ma tante بنت عمّتي أو خالتي. مثال: Ce sont mes grands-parents. Lina, c’est la fille de ma tante.",
+      "keywords": [
+        "أقد",
+        "المفرد",
+        "والجمع"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "أكمل C’est/Ce sont: ___ ma mère. ___ mes deux frères. اكتب «هذا والد صديقي».",
+      "a": "C’est ma mère. Ce sont mes deux frères. C’est le père de mon ami.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح قطعة أصلية: صورة الأسرة",
+      "a": "ابحث عن عمر من ظهر في الصورة والعلاقة المصرّح بها. جرّب وضع الأسماء على خريطة قرابة بسيطة (اسم الوالد ثم الأبناء). مثال: Je m’appelle Saïd. Voici ma famille. Mon père, Omar, a quarante ans. Ma sœur Lina a treize ans. Dans la photo, il y a aussi ma tante Hana : c’est la sœur de ma mère. Hana a un fils, Karim. Il a douze ans. Karim et moi, nous aimons le dessin.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "صورة",
+        "الأسرة"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "1. Quel âge a le père de Saïd ? 2. Qui est Lina ? 3. Qui est Hana ? 4. Qu’est-ce que Karim et Saïd aiment ?",
+      "a": "1. Il a quarante ans. 2. C’est sa sœur. 3. C’est sa tante, la sœur de sa mère. 4. Ils aiment le dessin.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح مهمّة نهائية: شجرة عائلة خيالية",
+      "a": "ارسم مربّعاً للأجداد، أسفلَه الوالدان ثم الأولاد، واكتب بجانب اسمين العمر والقرابة. صِغ سؤالين لشخص يعرض الخريطة. لا تستعمل صوراً أو أعماراً خاصة إذا نُشر التمرين. مثال: C’est ma tante : elle a trente-six ans. Voici mon cousin : il a quatorze ans. Qui est-ce ? Quel âge a-t-il ?",
+      "keywords": [
+        "مهم",
+        "نهائية",
+        "شجرة",
+        "عائلة",
+        "خيالية"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "صفّ شخصيْن خياليين: خالتك مها عمرها ٣٠، وابنها مروان عمره ١٢. اكتب سؤالاً عن عمر مروان.",
+      "a": "C’est ma tante Maha : elle a trente ans. Marwan est son fils. Il a douze ans. Quel âge a Marwan ?",
+      "keywords": [],
+      "unit": 4
+    }
+  ],
+  "sources": []
+}
