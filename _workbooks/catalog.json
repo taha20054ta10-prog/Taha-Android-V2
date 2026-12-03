@@ -109,6 +109,36 @@
       "slug": "arabic",
       "pages": 22,
       "ratingRegistered": true
+    },
+    {
+      "grade": "primary-3",
+      "slug": "islamic",
+      "pages": 14,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-3",
+      "slug": "science",
+      "pages": 16,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-3",
+      "slug": "arabic",
+      "pages": 26,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-3",
+      "slug": "math",
+      "pages": 24,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-3",
+      "slug": "english",
+      "pages": 21,
+      "ratingRegistered": true
     }
   ]
 }
