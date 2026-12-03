@@ -1,0 +1,166 @@
+{
+  "title": "ملزمة اللغة الفرنسية | Génération A2",
+  "grade": "الخامس الإعدادي (العلمي والأدبي)",
+  "subject": "اللغة الفرنسية",
+  "author": "طه علي الزرجاوي",
+  "publisher": "طه أندرويد",
+  "description": "ملزمة أصلية للوحدتين 3 و4 من Génération A2 للخامس في المدارس التي تدرّس هذا المنهج. قراءات وتمارين وقواعد ونطق واستماع مقروء. إذا كانت مدرستك تتبع برنامجًا خاصًا، طابق اسم كتابك قبل الاعتماد عليها.",
+  "units": [
+    {
+      "title": "الوحدة 3 | التهاني والسفر والحجز",
+      "topics": [
+        {
+          "title": "قراءة: إقامة بعد نجاح الفريق",
+          "explain": "اقرأ الرسالة وحدد المناسبة، وطريقة السفر، وتفاصيل الحجز دون ترجمة كل كلمة.",
+          "example": "Chère Nour, félicitations pour le prix de ton équipe ! Pour fêter cette réussite, nous prendrons le train vendredi matin. J’ai réservé deux chambres simples à l’hôtel du Canal, près de la gare. Celle du premier étage coûte moins cher, mais elle n’a pas de balcon. La réception nous demande de confirmer l’heure d’arrivée avant jeudi. Je conduirai jusqu’à la gare de départ. À bientôt, Lina.",
+          "practice": "1. Pourquoi Lina félicite-t-elle Nour ? 2. Quand vont-elles prendre le train ? 3. Que désigne « celle » ? 4. Quel est l’inconvénient de la chambre moins chère ? 5. Quand faut-il confirmer l’arrivée ?",
+          "answer": "1. Son équipe a reçu un prix. 2. Vendredi matin. 3. La chambre du premier étage. 4. Elle n’a pas de balcon. 5. Avant jeudi."
+        },
+        {
+          "title": "مفردات المناسبات والرحلة",
+          "explain": "التهنئة: Félicitations pour ta réussite !، Je te souhaite un bon voyage. للسفر: un billet aller-retour، une carte d’embarquement، le quai، une correspondance، la réception، une chambre simple/double، une nuitée.",
+          "example": "Le vol part de la porte 12. Le train part du quai 3. Le petit déjeuner est compris dans le prix de la chambre.",
+          "practice": "1. أين تنتظر قطارًا: la porte d’embarquement أم le quai؟ 2. اكتب تهنئة بالنجاح. 3. اطلب بطاقة ذهاب وإياب.",
+          "answer": "1. le quai. 2. Félicitations pour ta réussite ! 3. Je voudrais un billet aller-retour, s’il vous plaît."
+        },
+        {
+          "title": "أدوات التعريف والتجزئة والاستثناءات",
+          "explain": "du/de la/de l’/des لما لا نعدّه أو كمية غير محددة. بعد نفي الكمية غالبًا de/d’، وكذلك بعد تعبير مقدار؛ بعد être تبقى الأداة حين يكون النفي نفي هوية، وبعد أفعال التفضيل l’article défini يظل لأننا نتحدث عن الشيء عامة. أحيانًا لا أداة في locutions مثل avoir faim وavoir besoin de، وفي المخاطبة Monsieur Karim لا أداة، لكن Monsieur le directeur. في الأسلوب المعتنى به: de + صفة قبل اسم جمع، مثل de longues vacances.",
+          "example": "Je prends du café. Je ne prends pas de café. Je n’aime pas le café. Ce n’est pas du thé. Nous avons besoin d’une chambre. Elle emporte beaucoup de livres.",
+          "practice": "1. Il boit … lait. 2. Il ne boit pas … lait. 3. Il déteste … lait. 4. Il a besoin … eau. 5. Soulignez l’usage correct : des belles chambres / de belles chambres (registre soigné).",
+          "answer": "1. du. 2. de. 3. le. 4. d’. 5. de belles chambres."
+        },
+        {
+          "title": "الاستفهام المتغير lequel والضمائر الإشارية",
+          "explain": "يوافق lequel/laquelle/lesquels/lesquelles الاسم المستبدل. celui/celle/ceux/celles تأتي غالبًا مع de أو عبارة وصل أو -ci/-là. لا تخلط بينها وبين ce/cet/cette/ces التي تحتاج اسمًا بعدها.",
+          "example": "Ces deux trains partent à dix heures. Lequel prends-tu ? Je prends celui qui s’arrête à la gare centrale. Parmi ces deux chambres, laquelle préférez-vous ? Celle de gauche.",
+          "practice": "1. Ces deux places sont libres. … choisir ? 2. Parmi les billets, … préférez-vous ? 3. Remplacez « la chambre de Nadia » par un pronom. 4. Montrez deux sacs, proche puis éloigné.",
+          "answer": "1. Laquelle. 2. lesquels. 3. celle de Nadia. 4. celui-ci, puis celui-là."
+        },
+        {
+          "title": "الاستفهام بالقلب L’inversion",
+          "explain": "في صيغة رسمية: فعل + شرطة + ضمير. أضف -t- للنطق عند الحاجة قبل il/elle/on إذا انتهى الفعل بصائت مثل Arrive-t-elle ? ومع زمن مركب اقلب المساعد. مع فاعل اسمي، خذ ضميرًا مطابقًا بعد الفعل: Le train part-il ?",
+          "example": "À quelle heure partez-vous ? Le train arrive-t-il avant midi ? Avez-vous confirmé la réservation ?",
+          "practice": "1. Vous acceptez les cartes ? 2. La chambre donne sur la rue ? 3. Elle a réservé deux nuits ? حوّل إلى استفهام بالقلب.",
+          "answer": "1. Acceptez-vous les cartes ? 2. La chambre donne-t-elle sur la rue ? 3. A-t-elle réservé deux nuits ?"
+        },
+        {
+          "title": "ظروف الكيفية وتصريف recevoir وconduire",
+          "explain": "كثير من الظروف من المؤنث + -ment؛ doux → douce → doucement. صفات تنتهي بـ -ant/-ent تعطي غالبًا -amment/-emment: courant → couramment، prudent → prudemment. recevoir: je reçois، nous recevons، ils reçoivent، j’ai reçu. conduire: je conduis، nous conduisons، ils conduisent، j’ai conduit.",
+          "example": "Elle répond poliment. Nous recevons le courriel demain. Il conduit prudemment.",
+          "practice": "1. Formez l’adverbe: lent, prudent. 2. Elles (recevoir) le message. 3. Vous (conduire) ce soir. 4. Hier, j’(recevoir) la confirmation.",
+          "answer": "1. lentement, prudemment. 2. reçoivent. 3. conduisez. 4. ai reçu."
+        },
+        {
+          "title": "حجز عملي ونطق الأصوات الأنفية",
+          "explain": "عند الحجز اذكر عدد الليالي، التاريخ، نوع الغرفة واستفسر عن السعر. عند القراءة: chambre فيها [ɑ̃]، train فيه [ɛ̃]، bon فيه [ɔ̃]. نصّ النطق ليس تسجيلًا.",
+          "example": "Bonjour, je voudrais réserver une chambre double pour deux nuits, à partir du 12 mai. Le petit déjeuner est-il compris ?",
+          "practice": "1. Réservez une chambre simple pour une nuit à partir du 6 juin. 2. Classez temps, pain, pont selon [ɑ̃], [ɛ̃], [ɔ̃].",
+          "answer": "1. Je voudrais réserver une chambre simple pour une nuit, à partir du 6 juin. 2. temps [ɑ̃]، pain [ɛ̃]، pont [ɔ̃]."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 4 | السكن والأعمال المنزلية",
+      "topics": [
+        {
+          "title": "قراءة: يوم ترتيب الشقة",
+          "explain": "اقرأ الرسالة أولًا للهدف ثم استخرج الأدوار والممتلكات والقيود.",
+          "example": "Aujourd’hui, on prépare notre nouvel appartement. Je suis en train de ranger le salon. Amir lave les fenêtres, mais personne ne descend les cartons à la cave. La lampe de la cuisine ne marche plus. J’ai déjà installé la mienne dans ma chambre. Notre propriétaire ne vient que samedi. Nous avons quelques outils, mais aucun meuble n’est prêt. Si tu veux, passe après cinq heures pour voir le balcon.",
+          "practice": "1. Quelle pièce la personne range-t-elle ? 2. Que fait Amir ? 3. Quelle lampe ne marche plus ? 4. Quand vient le propriétaire ? 5. Que désigne « la mienne » ?",
+          "answer": "1. Le salon. 2. Il lave les fenêtres. 3. Celle de la cuisine. 4. Seulement samedi. 5. La lampe de la personne qui écrit."
+        },
+        {
+          "title": "مفردات الشقة والمهام",
+          "explain": "غرف ومرافق: la cuisine، le salon، la salle de bains، le balcon، la cave، l’entrée. مفروشات وأدوات: un placard، un canapé، une étagère، un aspirateur. مهام: faire le lit، passer l’aspirateur، vider la poubelle، laver la vaisselle، étendre le linge.",
+          "example": "On range les livres sur l’étagère. Je passe l’aspirateur dans le salon. Le locataire paie le loyer au propriétaire.",
+          "practice": "1. Où range-t-on des livres ? 2. Donnez deux tâches de la cuisine. 3. Que signifie « le loyer » ?",
+          "answer": "1. Sur une étagère. 2. Laver la vaisselle et vider la poubelle. 3. بدل الإيجار."
+        },
+        {
+          "title": "être en train de والمضارع المستمر",
+          "explain": "être بالزمن المناسب + en train de + مصدر يشدد أن النشاط جارٍ الآن؛ مع être في imparfait يدل على استمراره في لحظة ماضية. لا تستبدل به عادة عامة.",
+          "example": "Je suis en train de nettoyer le balcon. À midi, ils étaient en train de ranger les chaises. Tous les dimanches, je fais le ménage.",
+          "practice": "1. Insistez sur l’action en cours : Nous lavons les fenêtres. 2. Quand tu as appelé, je (être en train de) passer l’aspirateur. 3. Choisissez la phrase d’habitude : Je range le salon chaque semaine / Je suis en train de ranger le salon.",
+          "answer": "1. Nous sommes en train de laver les fenêtres. 2. j’étais en train de passer l’aspirateur. 3. Je range le salon chaque semaine."
+        },
+        {
+          "title": "ضمائر الملكية",
+          "explain": "ضمير الملكية يستبدل possessif + nom. راعِ جنس وعدد الشيء: le mien/la mienne/les miens/les miennes؛ le tien/la tienne؛ le sien/la sienne؛ le nôtre/la nôtre، le vôtre/la vôtre، le leur/la leur، ومع الجمع les nôtres/vôtres/leurs. مع à وde: au mien، du vôtre.",
+          "example": "Mon balai est ici, le tien est à côté de la porte. Vos chaises sont bleues, les nôtres sont vertes. À qui est cette clé ? C’est la sienne.",
+          "practice": "1. Remplacez « mes clés ». 2. Remplacez « sa lampe ». 3. Remplacez « leurs coussins ». 4. Combinez à + le vôtre.",
+          "answer": "1. les miennes. 2. la sienne. 3. les leurs. 4. au vôtre."
+        },
+        {
+          "title": "النفي المتقدم والاستثناء والرد بـ si",
+          "explain": "ne…plus = لم يعد؛ ne…jamais = مطلقًا؛ ne…rien = لا شيء؛ ne…personne = لا أحد؛ ne…ni…ni = لا هذا ولا ذاك. يمكن تقديم personne أو rien كفاعل مع ne. ne…que تعني seulement ولا تلغي أداة التجزئة. للرد بالإثبات على سؤال منفي نستخدم si.",
+          "example": "Personne ne frappe. Je ne vois rien. Il n’a ni clé ni téléphone. Je ne bois que du thé. Tu n’as pas rangé ? Si, j’ai rangé.",
+          "practice": "1. Transformez : Elle ne travaille pas ici désormais. Utilisez plus. 2. Remplacez seulement : Nous mangeons seulement des fruits. 3. Répondez affirmativement : Tu n’as pas nettoyé ?",
+          "answer": "1. Elle ne travaille plus ici. 2. Nous ne mangeons que des fruits. 3. Si, j’ai nettoyé."
+        },
+        {
+          "title": "صفات وضمائر غير محددة",
+          "explain": "quelques + اسم جمع؛ plusieurs + اسم جمع أو وحدها كضمير؛ chaque + مفرد وchacun/chacune ضمير؛ certains/certaines قد تكون صفة أو ضميرًا. aucun/aucune + مفرد عادةً، ومع النفي المكتوب تستعمل مع ne.",
+          "example": "Chaque locataire a une clé. Chacun reçoit une clé. Plusieurs sont déjà partis. Aucun locataire ne se plaint.",
+          "practice": "1. Remplacez « chaque élève » par un pronom. 2. Complétez : … étagère n’est montée (aucun/aucune). 3. Complétez : J’ai rangé … cartons (quelque/quelques).",
+          "answer": "1. chacun، أو chacune حسب المجموعة. 2. Aucune. 3. quelques."
+        },
+        {
+          "title": "الحاضر: lire، rompre، se plaindre",
+          "explain": "lire: je lis، nous lisons، ils lisent؛ passé composé: j’ai lu. rompre: je romps، il rompt، nous rompons؛ j’ai rompu. se plaindre de: je me plains، nous nous plaignons، ils se plaignent؛ je me suis plaint أو plainte.",
+          "example": "Nous lisons le contrat. On rompt l’accord. Elles se plaignent du bruit.",
+          "practice": "1. Je (lire) le règlement. 2. Il (rompre) le contrat. 3. Nous (se plaindre) du bruit. 4. Hier, elles (lire) le courrier.",
+          "answer": "1. lis. 2. rompt. 3. nous plaignons. 4. ont lu."
+        },
+        {
+          "title": "الاعتراض والاهتمام وعدم الاكتراث والنطق",
+          "explain": "للاعتراض بأدب: Je ne suis pas d’accord، Ce n’est pas normal. للاهتمام: Cela m’intéresse؛ لغياب التفضيل: Ça m’est égal. [s] مثل poisson وsalon، و[z] مثل poison وmaison؛ s بين حرفين متحركين غالبًا [z]، وss غالبًا [s].",
+          "example": "Je ne suis pas d’accord : le loyer a changé sans explication. Cette visite m’intéresse. Pour l’heure, ça m’est égal.",
+          "practice": "1. Objectez poliment à un bruit tardif. 2. Exprimez votre intérêt pour une visite. 3. Classez poisson, poison, salon, maison selon [s] ou [z].",
+          "answer": "1. Excusez-moi, il est tard. Pourriez-vous faire moins de bruit ? 2. La visite m’intéresse. 3. [s] : poisson, salon ; [z] : poison, maison."
+        }
+      ]
+    },
+    {
+      "title": "مراجعة ختامية | الوحدتان 3 و4",
+      "topics": [
+        {
+          "title": "استماع محاكى: وصول وسكن مؤقت",
+          "explain": "يقرأ زميل أو معلم الرسالة مرتين دون أن تظهر أمام الطالب. التقط الهدف أولًا ثم الأوقات والمعلومة المنفية.",
+          "example": "Bonjour, vous avez réservé le studio du deuxième étage pour vendredi. On est en train de préparer votre clé. La réception ne ferme qu’à vingt heures. Si vous arrivez après, téléphonez au gardien. Le studio est près de la gare et le premier bus part à sept heures.",
+          "practice": "1. Où est le studio dans l’immeuble ? 2. Que prépare-t-on ? 3. À quelle heure ferme la réception ? 4. Que faire en cas d’arrivée tardive ?",
+          "answer": "1. Au deuxième étage. 2. La clé. 3. À vingt heures. 4. Téléphoner au gardien."
+        },
+        {
+          "title": "مهمة كتابة: طلب حجز وسؤال عن الشقة",
+          "explain": "اذكر التواريخ وعدد الضيوف، واسأل عن التجهيزات بوضوح. استعمل سؤالًا بالقلب وتفصيلًا عن الوصول.",
+          "example": "Bonjour, je voudrais louer un studio pour deux personnes du 5 au 7 mars. Le studio possède-t-il une cuisine ? J’arriverai vers dix-neuf heures. Merci de me confirmer la réservation.",
+          "practice": "اكتب رسالة قصيرة لحجز غرفتين ليلة 10 تموز. اسأل عن الثمن أو الإفطار، وبيّن أنك لن تصل قبل السادسة.",
+          "answer": "Bonjour, je voudrais réserver deux chambres simples pour la nuit du 10 juillet. Le petit déjeuner est-il compris ? Je n’arriverai pas avant dix-huit heures. Merci de me confirmer le prix et la réservation. Cordialement, Zainab."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "توجيه تربية ذي قار 2026-2027: الوحدتان 3 و4 للخامس",
+      "url": "https://t.me/educdhiqar/14805"
+    },
+    {
+      "title": "نشر كتاب Génération A2 مع توزيع الوحدات على الصفوف للعام 2026-2027",
+      "url": "https://t.me/s/ab97er/3560"
+    },
+    {
+      "title": "كتاب الطالب Génération A2 وخريطة وحداته",
+      "url": "https://minhaji.com/download/4384#page=3"
+    },
+    {
+      "title": "دار النشر Didier FLE",
+      "url": "https://didierfle.com/produit/generation-a2-livre-cahier-numerique/"
+    }
+  ],
+  "year": "سلسلة ملازم طه برو",
+  "public_sources": false,
+  "edition_note": "ملزمة أصلية للوحدتين 3 و4 من Génération A2 للخامس في المدارس التي تدرّس هذا المنهج. قراءات وتمارين وقواعد ونطق واستماع مقروء. إذا كانت مدرستك تتبع برنامجًا خاصًا، طابق اسم كتابك قبل الاعتماد عليها.",
+  "compact_answers": true
+}
