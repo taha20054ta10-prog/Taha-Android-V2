@@ -49,7 +49,10 @@ writer=fitz.DocumentWriter(str(tmp))
 page_count=0; visual={}
 for idx,sec in enumerate(sections):
  sec=re.sub(r"<svg.*?</svg>","",sec,flags=re.S)
- story=fitz.Story('<html dir="rtl"><body dir="rtl">'+str(sec)+'</body></html>',user_css=css,archive=basefont)
+ section_css=css
+ if d.get('compact_answers') and '<div class=answers>' in sec:
+  section_css+=' body{font-size:12pt;line-height:1.33} h3{font-size:14pt} ol{margin-top:1pt;margin-bottom:6pt}'
+ story=fitz.Story('<html dir="rtl"><body dir="rtl">'+str(sec)+'</body></html>',user_css=section_css,archive=basefont)
  if '<h3>' in sec and ('أشكال مسطحة ومجسمات ومواقع' in sec or 'الأشكال المستوية</h3>' in sec):
   visual[page_count]='shapes'
  if 'أجزاء النبات' in sec and 'جسم الإنسان' in sec:
@@ -117,6 +120,17 @@ def draw_review_diagram(pg,box,label):
   for x,tag in [(cx-f,'F'),(cx+f,'F'),(objx,'2F'),(imgx,'2F')]:
    line(x,y-3,x,y+4,navy,2)
    pg.insert_text(pt(x+6 if x==imgx else x-5,y+18),tag,fontsize=10,color=navy)
+ elif label=='vector-components':
+  x0,y0,x1,y1=100,264,292,120
+  arrow(75,y0,368,y0,navy)
+  arrow(x0,280,x0,55,navy)
+  arrow(x0,y0,x1,y0,gold)
+  arrow(x1,y0,x1,y1,gold)
+  arrow(x0,y0,x1,y1,teal)
+  for x in (148,196,244,292): line(x,y0-3,x,y0+3,navy,1)
+  for y in (216,168,120): line(x0-3,y,x0+3,y,navy,1)
+  for x,y,label in [(377,y0+5,'x'),(x0-8,49,'y'),(175,y0+29,'4 m'),(x1+13,205,'3 m'),(174,171,'5 m')]:
+   pg.insert_text(pt(x,y),label,fontsize=15,color=navy)
  elif label=='number-line':
   for y,right,closed in [(106,328,False),(251,328,True)]:
    arrow(72,y,382,y,navy)
@@ -165,7 +179,7 @@ with fitz.open(tmp) as doc:
  for ix,label in visual.items():
   pg=doc[ix]
   last=max((b[3] for b in pg.get_text('blocks')),default=0)
-  if label in ('coordinate','reflection','rivers','resistors','thin-lens','number-line'):
+  if label in ('coordinate','reflection','rivers','resistors','thin-lens','number-line','vector-components'):
    box=fitz.Rect(77,max(last+34,285),518,max(last+34,285)+355)
    draw_review_diagram(pg,box,label)
    continue
