@@ -19,10 +19,10 @@ async function request(path,body,options={}){
  if(options.supabase)h.apikey=PUBLIC;
  const r=await fetch((options.supabase?BASE:API)+path,{method:body===undefined?'GET':'POST',headers:h,body:body===undefined?undefined:JSON.stringify(body),cache:'no-store',signal:AbortSignal.timeout(25000)});
  const data=await r.json().catch(()=>({}));
- if(!r.ok){if(r.status===401&&auth)lock();throw Error(r.status===409?'تغيرت المسودة على الخادم. أعد تحميلها قبل الحفظ.':r.status===403?'حسابك لا يملك صلاحية هذه العملية.':data.error==='invalid_campaign'?'راجع حقول الرعاية والرابط ووقت البداية والنهاية.':'تعذّر إتمام الطلب ('+r.status+').');}
+ if(!r.ok){if(r.status===401&&auth)lock();throw Error(r.status===409?'تغيرت المسودة على الخادم. أعد تحميلها قبل الحفظ.':r.status===403?'حسابك لا يملك صلاحية هذه العملية.':data.error==='image_required'?'اختر صورة للحملة الجديدة.':data.error==='invalid_image'?'ملف الصورة غير صالح أو كبير. جرّب صورة أصغر.':data.error==='invalid_dates'?'تأكّد من وقت البداية والنهاية.':data.error==='owner_review_required'?'اعتمد ملاءمة الصورة والنص قبل تفعيل الإعلان.':data.error==='invalid_ad_text'?'تحقّق من أن النص لا يحتوي أرقام تواصل أو عناوين بريد أو روابط.':data.error==='invalid_campaign'?'راجع حقول الرعاية والرابط ووقت البداية والنهاية.':'تعذّر إتمام الطلب ('+r.status+').');}
  return data;
 }
-function lock(){generation++;token='';draft=null;revision=0;selected=null;dirty=false;$('dashboard').hidden=true;$('gate').hidden=false;for(const id of ['message-list','rating-list','rating-comments','sponsor-list','sponsor-daily','channels','features','stat-cards','audit','content-list'])$(id).replaceChildren();$('catalog-json').value='';$('content-value').value='';$('message-form').reset();$('sponsor-form').reset();}
+function lock(){generation++;token='';draft=null;revision=0;selected=null;dirty=false;$('dashboard').hidden=true;$('gate').hidden=false;for(const id of ['message-list','rating-list','rating-comments','sponsor-list','sponsor-daily','huawei-sponsor-list','channels','presence-channels','features','stat-cards','audit','content-list'])$(id).replaceChildren();$('presence-status').textContent='بانتظار بيانات النشاط.';$('catalog-json').value='';$('content-value').value='';$('message-form').reset();$('sponsor-form').reset();resetHuaweiSponsor();}
 async function safe(fn){try{await fn();}catch(e){notice(e.message||'تعذّر الاتصال. حاول مجدداً.');}}
 async function refreshStats(){
  const session=generation;const data=await request('/v1/admin/dashboard');if(session!==generation)return;stats=data;role=data.role;
@@ -35,8 +35,28 @@ async function refreshStats(){
   if(role==='owner')div.append(action('تعديل',()=>{const f=$('message-form');for(const key of ['id','title','body'])field(f,key).value=m[key];field(f,'published').checked=m.published;f.scrollIntoView({behavior:'smooth'});}),action(m.published?'أرشفة':'نشر',()=>safe(async()=>{if(!confirm('تأكيد '+(m.published?'أرشفة':'نشر')+' هذه الرسالة؟'))return;await request('/v1/admin/messages',{id:m.id,published:!m.published});await refreshStats();notice('تم تحديث الرسالة.');})));
   return div;
  }));
- for(const id of ['catalog-publish','sponsors-enabled'])$(id).disabled=role!=='owner';
- for(const f of ['message-form','sponsor-form'])for(const el of $(f).elements)el.disabled=role!=='owner';
+ for(const id of ['catalog-publish','sponsors-enabled','huawei-sponsors-enabled'])$(id).disabled=role!=='owner';
+ for(const f of ['message-form','sponsor-form','huawei-sponsor-form'])for(const el of $(f).elements)el.disabled=role!=='owner';
+ if(tab==='stats')void refreshStorePresence(session);
+}
+async function refreshStorePresence(session){
+ try{
+  const data=await request('/v1/admin/presence');
+  if(session!==generation)return;
+  const keys=['huawei','google_play'];
+  if(data.windowMinutes!==6||!keys.every(key=>{
+   const c=data.channels?.[key];
+   return Number.isSafeInteger(c?.firstOpenTotal)&&c.firstOpenTotal>=0&&Number.isSafeInteger(c?.openLast6m)&&c.openLast6m>=0&&c.openLast6m<=c.firstOpenTotal;
+  }))throw Error('presence_unavailable');
+  $('presence-channels').replaceChildren(...keys.map(key=>{
+   const c=data.channels[key];return row([channelNames[key],nf.format(c.firstOpenTotal),nf.format(c.openLast6m)]);
+  }));
+  $('presence-status').textContent='';
+ }catch{
+  if(session!==generation)return;
+  $('presence-channels').replaceChildren(...['huawei','google_play'].map(key=>row([channelNames[key],'غير متاح','غير متاح'])));
+  $('presence-status').textContent='تعذّر جلب قراءات المتاجر الآن؛ هذه ليست أصفاراً.';
+ }
 }
 async function refreshRatings(){
  if(role!=='owner'){notice('تقارير التقييمات متاحة للمالك.');return;}
@@ -64,7 +84,7 @@ async function refreshCatalog(){
  if(dirty)return;const session=generation;const data=await request('/v1/admin/catalog');if(session!==generation)return;draft=data.draft;revision=data.revision;paintDraft();
  $('audit').replaceChildren(...data.audit.map(x=>text('p',x.at+' · '+x.action)));
 }
-async function refresh(){await refreshStats();if(tab==='ratings')await refreshRatings();if(tab==='sponsors')await refreshSponsors();if(tab==='catalog')await refreshCatalog();}
+async function refresh(){await refreshStats();if(tab==='ratings')await refreshRatings();if(tab==='sponsors')await refreshSponsors();if(tab==='huawei-sponsors')await refreshHuaweiSponsors();if(tab==='catalog')await refreshCatalog();}
 $('login').addEventListener('submit',e=>{e.preventDefault();safe(async()=>{const f=e.currentTarget;const submit=f.querySelector('button');submit.disabled=true;try{notice('جارٍ التحقق من الحساب…');const session=await request('/auth/v1/token?grant_type=password',{email:field(f,'email').value,password:field(f,'password').value},{supabase:true,auth:false});token=session.access_token;generation++;await refreshStats();$('gate').hidden=true;$('dashboard').hidden=false;f.reset();notice('تم تسجيل الدخول.');}catch(err){lock();throw err;}finally{submit.disabled=false;}});});
 $('logout').onclick=()=>{const old=token;lock();if(old)fetch(BASE+'/auth/v1/logout?scope=local',{method:'POST',headers:{apikey:PUBLIC,Authorization:'Bearer '+old}}).catch(()=>{});notice('تم تسجيل الخروج.');};
 for(const b of document.querySelectorAll('[data-tab]'))b.onclick=()=>safe(async()=>{tab=b.dataset.tab;for(const section of document.querySelectorAll('.tab'))section.hidden=section.id!==tab;await refresh();});
@@ -86,3 +106,4 @@ $('catalog-export').onclick=()=>{if(draft)download('study-library-catalog.json',
 $('export-stats').onclick=()=>{if(!stats)return;const escape=v=>'"'+String(v).replaceAll('"','""').replace(/^[=+@-]/,"'$&")+'"';const rows=[['source','first_open','first_open_24h','active_24h'],...Object.entries(stats.channels).map(([k,v])=>[k,v.firstOpenTotal,v.firstOpen24h,v.active24h])];download('study-library-activity.csv','\uFEFF'+rows.map(r=>r.map(escape).join(',')).join('\r\n'),'text/csv');};
 setInterval(()=>{if(token&&!document.hidden&&['stats','messages'].includes(tab))safe(refreshStats);},30000);
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+
