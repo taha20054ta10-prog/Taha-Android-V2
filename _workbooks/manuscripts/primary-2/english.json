@@ -1,0 +1,345 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "grade": "الثاني الابتدائي",
+  "subject": "اللغة الإنكليزية",
+  "description": "ملزمة مراجعة أصلية تغطي موضوعات الوحدات الثماني بحسب فهرس كتاب الطالب English for Iraq، طبعة Garnet المنقحة سنة 2021. فُحصت صفحة بيانات النشر وفهرس ص 4–5 من نسخة يتداولها موزع بعنوان 2027؛ لم نتحقق من طبعة مستقلة 2026–2027. النصوص والأنشطة من إعداد الملزمة، ولا تستبدل التسجيلات أو قصص الكتاب أو حل كتاب النشاط.",
+  "author": "طه علي الزرجاوي",
+  "publisher": "طه أندرويد",
+  "units": [
+    {
+      "title": "الوحدة ١ · About me",
+      "topics": [
+        {
+          "title": "أُعرِّفُ بنفسي وبغيري",
+          "explain": "نستعمل your عند مخاطبة شخص، وhis للسؤال عن اسم ولد، وher لاسم بنت. أبدأ الجواب عن نفسي بـ I'm أو My name is.",
+          "example": "What's your name? — I'm Mona. What's his name? — His name is Amir.",
+          "practice": "اكتب سؤال الاسم لنفسك في حوار مع صديق، ثم سؤالاً عن اسم بنت، وأجب باسم خيالي.",
+          "answer": "What's your name? — I'm Noor. What's her name? — Her name is Huda."
+        },
+        {
+          "title": "العمر والحال",
+          "explain": "How old are you? تسأل عن العمر. How are you? تسأل عن الحال. في الجواب عن الحال استعمل I'm fine أو I'm very well أو I'm not very well.",
+          "example": "How old are you? — I'm eight. How are you? — I'm fine, thank you.",
+          "practice": "صِل الجواب بالسؤال المناسب: I'm seven. / I'm not very well.",
+          "answer": "I'm seven. ← How old are you? | I'm not very well. ← How are you?"
+        },
+        {
+          "title": "متجر الألعاب والعدّ",
+          "explain": "bike دراجة، robot روبوت، tablet جهاز لوحي، skates زلاجات، yo-yo يويو، watch ساعة يد، kite طائرة ورقية. للسؤال عن العدد: How many ... are there?",
+          "example": "How many watches are there? — There are three watches. What’s this? — It’s a kite.",
+          "practice": "أمامك ساعة يد واحدة وطائرتان ورقيتان. صفّ العدد بالإنكليزية في جملتين.",
+          "answer": "There is one watch. There are two kites."
+        },
+        {
+          "title": "أجزاء الجسم",
+          "explain": "eye عين، ear أذن، nose أنف، mouth فم، body جسم، hand يد، foot قدم، leg ساق. جمع foot هو feet لا foots.",
+          "example": "My robot has two eyes and one nose.",
+          "practice": "اذكر جمع foot. ارسم روبوتاً له يدان وساقان واكتب جملة تصفه.",
+          "answer": "feet؛ My robot has two hands and two legs."
+        },
+        {
+          "title": "قراءة: فاصل كتاب",
+          "explain": "اقرأ النص أولاً، ثم ارسم فاصل كتاب طويلاً وارسم فيه الروبوت كما فهمته. اقرأ جملة واحدة بصوت واضح.",
+          "example": "I'm Salma. I'm eight. I have a robot bookmark. It has two eyes and one blue hand.",
+          "practice": "كم عمر سلمى؟ كم عيناً في الرسم؟ ما لون اليد؟",
+          "answer": "She's eight. Two eyes. Blue."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢ · My food",
+      "topics": [
+        {
+          "title": "الفواكه وما أحب",
+          "explain": "banana موز، pear إجّاص، mango مانجو، grapes عنب، plum برقوق، watermelon بطيخ، dates تمر، lemon ليمون، apple تفاح. استعمل I like لما تحب وI don't like لما لا تحب.",
+          "example": "I like grapes and plums. I don't like lemons.",
+          "practice": "تخيّل أنك تحب التمر ولا تحب الموز. اكتب جملتين.",
+          "answer": "I like dates. I don't like bananas."
+        },
+        {
+          "title": "في المقهى",
+          "explain": "soup شوربة، sandwich شطيرة، pizza بيتزا، milk حليب، tea شاي، water ماء، juice عصير، cake كعك، ice cream مثلجات، bread خبز. رتِّب الكلمات في فئتي الطعام والشراب.",
+          "example": "water شراب، وsandwich طعام. I like apple juice.",
+          "practice": "صنِّف: tea، pizza، milk، soup. قل إنك تحب الشوربة.",
+          "answer": "الشراب: tea وmilk. الطعام: pizza وsoup. I like soup."
+        },
+        {
+          "title": "هو يحب وهي تحب",
+          "explain": "مع he أو she نقول likes بزيادة s بعد like. مع I أستعمل like بلا s.",
+          "example": "She likes cake. He likes tea. I like bread.",
+          "practice": "اختر: Noor (like / likes) mangoes. I (like / likes) pears. ثم حوّل اسم Noor إلى She.",
+          "answer": "likes؛ like؛ She likes mangoes."
+        },
+        {
+          "title": "عرض مهذّب وفرق a وan",
+          "explain": "للعرض قل Do you want ...? وإذا قبلت فقل Yes, please. وإذا رفضت فقل No, thank you. قبل اسم مفرد معدود نستعمل an قبل صوت متحرك وa قبل صوت ساكن.",
+          "example": "Do you want an apple? — Yes, please. Do you want a sandwich? — No, thank you.",
+          "practice": "أكمل a أو an: ___ orange، ___ plum. ارفض عرض التفاحة بأدب.",
+          "answer": "an orange، a plum؛ No, thank you."
+        },
+        {
+          "title": "قراءة: غداء في الحديقة",
+          "explain": "اقرأ لتعرف ما يحبّه كل شخص وما يوجد في الحقيبة. هذه فقرة تدريبية جديدة وليست قصة الكتاب.",
+          "example": "Mira likes pears. Adam likes dates. They have bread and water in the bag. ‘Do you want an apple?’ Mira asks. ‘Yes, please,’ says Adam.",
+          "practice": "ماذا تحب ميرا؟ ما الشراب في الحقيبة؟ هل وافق آدم على التفاحة؟",
+          "answer": "Pears. Water. Yes, he did."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣ · My house",
+      "topics": [
+        {
+          "title": "غرف البيت",
+          "explain": "kitchen مطبخ، garden حديقة، dining room غرفة طعام، sitting room غرفة جلوس، bedroom غرفة نوم، bathroom حمّام. استعمل in للشيء الموجود داخل الغرفة.",
+          "example": "I can see a table in the dining room.",
+          "practice": "أي غرفة للنوم؟ قل إنك ترى أزهاراً في الحديقة.",
+          "answer": "bedroom؛ I can see flowers in the garden."
+        },
+        {
+          "title": "غرفتي وأشيائي",
+          "explain": "bed سرير، lamp مصباح، wardrobe خزانة ملابس، shelf رف، picture صورة، window نافذة، bin سلة، desk مكتب، table طاولة، chair كرسي. اسأل عمّا يراه صديقك بعبارة What can you see?",
+          "example": "What can you see? — I can see a desk and a lamp.",
+          "practice": "تخيّل أنك ترى كرسياً ونافذة. أجب عن السؤال السابق.",
+          "answer": "I can see a chair and a window."
+        },
+        {
+          "title": "أين؟ للمفرد والجمع",
+          "explain": "نستعمل Where is للشيء الواحد وWhere are لأكثر من شيء. الجواب يبدأ بـ It's للمفرد أو They're للجمع.",
+          "example": "Where's the bag? — It's on the chair. Where are the books? — They're on the shelf.",
+          "practice": "أكمل is أو are: Where ___ the lamp? Where ___ the shoes?",
+          "answer": "is؛ are."
+        },
+        {
+          "title": "كلمات المكان",
+          "explain": "in داخل، on على، under تحت، next to بجانب، between بين شيئين. اذكر الشيئين بعد between، وافصل بينهما بـ and.",
+          "example": "The toy is between the lamp and the book. The bag is under the desk.",
+          "practice": "رتّب هذه الصورة في ذهنك من اليسار: كتاب | قلم | كوب. أين القلم؟ ثم اكتب أن الكرة داخل الحقيبة.",
+          "answer": "The pen is between the book and the cup. The ball is in the bag."
+        },
+        {
+          "title": "قراءة: أين الكرة؟",
+          "explain": "اقرأ الوصف ثم ارسم رفاً وكرسياً وتتبّع موقع كل شيء.",
+          "example": "There are two books on the shelf. A lamp is next to the books. The red ball is under the chair.",
+          "practice": "كم كتاباً؟ أين المصباح؟ هل الكرة على الكرسي؟",
+          "answer": "Two. It's next to the books. No, it's under the chair."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤ · Revision 1",
+      "topics": [
+        {
+          "title": "ابحث عن الاختلاف",
+          "explain": "قارن رسمين قبل أن تجيب؛ افحص المكان والعدد ولا تغيّر الشيء الذي بقي نفسه.",
+          "example": "رسم أ: كرة تحت الطاولة؛ رسم ب: كرة عليها. The ball is under the table in A. It is on the table in B.",
+          "practice": "رسم أ: كتاب على الرف؛ رسم ب: كتاب تحت الكرسي. اكتب الاختلاف بجملتين.",
+          "answer": "In A, the book is on the shelf. In B, the book is under the chair."
+        },
+        {
+          "title": "طعام وشراب",
+          "explain": "اقرأ قائمة مقهى متخيّلة. اختر جملة تعبّر عن التفضيل وجملة أخرى تعرض الطعام.",
+          "example": "I like soup. Do you want some juice?",
+          "practice": "ترجم: أحب الحليب. واعرض برتقالة واكتب ردّ قبول مهذّب.",
+          "answer": "I like milk. Do you want an orange? — Yes, please."
+        },
+        {
+          "title": "مراجعة الجسم والكميات",
+          "explain": "There is للمفرد وThere are للجمع. عدّ العينين واليدين قبل كتابة الجملة؛ لا تنس جمع foot غير المنتظم.",
+          "example": "There is one mouth. There are two feet.",
+          "practice": "صحِّح: There is two eyes. ثم اكتب جملة لوجود ذراعين.",
+          "answer": "There are two eyes. There are two arms."
+        },
+        {
+          "title": "قراءة جديدة: ثلاثة أكواب",
+          "explain": "اقرأ النص وأجب من كلماته. مهارة المراجعة: استخرج صفة اللون ومكان الكوب بدل التخمين.",
+          "example": "A bear has three cups. The red cup is on the table. The blue cup is under the table. A yellow cup is next to the blue cup.",
+          "practice": "كم كوباً؟ أين الأحمر؟ أي كوب بجانب الأزرق؟",
+          "answer": "Three. On the table. The yellow cup."
+        },
+        {
+          "title": "اختبار قصير للوحدات ١–٣",
+          "explain": "ترتيب السؤال يختلف عن ترتيب خبر المكان. في الجواب القصير يسبق It’s أو They’re كلمة المكان.",
+          "example": "Where are the skates? — They're in the bag.",
+          "practice": "١ اختر: (his / her) name عند السؤال عن اسم فتاة. ٢ أكمل: She ___ apples (like / likes). ٣ صحح: an bike.",
+          "answer": "١ her. ٢ likes. ٣ a bike."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥ · My clothes",
+      "topics": [
+        {
+          "title": "ملابسي",
+          "explain": "hat قبعة، T-shirt قميص قصير الأكمام، trousers بنطال، skirt تنّورة، shirt قميص، dress فستان، trainers أحذية رياضية، socks جوارب، shoes أحذية. لاستعمالها في وصف نفسك قل I'm wearing.",
+          "example": "I'm wearing a green T-shirt and black trousers.",
+          "practice": "صف نفسك في موقف تخيّلي: ترتدي قبعة بنية وحذاءً رياضياً أبيض.",
+          "answer": "I'm wearing a brown hat and white trainers."
+        },
+        {
+          "title": "المقاس والطول",
+          "explain": "big كبير، small صغير، long طويل، short قصير. It’s للمفرد مثل skirt، وThey’re للكلمات الجمعية مثل trousers وshoes.",
+          "example": "It's a long dress. The shoes are small. They're small.",
+          "practice": "صف قميصاً قصيراً وحذاءين كبيرين، وأعد الوصف باستعمال It’s أو They're.",
+          "answer": "It's a short shirt. They're big shoes. يصح أيضاً: The shoes are big."
+        },
+        {
+          "title": "الأعداد من ١١ إلى ٢٠",
+          "explain": "eleven 11، twelve 12، thirteen 13، fourteen 14، fifteen 15، sixteen 16، seventeen 17، eighteen 18، nineteen 19، twenty 20. استعمل How many للسؤال عن العدد.",
+          "example": "How many hats are there? — There are fourteen hats.",
+          "practice": "اكتب العددين ١٢ و٢٠ بالكلمات. ثم اسأل كم جورباً وأجب: ١٦ جورباً.",
+          "answer": "twelve؛ twenty. How many socks are there? — There are sixteen socks."
+        },
+        {
+          "title": "من يملك؟ وماذا يرتدون؟",
+          "explain": "نقول I have مع أنا، وhe has أو she has مع هو أو هي. اسأل جماعة أو تصفهم: What are they wearing? واستعمل Put on لطلب ارتداء شيء.",
+          "example": "He has a kite. They're wearing red hats. Put your trainers on, please.",
+          "practice": "أكمل: Nadia ___ a watch (have / has). ثم اطلب من صديقك ارتداء قبعته.",
+          "answer": "has؛ Put your hat on, please."
+        },
+        {
+          "title": "قراءة: ملصق الملابس",
+          "explain": "لوّن عناصر ملصقك حسب النص. كن منتبهاً إلى اللون وإلى الفرق بين قطعة مفردة وجمع.",
+          "example": "Yara is wearing a yellow skirt and black shoes. Omar has a blue hat. He is wearing white socks.",
+          "practice": "ماذا ترتدي يارا ولونه أصفر؟ ما لون قبعة عمر؟ ماذا يرتدي عمر ولونه أبيض؟",
+          "answer": "A skirt. Blue. White socks."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦ · My days",
+      "topics": [
+        {
+          "title": "العائلة والملكية",
+          "explain": "mum أم، dad أب، brother أخ، sister أخت، grandma جدّة، grandpa جدّ، aunt عمّة أو خالة، uncle عمّ أو خال، cousin ابن أو بنت أحد الأعمام أو الأخوال، أو العمّات أو الخالات. الاسم مع ’s يدل على الملكية.",
+          "example": "It's my aunt. Omar's cousin = قريب عمر. my mum's birthday = عيد ميلاد أمي.",
+          "practice": "ترجم: her uncle. واكتب «عيد ميلاد سارة» بالإنكليزية.",
+          "answer": "عمُّها أو خالُها؛ Sara's birthday."
+        },
+        {
+          "title": "أين أفراد العائلة؟",
+          "explain": "at home في البيت، at school في المدرسة، at the café في المقهى، at the market في السوق، at the park في الحديقة العامة. اسأل Where is للمفرد وWhere are للجمع.",
+          "example": "Where's your dad? — He's at home. Where are your cousins? — They're at school.",
+          "practice": "والدتك في السوق وأخواك في الحديقة. أجب عن Where’s your mum? وWhere are your brothers?",
+          "answer": "She's at the market. They're at the park."
+        },
+        {
+          "title": "أيام الأسبوع",
+          "explain": "Sunday الأحد، Monday الاثنين، Tuesday الثلاثاء، Wednesday الأربعاء، Thursday الخميس، Friday الجمعة، Saturday السبت. تبدأ أسماء الأيام بحرف كبير.",
+          "example": "on Wednesday = يوم الأربعاء. Friday comes after Thursday.",
+          "practice": "أي يوم بعد Monday؟ ما اسم اليوم قبل Saturday؟ اكتب «يوم الأحد».",
+          "answer": "Tuesday. Friday. on Sunday."
+        },
+        {
+          "title": "عيد ميلاد والأعداد",
+          "explain": "نعرف من ’s لمن العيد، ومن العدد كم شمعة أو هدية في الوصف. عدّ ببطء لتفرّق بين thirteen وthree.",
+          "example": "It's Noor's birthday. There are twelve candles.",
+          "practice": "أكمل كلمة ١٥: There are ___ balloons. وفي «It's Ali's birthday» لمن العيد؟",
+          "answer": "fifteen؛ عيد ميلاد علي."
+        },
+        {
+          "title": "قراءة: أسبوع ليلى",
+          "explain": "ضع ثلاثة أيام على بطاقة ثم صِل كل يوم بالمكان أو الحدث من النص.",
+          "example": "On Tuesday, Layla is at school. On Friday, she is at the park with her cousin. Saturday is her grandma's birthday.",
+          "practice": "أين ليلى يوم الثلاثاء؟ من معها الجمعة؟ عيد ميلاد من يوم السبت؟",
+          "answer": "At school. Her cousin. Her grandma."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧ · My activities",
+      "topics": [
+        {
+          "title": "اللعب والقدرة",
+          "explain": "swing أرجوحة، slide زحلوقة، roundabout دوّارة، see-saw أرجوحة التوازن، big wheel عجلة دوّارة كبيرة. can تعني أستطيع وcan't تعني لا أستطيع؛ بعدهما يأتي الفعل بلا s.",
+          "example": "I can ride a bike. I can't swim. Can you sing? — Yes, I can.",
+          "practice": "أجب بالنفي على Can you swim? وقل إنك تستطيع الركض.",
+          "answer": "No, I can't. I can run."
+        },
+        {
+          "title": "أفعال أحبّ أن أعملها",
+          "explain": "draw يرسم، sing يغنّي، swim يسبح، run fast يركض سريعاً، jump يقفز، play football يلعب كرة القدم، play basketball يلعب كرة السلة، listen to music يستمع للموسيقى.",
+          "example": "Can she draw? — Yes, she can. I listen to music.",
+          "practice": "أكمل الفعل: I ___ basketball. قل إنك لا تستطيع القفز عالياً.",
+          "answer": "play؛ I can't jump high."
+        },
+        {
+          "title": "روتين اليوم والأسئلة",
+          "explain": "استخدم What do you do? للسؤال عمّا تعمل، وWhen do you ...? للسؤال عن الوقت. للسؤال عن غيرك: What does she do ...? ويبقى الفعل do على صورته بعد الفاعل.",
+          "example": "When do you go shopping? — On Saturday. What does she do on Monday? — She plays football.",
+          "practice": "تخيّل أن عمر يرسم السبت. اسأل ماذا يفعل عمر السبت ثم أجب.",
+          "answer": "What does Omar do on Saturday? — He draws."
+        },
+        {
+          "title": "الحالة والمشاعر",
+          "explain": "happy سعيد، sad حزين، fine بخير، hungry جائع، thirsty عطشان. إذا سُئلت How do you feel? ابدأ جوابك بـ I'm.",
+          "example": "How do you feel? — I'm thirsty.",
+          "practice": "اختر hungry أو thirsty لشخص يريد الماء. قل إنك حزين.",
+          "answer": "thirsty؛ I'm sad."
+        },
+        {
+          "title": "قراءة: مسابقة في الحديقة",
+          "explain": "اكتب من يستطيع وما لا يستطيع. حدّد اليوم ومكان الأداة من النص نفسه.",
+          "example": "On Friday, Dina goes to the fun park. She can jump, but she can't ride a bike. Her bag is next to the slide. Her brother can ride a bike.",
+          "practice": "متى تذهب دينا؟ هل تستطيع ركوب الدراجة؟ أين الحقيبة؟ من يستطيع ركوب الدراجة؟",
+          "answer": "On Friday. No, she can't. It's next to the slide. Her brother."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨ · Revision 2",
+      "topics": [
+        {
+          "title": "مراجعة الطعام والحال",
+          "explain": "I'm hungry تعني أني جائع وI'm thirsty تعني أني عطشان. اعرض الطعام أو الماء بأدب ثم أجب وفق الحالة.",
+          "example": "I'm thirsty. — Do you want some water? — Yes, please.",
+          "practice": "أنت جائع؛ قل ذلك واعرض على صديقك شطيرة.",
+          "answer": "I'm hungry. Do you want a sandwich?"
+        },
+        {
+          "title": "الأصدقاء والملابس",
+          "explain": "تدرّب على وصف ملابس المفرد والجمع. إذا تحدّثت عن اسم أكثر من صديق فلا تستعمل He أو She لهما معاً.",
+          "example": "Hana is wearing a green hat. Her friends are wearing blue shirts.",
+          "practice": "صف صديقاً يرتدي قميصاً أبيض وصديقين يلبسان قبعات حمراء.",
+          "answer": "My friend is wearing a white shirt. My friends are wearing red hats."
+        },
+        {
+          "title": "أيّ حيوان؟",
+          "explain": "حدّد الحيوان من وصف الحركة؛ Which animal? تعني «أيّ حيوان؟». راجع can وcan't في الوصف.",
+          "example": "It can jump. It has long ears. Which animal is it? — A rabbit.",
+          "practice": "له أربع قوائم ويستطيع الركض وله عرف، اختر: حصان أم بطريق؟ ثم اكتب جملة قدرة عن البطريق.",
+          "answer": "A horse. A penguin can swim."
+        },
+        {
+          "title": "قصة أصلية: سباق قصير",
+          "explain": "لا تنس أن السؤال When يطلب الوقت، وWhere يطلب المكان، وWho يطلب اسم صاحب الفعل.",
+          "example": "On Sunday, a rabbit and a tortoise have a race. The rabbit stops by a tree. The tortoise keeps going and wins. ‘Well done!’ says the rabbit.",
+          "practice": "متى السباق؟ أين توقّف الأرنب؟ من فاز؟",
+          "answer": "On Sunday. By a tree. The tortoise."
+        },
+        {
+          "title": "مراجعة ختامية: فِكّ اللغز",
+          "explain": "راجع الثنائيات الأساسية: I have / she has؛ is / are؛ can / can't؛ a / an. اقرأ الجملة كاملة بعد إكمالها.",
+          "example": "The pencils are on the desk. يسبق are اسمٌ جمع.",
+          "practice": "١ She ___ a kite (has / have). ٢ There ___ three hats (is / are). ٣ ___ orange (a / an). ٤ I ___ swim. (لا أستطيع)",
+          "answer": "١ has؛ ٢ are؛ ٣ an؛ ٤ can't."
+        },
+        {
+          "title": "اكتب أربعة أسطر",
+          "explain": "اختر شخصية خيالية. صفّ الاسم، يوماً ونشاطاً، شيئاً في مكانه، وشيئاً تحبّه الشخصية. ثم اقرأ لشريكك دون الاطلاع على الحل.",
+          "example": "I'm Rami. On Friday I play football. My ball is under the chair. I like apples.",
+          "practice": "اكتب أربعة أسطر عن بنت خيالية اسمها نور، تذهب يوم السبت للحديقة، وحقيبتها بجانب الكرسي، وتحب التمر.",
+          "answer": "I'm Noor. On Saturday I go to the park. My bag is next to the chair. I like dates."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "English for Iraq 2nd Primary Pupil’s Book؛ وزارة التربية العراقية وGarnet Education؛ الطبعة المنقحة 2021؛ معلومات النشر ص 2 وفهرس الوحدات ص 4–5",
+      "url": "https://drive.google.com/file/d/1cKHbMM7vNc8eqcQ4J_GAG0lsva2Sp3hF/view"
+    }
+  ],
+  "edition_note": "ملزمة مراجعة أصلية تغطي موضوعات الوحدات الثماني بحسب فهرس كتاب الطالب English for Iraq، طبعة Garnet المنقحة سنة 2021. فُحصت صفحة بيانات النشر وفهرس ص 4–5 من نسخة يتداولها موزع بعنوان 2027؛ لم نتحقق من طبعة مستقلة 2026–2027. النصوص والأنشطة من إعداد الملزمة، ولا تستبدل التسجيلات أو قصص الكتاب أو حل كتاب النشاط.",
+  "year": "مراجعة وتمارين"
+}

@@ -73,6 +73,36 @@
       "slug": "islamic",
       "pages": 9,
       "ratingRegistered": true
+    },
+    {
+      "grade": "primary-2",
+      "slug": "islamic",
+      "pages": 12,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-2",
+      "slug": "ethics",
+      "pages": 7,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-2",
+      "slug": "science",
+      "pages": 17,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-2",
+      "slug": "english",
+      "pages": 21,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-2",
+      "slug": "math",
+      "pages": 28,
+      "ratingRegistered": true
     }
   ]
 }
