@@ -43,5 +43,36 @@
       "file": "islamic6-book.html"
     }
   ],
-  "published": []
+  "published": [
+    {
+      "grade": "primary-1",
+      "slug": "english",
+      "pages": 21,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-1",
+      "slug": "math",
+      "pages": 22,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-1",
+      "slug": "science",
+      "pages": 16,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-1",
+      "slug": "ethics",
+      "pages": 7,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-1",
+      "slug": "islamic",
+      "pages": 9,
+      "ratingRegistered": true
+    }
+  ]
 }

@@ -92,11 +92,13 @@ for(const [id,books] of filesByGrade){
       return '<details data-workbook-qa data-ref="#unit-'+entry.unit+'" data-keywords="'+esc((entry.keywords??[]).join(' '))+'"><summary>'+esc(entry.q)+'</summary><p>'+esc(entry.a)+'</p></details>';
     }).join('');
     const ask=qa?'<section class="taha-sheet taha-web-only" data-ask-workbook><h2>اسأل الملزمة</h2><p>بحث محلي في الأسئلة المحلولة لهذه الملزمة فقط. لا يرسل سؤالَك إلى أي خدمة.</p><form hidden><label>سؤالك <input type="search" maxlength="180" required></label> <button type="submit">ابحث عن جواب</button></form><output aria-live="polite"></output><a data-ask-source href="#unit-1" hidden>راجع فصل الجواب</a><h3>أسئلة جاهزة</h3>'+qa+'</section>':'';
+    const references=(b.sources??[]).filter(s=>typeof s.url==='string'&&/^https:\/\//.test(s.url)).map(s=>'<li><a href="'+esc(s.url)+'" rel="noopener" target="_blank">'+esc(s.title)+'</a></li>').join('');
+    const sources=references?'<section class="taha-sheet"><h2>المراجع</h2><ul>'+references+'</ul></section>':'';
     const filename=path.posix.basename(b.pdfFile);
     const actions='<section class="taha-sheet taha-web-only"><h2>الملف والمشاركة</h2><div class="taha-actions" data-workbook-actions><a href="'+esc(filename)+'" download>تنزيل PDF</a><a href="'+esc(filename)+'" target="_blank" rel="noopener">فتح PDF للطباعة</a><button type="button" data-action="share">مشاركة رابط الملزمة</button><button type="button" data-action="copy">نسخ رابط الملزمة</button><output aria-live="polite"></output></div></section>';
-    const rating=b.ratingRegistered===true?'<aside class="taha-sheet taha-web-only" aria-label="تقييم الملزمة"><div data-registered-rating="'+esc(b.file)+'"></div></aside>':'';
+    const rating=b.ratingRegistered===true?'<aside class="taha-sheet taha-web-only" aria-label="تقييم الملزمة"><p>اكتب رأيك بالملزمة فقط، بدون اسمك أو رقم هاتفك أو اسم مدرستك.</p><div data-registered-rating="'+esc(b.file)+'"></div></aside>':'';
     const ratingAssets=b.ratingRegistered===true?'<link rel="stylesheet" href="../../resource-ratings.css"><script defer src="../../metrics-config.js"></script><script defer src="../../resource-ratings.js"></script>':'';
-    add(b.file,layout(b.file,b.title+' | '+grade,b.description,'<a href="../by-grade.html">كل الصفوف</a> / <a href="../'+gradePath(id)+'">'+esc(grade)+'</a>',cover(grade,b.title,'<p>'+esc(b.description)+'</p><p>العام الدراسي: '+esc(b.edition)+'</p>',true)+actions+units+ask+rating,1).replace('</head>',ratingAssets+'</head>'));
+    add(b.file,layout(b.file,b.title+' | '+grade,b.description,'<a href="../by-grade.html">كل الصفوف</a> / <a href="../'+gradePath(id)+'">'+esc(grade)+'</a>',cover(grade,b.title,'<p>'+esc(b.description)+'</p><p>مرجع المطابقة: '+esc(b.edition)+'</p>',true)+actions+units+sources+ask+rating,1).replace('</head>',ratingAssets+'</head>'));
   }
 }
 const indexPath=publication+'/index.html';

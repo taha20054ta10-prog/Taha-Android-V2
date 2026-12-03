@@ -1,0 +1,101 @@
+import sys, json, html, pathlib
+import re
+import fitz
+src,out=map(pathlib.Path,sys.argv[1:3])
+def e(x):
+ if isinstance(x,list): x='\n'.join(str(z) for z in x)
+ return html.escape(str(x),quote=True).replace('\n','<br>')
+d=json.loads(src.read_text())
+title=e(d['title']);grade=e(d['grade']); year=e(d.get('year','٢٠٢٦–٢٠٢٧'))
+body=f'''<!doctype html><html lang="ar" dir="rtl"><meta charset=utf-8><title>{title} | طه برو</title><style>
+@page{{size:A4;margin:16mm 15mm 17mm}}*{{box-sizing:border-box}}body{{margin:0;color:#142643;font:14pt/1.55 "Noto Sans Arabic",sans-serif}}h1,h2,h3,p{{margin:0}}h1{{font-size:39pt}}h2{{font-size:24pt}}h3{{font-size:17pt}}p{{margin:2px 0 5px}}section{{break-after:page}}section:last-child{{break-after:auto}}.cover{{height:258mm;padding:17mm 13mm;position:relative;background:#122541;color:white;border:3mm solid #ceaa60}}.cover h1{{margin:13mm 0 3mm;line-height:1.34}}.cover .brand{{font-weight:bold;color:#f5d78c}}.credit{{position:absolute;bottom:14mm;right:13mm;left:13mm;border-top:.5mm solid #ceaa60;padding-top:5mm}}svg{{display:block;width:82mm;height:61mm;margin:17mm auto 0}}header{{border-bottom:.65mm solid #ceaa60;margin-bottom:5mm;padding-bottom:4mm}}header small{{color:#22595a;font-weight:bold}}article{{break-inside:avoid;border:.3mm solid #ccd8e5;border-right:1mm solid #2d7273;border-radius:3mm;padding:3mm 4mm;margin-bottom:4mm}}.example,.practice{{border-radius:2mm;padding:1mm 3mm}}.example{{background:#edf6f5}}.practice{{background:#faf4e5}}.answers{{break-inside:avoid;margin-bottom:6mm}}li{{margin-bottom:1mm}}.small{{font-size:11pt;color:#405674}}a{{color:#224e69}}
+</style><body>
+<section class="cover"><div class="brand">المكتبة الدراسية طه برو</div><h1>{title}</h1><p>{grade} | {year}</p><p>شرح مختصر، أمثلة، تمارين وحلول</p>
+<svg viewBox="0 0 280 200" aria-hidden="true"><rect x="18" y="20" width="244" height="160" rx="30" fill="#2a5b65"/><path d="M140 148Q85 117 38 138V59Q91 42 140 74Q187 42 242 59V138Q191 117 140 148Z" fill="#f5d78c"/><path d="M140 75V148M63 82Q93 74 116 88M63 104Q93 96 116 110M164 88Q189 74 218 82M164 110Q189 96 218 104" fill="none" stroke="#18324e" stroke-width="6" stroke-linecap="round"/></svg>
+<div class="credit">إعداد وإشراف: <strong>طه علي الزرجاوي</strong><br>المنفّذ والناشر: <strong>طه أندرويد</strong></div></section>
+<section><header><small>دليل الطالب</small><h2>فهرس الملزمة</h2></header><p>اقرأ الفكرة، تابع المثال، وحاول حل التدريب قبل فتح مفتاح الإجابات.</p><ol>'''
+for u in d['units']: body+=f'<li>{e(u["title"])}</li>'
+body+=f'</ol><p class=small>{e(d.get("edition_note","ملزمة تعليمية أصلية مساندة، وليست نسخة من الكتاب المدرسي."))}</p><h3>مرجع ترتيب المنهج</h3><ul>'
+for s in d.get('sources',[]): body+=f'<li><a href="{html.escape(s["url"],quote=True)}">{e(s["title"])}</a></li>'
+body+='</ul></section>'
+answers=[]
+for i,u in enumerate(d['units'],1):
+ ts=u['topics']
+ for start in range(0,len(ts),3):
+  body+=f'<section><header><small>الفصل / الوحدة {i}'+(' / تابع' if start else '')+f'</small><h2>{e(u["title"])}</h2></header>'
+  for j,t in enumerate(ts[start:start+3],start+1):
+   body+=f'<article><h3>{j}. {e(t["title"])}</h3><p>{e(t["explain"])}</p><p class=example><b>مثال:</b> {e(t["example"])}</p><p class=practice><b>جرّب:</b> {e(t["practice"])}</p></article>'
+  body+='</section>'
+ answers.append((u['title'],[t['answer'] for t in ts]))
+for start in range(0,len(answers),3):
+ body+='<section><header><small>راجع تدريبك</small><h2>مفتاح الإجابات</h2></header>'
+ for ut,ans in answers[start:start+3]:
+  body+=f'<div class=answers><h3>{e(ut)}</h3><ol>'+''.join(f'<li>{e(x)}</li>' for x in ans)+'</ol></div>'
+ body+='</section>'
+out.parent.mkdir(parents=True,exist_ok=True)
+preview=out.with_suffix('.print.html');preview.write_text(body+'</body></html>')
+sections=re.findall(r"<section[^>]*>.*?</section>",body,re.S)
+size=fitz.paper_rect('a4')
+basefont=fitz.Archive('/usr/share/fonts/truetype/noto')
+css="""@font-face{font-family:arabic;src:url(NotoSansArabic-Regular.ttf)} @font-face{font-family:arabic;src:url(NotoSansArabic-Bold.ttf);font-weight:bold}
+body{font-family:arabic;font-size:13pt;line-height:1.46;color:#142643;direction:rtl;text-align:right;} section,div,h1,h2,h3,p,li,header,article{direction:rtl;text-align:right;} h1{font-size:34pt;} h2{font-size:23pt;} h3{font-size:16pt;margin:0 0 3pt;} p{margin:0 0 5pt;} header{border-bottom:2px solid #ceaa60;margin-bottom:12pt;} article{padding:8pt;background:#f2f7fb;margin-bottom:8pt;} .example{background:#e4f1ee;padding:3pt;} .practice{background:#f6efdf;padding:3pt;} .cover{font-size:16pt;} .brand{color:#866620;font-weight:bold;} .credit{margin-top:145pt;} small,.small{color:#365f63;}"""
+tmp=out.with_suffix('.base.pdf')
+writer=fitz.DocumentWriter(str(tmp))
+page_count=0; visual={}
+for idx,sec in enumerate(sections):
+ sec=re.sub(r"<svg.*?</svg>","",sec,flags=re.S)
+ story=fitz.Story('<html dir="rtl"><body dir="rtl">'+str(sec)+'</body></html>',user_css=css,archive=basefont)
+ if 'أشكال مسطحة ومجسمات ومواقع' in sec:
+  visual[page_count]='shapes'
+ if 'أجزاء النبات' in sec and 'جسم الإنسان' in sec:
+  visual[page_count]='plant'
+ more=1
+ while more:
+  dev=writer.begin_page(size)
+  if idx==0:
+   # Background for the cover is added on the final pass.
+   rect=fitz.Rect(68,145,size.width-68,size.height-70)
+  else: rect=fitz.Rect(44,45,size.width-44,size.height-47)
+  more,_=story.place(rect)
+  story.draw(dev)
+  writer.end_page()
+  page_count+=1
+writer.close()
+with fitz.open(tmp) as doc:
+ cover=doc[0]
+ cover.draw_rect(fitz.Rect(25,25,size.width-25,size.height-25),color=(.65,.49,.22),width=2,fill=(.98,.96,.90),overlay=False)
+ cover.draw_rect(fitz.Rect(30,30,size.width-30,91),color=None,fill=(.07,.15,.26))
+ ink=(.1,.32,.36); gold=(.84,.69,.36); y=330; x=size.width/2
+ cover.draw_rect(fitz.Rect(x-75,y-12,x+75,y+79),color=ink,fill=ink,width=2)
+ cover.draw_polyline([(x-54,y+10),(x-26,y+7),(x,y+17),(x+26,y+7),(x+54,y+10),(x+54,y+57),(x+26,y+54),(x,y+64),(x-26,y+54),(x-54,y+57),(x-54,y+10)],color=gold,width=3)
+ cover.draw_line((x,y+16),(x,y+63),color=gold,width=2)
+ for yy in (22,32,42):
+  cover.draw_line((x-45,y+yy),(x-12,y+yy+3),color=gold,width=1)
+  cover.draw_line((x+12,y+yy+3),(x+45,y+yy),color=gold,width=1)
+ for ix,label in visual.items():
+  pg=doc[ix]
+  last=max((b[3] for b in pg.get_text('blocks')),default=0)
+  if last>655: continue
+  y=max(605,last+27); teal=(.09,.36,.38); navy=(.13,.23,.34); gold=(.89,.60,.25)
+  pg.draw_rect(fitz.Rect(70,y-20,525,y+105),color=(.77,.85,.85),width=1,fill=(.96,.98,.97))
+  if label=='shapes':
+   pg.draw_circle((166,y+42),26,color=teal,fill=(.80,.91,.90),width=2)
+   pg.draw_rect(fitz.Rect(276,y+16,329,y+69),color=teal,fill=(.80,.91,.90),width=2)
+   pg.draw_polyline([(409,y+69),(463,y+69),(436,y+14),(409,y+69)],color=teal,fill=(.80,.91,.90),width=2)
+  elif label=='plant':
+   x=297
+   pg.draw_line((105,y+68),(491,y+68),color=gold,width=3)
+   pg.draw_line((x,y+70),(x,y+5),color=teal,width=5)
+   pg.draw_oval(fitz.Rect(x-55,y+23,x-2,y+44),color=teal,fill=(.58,.80,.66),width=2)
+   pg.draw_oval(fitz.Rect(x+2,y+12,x+55,y+34),color=teal,fill=(.58,.80,.66),width=2)
+   for dx in (-30,-13,13,30):
+    pg.draw_line((x,y+68),(x+dx,y+94),color=navy,width=1.5)
+ for n,pg in enumerate(doc,1):
+  pg.insert_text((size.width/2-10,size.height-21),f"{n} / {len(doc)}",fontname='helv',fontsize=9,color=(.27,.37,.47))
+ doc.subset_fonts()
+ doc.save(out,garbage=4,deflate=True)
+tmp.unlink()
+with fitz.open(out) as doc:
+ assert all(594<q.rect.width<597 and 840<q.rect.height<844 for q in doc)
+ assert all(len(q.get_text().strip())>18 for q in doc)
+ print(out, len(doc),'A4 pages, no blank pages')
