@@ -1,0 +1,766 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "description": "ملزمة اللغة الإنكليزية لـالرابع الابتدائي: شرح أصلي موجز، أمثلة وتمارين محلولة، وأسئلة يجيب عنها محتوى الملزمة.",
+  "edition": "مراجعة أصلية للموضوعات الواردة في الفهرس المدرسي الذي أمكن تدقيقه.",
+  "units": [
+    {
+      "title": "الوحدة ١  /  School life",
+      "paragraphs": [
+        "ساحة المدرسة والحركة: tunnel نفق، ladder سلّم، swing أرجوحة، slide زحلوقة، roundabout دوّارة، bars قضبان. up إلى أعلى، down إلى أسفل، through عبر، along على امتداد، around حول. نستعمل am/is/are مع فعل ينتهي بـ ing لوصف حركة الآن.",
+        "مثال: Ali is walking through the tunnel. Noor is climbing up the ladder.",
+        "مقارنة شيئين: في الصفات القصيرة نضيف غالباً er ثم than: tall → taller than؛ short → shorter than؛ big → bigger than؛ small → smaller than. في big نضاعف g.",
+        "مثال: A schoolbag is bigger than a pencil case. My ruler is shorter than yours.",
+        "الترتيب والملكيّة: first أولاً، then ثم، after that بعد ذلك، finally أخيراً. نسأل Whose عن المالك؛ نكتب ’s بعد اسم المالك. وللوجود في حقيبة نستعمل There is أو There are.",
+        "مثال: Whose pencil is this?  -  It's Huda's. First, it's science. Then, it's English.",
+        "قراءة: الجدول والساحة: اقرأ الأوقات بالترتيب، ثم ابحث عن الشيء الذي يخص الطالب وصِف موقعه.",
+        "مثال: First, Amir has maths. Then he goes to the playground. His sister is taller than him. Amir's ruler is in his schoolbag."
+      ],
+      "exercises": [
+        {
+          "q": "اكتب أن سلمى تنزل الزحلوقة الآن وأن علياً يدور حول الساحة.",
+          "a": "Salma is going down the slide. Ali is going around the playground."
+        },
+        {
+          "q": "حوّل small وlong للمقارنة. ثم قارن بين مسطرة ٣٠ سم وأخرى ١٥ سم بجملة إنكليزية.",
+          "a": "smaller؛ longer. The 30 cm ruler is longer than the 15 cm ruler."
+        },
+        {
+          "q": "قلم حبر لمريم: صِغ السؤال وأجب. اكتب أن هناك كتابين في الحقيبة.",
+          "a": "Whose pen is this?  -  It's Maryam's. There are two books in the bag."
+        },
+        {
+          "q": "ما الدرس الأول؟ أين يذهب بعده؟ من الأطول؟ أين المسطرة؟",
+          "a": "Maths. He goes to the playground. His sister. It's in his schoolbag."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  Our world",
+      "paragraphs": [
+        "الدول والعواصم والمعالم: country دولة، capital city عاصمة، population عدد السكان، mountain جبل، desert صحراء، river نهر، village قرية، field حقل، city مدينة. نسأل Where are you from? عن البلد أو المدينة.",
+        "مثال: I'm from Iraq. Baghdad is the capital city of Iraq. A village is smaller than a city.",
+        "الطقس والمواسم والعشرات الكبيرة: hot حار، mild معتدل، dry جاف، wet رطب، summer صيف، winter شتاء. اكتب hundred في الأعداد المئوية: 300 three hundred، و1,000 one thousand. في درجة الحرارة 40°C نقرأ forty degrees Celsius.",
+        "مثال: There are three hundred books in our school. It is hot and dry.",
+        "الحصص والساعة: Arabic، English، maths، science، history، geography، RE، PE. استعمل at للساعة وon لليوم. o'clock عندما تكون الدقيقة صفراً؛ 3:30 يمكن قراءتها three thirty.",
+        "مثال: On Tuesday, I have geography. I go to school at eight o'clock.",
+        "قراءة: رسالة مدرسة: اقرأ بطاقة تعريف لمكان واربط رقم الطلاب بالمدرسة، والساعة بالذهاب، واليوم بالمادة.",
+        "مثال: My name's Safa. I'm from Iraq. There are two hundred pupils in my school. I go to school on foot at seven thirty. On Sunday I have Arabic."
+      ],
+      "exercises": [
+        {
+          "q": "ترجم field وdesert. اسأل زميلاً من أين هو وأجب بأنك من بغداد.",
+          "a": "حقل وصحراء. Where are you from?  -  I'm from Baghdad."
+        },
+        {
+          "q": "اكتب ٧٠٠ و١٠٠٠ بالكلمات. صفّ طقساً معتدلاً ورطباً.",
+          "a": "seven hundred؛ one thousand. It's mild and wet."
+        },
+        {
+          "q": "حوّل ٦:٣٠ إلى عبارة. اكتب أن العلوم يوم الاثنين الساعة التاسعة.",
+          "a": "six thirty. I have science on Monday at nine o'clock."
+        },
+        {
+          "q": "من أي بلد؟ كم تلميذاً؟ كيف تذهب، وفي أي وقت؟ ما حصة الأحد؟",
+          "a": "Iraq. Two hundred pupils. On foot at seven thirty. Arabic."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  Special days",
+      "paragraphs": [
+        "المناسبات وأشهر السنة: January كانون الثاني، February شباط، March آذار، April نيسان، May أيار، June حزيران، July تموز، August آب، September أيلول، October تشرين الأول، November تشرين الثاني، December كانون الأول. نستعمل in قبل الشهر.",
+        "مثال: When is your birthday?  -  It's in October.",
+        "في كشك المدرسة: stall كشك، snacks وجبات خفيفة، tea شاي، lemonade شراب ليمون، juice عصير، biscuits بسكويت، sandwich شطيرة. اطلب بأدب: Can I have ... please? واسأل How much ...? عن السعر.",
+        "مثال: Can I have a sandwich, please? How much is it?  -  It's 500 IQD.",
+        "السباق وترتيب الفائزين: first الأول، second الثاني، third الثالث، fourth الرابع. running جري، skipping نطّ الحبل، egg and spoon سباق البيضة والملعقة. too big تعني أكبر من المناسب؛ Whose is this? للسؤال عن المالك.",
+        "مثال: In the race, Omar was third. These trainers are too big.",
+        "قراءة: يوم مفتوح: لتفهم إعلاناً، اعثر على الشهر والسباق والمبيعات. استعمل العدد الترتيبي لا العدد الأصلي في الإجابة عن ترتيب الفائز.",
+        "مثال: In November, the school has an open day. Rami buys orange juice. In the running race, Lina comes first and Hadi comes second."
+      ],
+      "exercises": [
+        {
+          "q": "ما الشهر بعد March؟ اكتب أن عيد ميلادك التخيّلي في آب.",
+          "a": "April. My birthday is in August."
+        },
+        {
+          "q": "اطلب كوب شاي واسأل عن سعر ثلاث قطع كعك. السعر التخيّلي ٢٥٠ ديناراً لكل قطعة.",
+          "a": "Can I have a cup of tea, please? How much are the cakes?  -  They're 250 IQD each."
+        },
+        {
+          "q": "هدى سبقت نوراً، ونور سبقت مريم. عبّر عن ترتيبهن. ترجم These trousers are too big.",
+          "a": "Huda was first, Noor was second and Maryam was third. | هذا البنطال أكبر من المقاس المناسب."
+        },
+        {
+          "q": "متى اليوم المفتوح؟ ماذا اشترى رامي؟ مَن جاء ثانياً؟",
+          "a": "In November. Orange juice. Hadi."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  Revision 1",
+      "paragraphs": [
+        "مقارنة وملكيّة: أضف than بعد الصفة المقارنة، واذكر صاحب الشيء بإضافة ’s إلى اسمه عندما يحتاج الكلام إلى ذلك.",
+        "مثال: It's Sami's ladder. His ladder is taller than mine.",
+        "قراءة جدول من نشاطين: عند قراءة جدول استعمل first وthen لذكر الترتيب، واكتب at قبل وقت كل نشاط.",
+        "مثال: First, we have PE at eight. Then we have maths at nine thirty.",
+        "السؤال المناسب: السعر أم البلد؟: Where للمكان أو البلد؛ When للوقت؛ Whose للملكية؛ How much للسعر؛ What’s the time? للساعة الحالية.",
+        "مثال: Where are you from?  -  I'm from Iraq. How much is the juice?  -  It's 750 IQD.",
+        "قراءة: بطاقة دعوة: اقرأ الإعلان وحدد المناسبة والشهر والوقت والأشياء التي ستحدث أولاً.",
+        "مثال: Please come to our school in April. The first race is at ten o'clock. We have a food stall. You can buy lemonade there."
+      ],
+      "exercises": [
+        {
+          "q": "قارن حافلة أطول من سيارة. أجب عن Whose book is this? بأنه كتاب هالة.",
+          "a": "The bus is longer than the car. It's Hala's."
+        },
+        {
+          "q": "رتّب نشاطين: مسابقة رسم ٩:٣٠، وسباق ٨:٠٠. اكتب الترتيب بجملتين.",
+          "a": "First, we have a race at eight o'clock. Then we have a drawing competition at nine thirty."
+        },
+        {
+          "q": "اكتب سؤال الساعة. اسأل لمن الحقيبة. ثم اسأل متى عيد الميلاد.",
+          "a": "What's the time? Whose bag is this? When is your birthday?"
+        },
+        {
+          "q": "ما الشهر؟ متى السباق الأول؟ ما الشراب المذكور؟",
+          "a": "April. At ten o'clock. Lemonade."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥  /  Going places",
+      "paragraphs": [
+        "رحلة مدرسية وخطّتها: museum متحف، lake بحيرة، cave كهف، waterfall شلّال، seaside ساحل، bridge جسر، timetable جدول، backpack حقيبة ظهر. going to يُستعمل لخطة مقبلة: I'm going to ... أو We're going to ...",
+        "مثال: We're going to visit a lake. I'm going to take my camera.",
+        "في الطريق والمتجر: crayon قلم تلوين، postcard بطاقة بريدية، notebook دفتر، honey عسل، balloon بالون. للحدث الآن استعمل is/are + ing. وللتعليمات استعمل صيغة الأمر: Sit quietly أو Don't talk loudly.",
+        "مثال: Hala is drawing a bridge. The pupils are buying postcards.",
+        "الأكبر والأعلى والأعداد: نستعمل المقارنة بين شيئين مع than؛ ولتمييز الأفضل ضمن مجموعة نستخدم the مع صيغة التفضيل: the highest، the shortest، the biggest، the coldest. 2,000 two thousand؛ 3,000 three thousand.",
+        "مثال: Of the three bags, the red bag is the smallest.",
+        "قراءة: الشلّال: رتّب خطوات الرحلة ولا تخلط ما يحصل الآن بالخطة. تعلّم كلمة beautiful بمعنى جميل وinteresting بمعنى ممتع أو مثير للاهتمام.",
+        "مثال: We're going to visit a waterfall tomorrow. Ali is drawing a map now. He's going to buy a postcard. The tallest tree in the picture is next to the bridge."
+      ],
+      "exercises": [
+        {
+          "q": "اكتب أنكم ستزورون متحفاً وأنك ستأخذ حقيبة ظهرك.",
+          "a": "We're going to visit a museum. I'm going to take my backpack."
+        },
+        {
+          "q": "صف طلاباً يشترون دفاتر الآن، واطلب منهم عدم الحديث بصوت عالٍ.",
+          "a": "The pupils are buying notebooks. Don't talk loudly."
+        },
+        {
+          "q": "اختر الأصح: This is the (high / highest) mountain in the picture. اكتب ٣٠٠٠ بالكلمات.",
+          "a": "highest. three thousand."
+        },
+        {
+          "q": "ماذا سيزور الفريق؟ ماذا يفعل علي الآن؟ أين الشجرة الأطول؟",
+          "a": "A waterfall. He's drawing a map. Next to the bridge."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦  /  Free time",
+      "paragraphs": [
+        "ماذا فعلت في الماضي؟: في سؤال الماضي نضع did ثم الفاعل ثم الفعل الأصلي: What did you see? في الجواب نستخدم الماضي: go → went، see → saw، have → had، play → played.",
+        "مثال: Where did you go?  -  I went to the cinema. What did you see?  -  I saw a funny film.",
+        "الخبر والسبب: what ماذا، where أين، when متى، who من، why لماذا، how كيف. because تعطي السبب. yesterday أمس، today اليوم، tomorrow غداً؛ اكتب أسماء أيام الأسبوع بحرف كبير.",
+        "مثال: Why did Aya laugh?  -  Because the film was funny.",
+        "كيف وقع الفعل؟: quickly بسرعة، slowly ببطء، loudly بصوت عالٍ، quietly بهدوء، carefully بحذر أو بعناية. تشرح هذه الكلمات طريقة وقوع الفعل ويمكن أن تأتي بعده.",
+        "مثال: He carried the popcorn carefully. The pupils waited quietly.",
+        "قراءة: عصر الجمعة: في النص أفعال ماضية وكلمة تحدد الطريقة. استخرج إجابات من السطور دون أن تفترض ما فعلته الشخصية.",
+        "مثال: On Friday, Huda went to the cinema with her aunt. They saw a funny film and had ice cream. Huda walked carefully because the floor was wet."
+      ],
+      "exercises": [
+        {
+          "q": "حوّل للسؤال عن الماضي: Where do you go? ثم اكتب جواباً بأنك ذهبت إلى الحديقة.",
+          "a": "Where did you go?  -  I went to the park."
+        },
+        {
+          "q": "اسأل مع مَن ذهب كريم ثم أجب بأنه ذهب مع أخيه. اسأل لماذا ضحك.",
+          "a": "Who did Kareem go with?  -  He went with his brother. Why did he laugh?"
+        },
+        {
+          "q": "صف شخصاً مشى ببطء وآخر تكلّم بصوت عالٍ.",
+          "a": "He walked slowly. She talked loudly."
+        },
+        {
+          "q": "متى ومع من ذهبت هدى؟ ماذا شاهدتا؟ لماذا مشت هدى بحذر؟",
+          "a": "On Friday, with her aunt. A funny film. Because the floor was wet."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧  /  Taking part",
+      "paragraphs": [
+        "مسابقة وأشكال وأدوات: badge شارة، form استمارة، score نتيجة أو نقاط، picture dictionary قاموس مصوّر، bucket دلو، borrow يستعير. square مربّع، rectangle مستطيل، triangle مثلّث. نسأل What do I need ...? للأدوات الضرورية.",
+        "مثال: What do I need for the maths challenge?  -  You need a ruler and a pencil.",
+        "هل عندك؟ وهل أستعير؟: Have you got any ...? سؤال عن وجود أشياء. في الجواب Yes, I have أو No, I haven't. وفي الطلب Can I borrow ...? تعني «هل أستطيع أن أستعير؟».",
+        "مثال: Have you got any crayons?  -  No, I haven't. Can I borrow your green pencil?",
+        "القواعد: يجب أو يُمنع: must تعني يجب، وmustn't تعني يُمنع. لا تضف s أو to إلى الفعل بعدها. لاحظ أن mustn't تفيد المنع لا مجرد أن الفعل غير ضروري.",
+        "مثال: You must wear your badge. You mustn't talk during the test.",
+        "قراءة: تحدي الأشكال: اقرأ التعليمات ثم استخرج الأدوات والقواعد. احسب الأشكال المذكورة دون حساب الشارات.",
+        "مثال: Three teams are going to take part. You need a pencil and a ruler. First draw two triangles and one square. You must wear a badge. You mustn't copy another team."
+      ],
+      "exercises": [
+        {
+          "q": "سمِّ المثلث والمستطيل. قل إنك تحتاج قاموساً مصوّراً للمسابقة.",
+          "a": "triangle؛ rectangle. I need a picture dictionary for the challenge."
+        },
+        {
+          "q": "اسأل عن أية أقلام تلوين وأجب بالإيجاب. اطلب استعارة مسطرة.",
+          "a": "Have you got any crayons?  -  Yes, I have. Can I borrow your ruler?"
+        },
+        {
+          "q": "اكتب قاعدة تفرض إحضار قلم وقاعدة تمنع الركض في الصف.",
+          "a": "You must bring a pencil. You mustn't run in the classroom."
+        },
+        {
+          "q": "كم فريقاً؟ كم شكلاً؟ ما الشيء الواجب ارتداؤه؟ ما الشيء الممنوع؟",
+          "a": "Three teams. Three shapes. A badge. You mustn't copy another team."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨  /  Revision 2",
+      "paragraphs": [
+        "الخطة والماضي والعمل الآن: فرّق بين yesterday (ماضٍ) وnow (يحدث الآن) وtomorrow (خطة مقبلة). اكتب الزمن بصيغة مطابقة.",
+        "مثال: Yesterday I went to the park. I'm reading now. I'm going to visit a museum tomorrow.",
+        "تقوية القواعد: taller than تقارن اثنين، the tallest تميّز الأطول ضمن مجموعة، must وmustn't يحددان قاعدة، carefully تبين طريقة الفعل.",
+        "مثال: Of the three towers, the blue one is the tallest. We must walk carefully.",
+        "قراءة: العرض المدرسي: حوّل الفقرة إلى ثلاثة أسئلة عن المكان والوقت ومتطلبات المسابقة ثم أجب.",
+        "مثال: Yesterday, Omar saw a poster at school. The art challenge is on Thursday at nine o'clock. It is in the library. Pupils must bring a pencil and a ruler.",
+        "مهمة ختامية: إعلان قصير: اكتب أربعة أسطر: المناسبة، الوقت والمكان، شيء يجب فعله، شيء يُمنع. ثم اختبر قارئاً بسؤالين.",
+        "مثال: Join our school trip! It's in May at nine thirty. You must bring water. You mustn't litter."
+      ],
+      "exercises": [
+        {
+          "q": "اكتب ثلاثة أفعال في هذا الترتيب: شاهدت فيلماً أمس، أرسم الآن، سأذهب إلى السوق غداً.",
+          "a": "I saw a film yesterday. I'm drawing now. I'm going to go to the market tomorrow."
+        },
+        {
+          "q": "اختر: A is (bigger / biggest) than B. اكتب قاعدة تمنع الكلام أثناء الاختبار.",
+          "a": "bigger. You mustn't talk during the test."
+        },
+        {
+          "q": "متى التحدي؟ أين؟ ماذا يجب أن يحضر التلاميذ؟",
+          "a": "On Thursday at nine o'clock. In the library. A pencil and a ruler."
+        },
+        {
+          "q": "اكتب إعلاناً لمسابقة رياضيات يوم الاثنين الساعة الثامنة في المدرسة؛ يجب إحضار مسطرة ويُمنع الركض.",
+          "a": "Join our maths challenge at school! It's on Monday at eight o'clock. You must bring a ruler. You mustn't run."
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "اشرح ساحة المدرسة والحركة",
+      "a": "tunnel نفق، ladder سلّم، swing أرجوحة، slide زحلوقة، roundabout دوّارة، bars قضبان. up إلى أعلى، down إلى أسفل، through عبر، along على امتداد، around حول. نستعمل am/is/are مع فعل ينتهي بـ ing لوصف حركة الآن. مثال: Ali is walking through the tunnel. Noor is climbing up the ladder.",
+      "keywords": [
+        "ساحة",
+        "المدرسة",
+        "والحركة"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب أن سلمى تنزل الزحلوقة الآن وأن علياً يدور حول الساحة.",
+      "a": "Salma is going down the slide. Ali is going around the playground.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح مقارنة شيئين",
+      "a": "في الصفات القصيرة نضيف غالباً er ثم than: tall → taller than؛ short → shorter than؛ big → bigger than؛ small → smaller than. في big نضاعف g. مثال: A schoolbag is bigger than a pencil case. My ruler is shorter than yours.",
+      "keywords": [
+        "مقارنة",
+        "شيئين"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "حوّل small وlong للمقارنة. ثم قارن بين مسطرة ٣٠ سم وأخرى ١٥ سم بجملة إنكليزية.",
+      "a": "smaller؛ longer. The 30 cm ruler is longer than the 15 cm ruler.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الترتيب والملكيّة",
+      "a": "first أولاً، then ثم، after that بعد ذلك، finally أخيراً. نسأل Whose عن المالك؛ نكتب ’s بعد اسم المالك. وللوجود في حقيبة نستعمل There is أو There are. مثال: Whose pencil is this?  -  It's Huda's. First, it's science. Then, it's English.",
+      "keywords": [
+        "الترتيب",
+        "والملكي"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "قلم حبر لمريم: صِغ السؤال وأجب. اكتب أن هناك كتابين في الحقيبة.",
+      "a": "Whose pen is this?  -  It's Maryam's. There are two books in the bag.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح قراءة: الجدول والساحة",
+      "a": "اقرأ الأوقات بالترتيب، ثم ابحث عن الشيء الذي يخص الطالب وصِف موقعه. مثال: First, Amir has maths. Then he goes to the playground. His sister is taller than him. Amir's ruler is in his schoolbag.",
+      "keywords": [
+        "قراءة",
+        "الجدول",
+        "والساحة"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "ما الدرس الأول؟ أين يذهب بعده؟ من الأطول؟ أين المسطرة؟",
+      "a": "Maths. He goes to the playground. His sister. It's in his schoolbag.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الدول والعواصم والمعالم",
+      "a": "country دولة، capital city عاصمة، population عدد السكان، mountain جبل، desert صحراء، river نهر، village قرية، field حقل، city مدينة. نسأل Where are you from? عن البلد أو المدينة. مثال: I'm from Iraq. Baghdad is the capital city of Iraq. A village is smaller than a city.",
+      "keywords": [
+        "الدول",
+        "والعواصم",
+        "والمعالم"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "ترجم field وdesert. اسأل زميلاً من أين هو وأجب بأنك من بغداد.",
+      "a": "حقل وصحراء. Where are you from?  -  I'm from Baghdad.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الطقس والمواسم والعشرات الكبيرة",
+      "a": "hot حار، mild معتدل، dry جاف، wet رطب، summer صيف، winter شتاء. اكتب hundred في الأعداد المئوية: 300 three hundred، و1,000 one thousand. في درجة الحرارة 40°C نقرأ forty degrees Celsius. مثال: There are three hundred books in our school. It is hot and dry.",
+      "keywords": [
+        "الطقس",
+        "والمواسم",
+        "والعشرات",
+        "الكبيرة"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اكتب ٧٠٠ و١٠٠٠ بالكلمات. صفّ طقساً معتدلاً ورطباً.",
+      "a": "seven hundred؛ one thousand. It's mild and wet.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الحصص والساعة",
+      "a": "Arabic، English، maths، science، history، geography، RE، PE. استعمل at للساعة وon لليوم. o'clock عندما تكون الدقيقة صفراً؛ 3:30 يمكن قراءتها three thirty. مثال: On Tuesday, I have geography. I go to school at eight o'clock.",
+      "keywords": [
+        "الحصص",
+        "والساعة"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "حوّل ٦:٣٠ إلى عبارة. اكتب أن العلوم يوم الاثنين الساعة التاسعة.",
+      "a": "six thirty. I have science on Monday at nine o'clock.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح قراءة: رسالة مدرسة",
+      "a": "اقرأ بطاقة تعريف لمكان واربط رقم الطلاب بالمدرسة، والساعة بالذهاب، واليوم بالمادة. مثال: My name's Safa. I'm from Iraq. There are two hundred pupils in my school. I go to school on foot at seven thirty. On Sunday I have Arabic.",
+      "keywords": [
+        "قراءة",
+        "رسالة",
+        "مدرسة"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "من أي بلد؟ كم تلميذاً؟ كيف تذهب، وفي أي وقت؟ ما حصة الأحد؟",
+      "a": "Iraq. Two hundred pupils. On foot at seven thirty. Arabic.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح المناسبات وأشهر السنة",
+      "a": "January كانون الثاني، February شباط، March آذار، April نيسان، May أيار، June حزيران، July تموز، August آب، September أيلول، October تشرين الأول، November تشرين الثاني، December كانون الأول. نستعمل in قبل الشهر. مثال: When is your birthday?  -  It's in October.",
+      "keywords": [
+        "المناسبات",
+        "وأشهر",
+        "السنة"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "ما الشهر بعد March؟ اكتب أن عيد ميلادك التخيّلي في آب.",
+      "a": "April. My birthday is in August.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح في كشك المدرسة",
+      "a": "stall كشك، snacks وجبات خفيفة، tea شاي، lemonade شراب ليمون، juice عصير، biscuits بسكويت، sandwich شطيرة. اطلب بأدب: Can I have ... please? واسأل How much ...? عن السعر. مثال: Can I have a sandwich, please? How much is it?  -  It's 500 IQD.",
+      "keywords": [
+        "كشك",
+        "المدرسة"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اطلب كوب شاي واسأل عن سعر ثلاث قطع كعك. السعر التخيّلي ٢٥٠ ديناراً لكل قطعة.",
+      "a": "Can I have a cup of tea, please? How much are the cakes?  -  They're 250 IQD each.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح السباق وترتيب الفائزين",
+      "a": "first الأول، second الثاني، third الثالث، fourth الرابع. running جري، skipping نطّ الحبل، egg and spoon سباق البيضة والملعقة. too big تعني أكبر من المناسب؛ Whose is this? للسؤال عن المالك. مثال: In the race, Omar was third. These trainers are too big.",
+      "keywords": [
+        "السباق",
+        "وترتيب",
+        "الفائزين"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "هدى سبقت نوراً، ونور سبقت مريم. عبّر عن ترتيبهن. ترجم These trousers are too big.",
+      "a": "Huda was first, Noor was second and Maryam was third. | هذا البنطال أكبر من المقاس المناسب.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح قراءة: يوم مفتوح",
+      "a": "لتفهم إعلاناً، اعثر على الشهر والسباق والمبيعات. استعمل العدد الترتيبي لا العدد الأصلي في الإجابة عن ترتيب الفائز. مثال: In November, the school has an open day. Rami buys orange juice. In the running race, Lina comes first and Hadi comes second.",
+      "keywords": [
+        "قراءة",
+        "يوم",
+        "مفتوح"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "متى اليوم المفتوح؟ ماذا اشترى رامي؟ مَن جاء ثانياً؟",
+      "a": "In November. Orange juice. Hadi.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح مقارنة وملكيّة",
+      "a": "أضف than بعد الصفة المقارنة، واذكر صاحب الشيء بإضافة ’s إلى اسمه عندما يحتاج الكلام إلى ذلك. مثال: It's Sami's ladder. His ladder is taller than mine.",
+      "keywords": [
+        "مقارنة",
+        "وملكي"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "قارن حافلة أطول من سيارة. أجب عن Whose book is this? بأنه كتاب هالة.",
+      "a": "The bus is longer than the car. It's Hala's.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح قراءة جدول من نشاطين",
+      "a": "عند قراءة جدول استعمل first وthen لذكر الترتيب، واكتب at قبل وقت كل نشاط. مثال: First, we have PE at eight. Then we have maths at nine thirty.",
+      "keywords": [
+        "قراءة",
+        "جدول",
+        "نشاطين"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "رتّب نشاطين: مسابقة رسم ٩:٣٠، وسباق ٨:٠٠. اكتب الترتيب بجملتين.",
+      "a": "First, we have a race at eight o'clock. Then we have a drawing competition at nine thirty.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح السؤال المناسب: السعر أم البلد؟",
+      "a": "Where للمكان أو البلد؛ When للوقت؛ Whose للملكية؛ How much للسعر؛ What’s the time? للساعة الحالية. مثال: Where are you from?  -  I'm from Iraq. How much is the juice?  -  It's 750 IQD.",
+      "keywords": [
+        "السؤال",
+        "المناسب",
+        "السعر",
+        "البلد"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "اكتب سؤال الساعة. اسأل لمن الحقيبة. ثم اسأل متى عيد الميلاد.",
+      "a": "What's the time? Whose bag is this? When is your birthday?",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح قراءة: بطاقة دعوة",
+      "a": "اقرأ الإعلان وحدد المناسبة والشهر والوقت والأشياء التي ستحدث أولاً. مثال: Please come to our school in April. The first race is at ten o'clock. We have a food stall. You can buy lemonade there.",
+      "keywords": [
+        "قراءة",
+        "بطاقة",
+        "دعوة"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "ما الشهر؟ متى السباق الأول؟ ما الشراب المذكور؟",
+      "a": "April. At ten o'clock. Lemonade.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح رحلة مدرسية وخطّتها",
+      "a": "museum متحف، lake بحيرة، cave كهف، waterfall شلّال، seaside ساحل، bridge جسر، timetable جدول، backpack حقيبة ظهر. going to يُستعمل لخطة مقبلة: I'm going to ... أو We're going to ... مثال: We're going to visit a lake. I'm going to take my camera.",
+      "keywords": [
+        "رحلة",
+        "مدرسية",
+        "وخط",
+        "تها"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "اكتب أنكم ستزورون متحفاً وأنك ستأخذ حقيبة ظهرك.",
+      "a": "We're going to visit a museum. I'm going to take my backpack.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح في الطريق والمتجر",
+      "a": "crayon قلم تلوين، postcard بطاقة بريدية، notebook دفتر، honey عسل، balloon بالون. للحدث الآن استعمل is/are + ing. وللتعليمات استعمل صيغة الأمر: Sit quietly أو Don't talk loudly. مثال: Hala is drawing a bridge. The pupils are buying postcards.",
+      "keywords": [
+        "الطريق",
+        "والمتجر"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "صف طلاباً يشترون دفاتر الآن، واطلب منهم عدم الحديث بصوت عالٍ.",
+      "a": "The pupils are buying notebooks. Don't talk loudly.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح الأكبر والأعلى والأعداد",
+      "a": "نستعمل المقارنة بين شيئين مع than؛ ولتمييز الأفضل ضمن مجموعة نستخدم the مع صيغة التفضيل: the highest، the shortest، the biggest، the coldest. 2,000 two thousand؛ 3,000 three thousand. مثال: Of the three bags, the red bag is the smallest.",
+      "keywords": [
+        "الأكبر",
+        "والأعلى",
+        "والأعداد"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "اختر الأصح: This is the (high / highest) mountain in the picture. اكتب ٣٠٠٠ بالكلمات.",
+      "a": "highest. three thousand.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح قراءة: الشلّال",
+      "a": "رتّب خطوات الرحلة ولا تخلط ما يحصل الآن بالخطة. تعلّم كلمة beautiful بمعنى جميل وinteresting بمعنى ممتع أو مثير للاهتمام. مثال: We're going to visit a waterfall tomorrow. Ali is drawing a map now. He's going to buy a postcard. The tallest tree in the picture is next to the bridge.",
+      "keywords": [
+        "قراءة",
+        "الشل"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "ماذا سيزور الفريق؟ ماذا يفعل علي الآن؟ أين الشجرة الأطول؟",
+      "a": "A waterfall. He's drawing a map. Next to the bridge.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح ماذا فعلت في الماضي؟",
+      "a": "في سؤال الماضي نضع did ثم الفاعل ثم الفعل الأصلي: What did you see? في الجواب نستخدم الماضي: go → went، see → saw، have → had، play → played. مثال: Where did you go?  -  I went to the cinema. What did you see?  -  I saw a funny film.",
+      "keywords": [
+        "ماذا",
+        "فعلت",
+        "الماضي"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "حوّل للسؤال عن الماضي: Where do you go? ثم اكتب جواباً بأنك ذهبت إلى الحديقة.",
+      "a": "Where did you go?  -  I went to the park.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح الخبر والسبب",
+      "a": "what ماذا، where أين، when متى، who من، why لماذا، how كيف. because تعطي السبب. yesterday أمس، today اليوم، tomorrow غداً؛ اكتب أسماء أيام الأسبوع بحرف كبير. مثال: Why did Aya laugh?  -  Because the film was funny.",
+      "keywords": [
+        "الخبر",
+        "والسبب"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "اسأل مع مَن ذهب كريم ثم أجب بأنه ذهب مع أخيه. اسأل لماذا ضحك.",
+      "a": "Who did Kareem go with?  -  He went with his brother. Why did he laugh?",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح كيف وقع الفعل؟",
+      "a": "quickly بسرعة، slowly ببطء، loudly بصوت عالٍ، quietly بهدوء، carefully بحذر أو بعناية. تشرح هذه الكلمات طريقة وقوع الفعل ويمكن أن تأتي بعده. مثال: He carried the popcorn carefully. The pupils waited quietly.",
+      "keywords": [
+        "كيف",
+        "وقع",
+        "الفعل"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "صف شخصاً مشى ببطء وآخر تكلّم بصوت عالٍ.",
+      "a": "He walked slowly. She talked loudly.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح قراءة: عصر الجمعة",
+      "a": "في النص أفعال ماضية وكلمة تحدد الطريقة. استخرج إجابات من السطور دون أن تفترض ما فعلته الشخصية. مثال: On Friday, Huda went to the cinema with her aunt. They saw a funny film and had ice cream. Huda walked carefully because the floor was wet.",
+      "keywords": [
+        "قراءة",
+        "عصر",
+        "الجمعة"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "متى ومع من ذهبت هدى؟ ماذا شاهدتا؟ لماذا مشت هدى بحذر؟",
+      "a": "On Friday, with her aunt. A funny film. Because the floor was wet.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح مسابقة وأشكال وأدوات",
+      "a": "badge شارة، form استمارة، score نتيجة أو نقاط، picture dictionary قاموس مصوّر، bucket دلو، borrow يستعير. square مربّع، rectangle مستطيل، triangle مثلّث. نسأل What do I need ...? للأدوات الضرورية. مثال: What do I need for the maths challenge?  -  You need a ruler and a pencil.",
+      "keywords": [
+        "مسابقة",
+        "وأشكال",
+        "وأدوات"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "سمِّ المثلث والمستطيل. قل إنك تحتاج قاموساً مصوّراً للمسابقة.",
+      "a": "triangle؛ rectangle. I need a picture dictionary for the challenge.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح هل عندك؟ وهل أستعير؟",
+      "a": "Have you got any ...? سؤال عن وجود أشياء. في الجواب Yes, I have أو No, I haven't. وفي الطلب Can I borrow ...? تعني «هل أستطيع أن أستعير؟». مثال: Have you got any crayons?  -  No, I haven't. Can I borrow your green pencil?",
+      "keywords": [
+        "عندك",
+        "وهل",
+        "أستعير"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "اسأل عن أية أقلام تلوين وأجب بالإيجاب. اطلب استعارة مسطرة.",
+      "a": "Have you got any crayons?  -  Yes, I have. Can I borrow your ruler?",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح القواعد: يجب أو يُمنع",
+      "a": "must تعني يجب، وmustn't تعني يُمنع. لا تضف s أو to إلى الفعل بعدها. لاحظ أن mustn't تفيد المنع لا مجرد أن الفعل غير ضروري. مثال: You must wear your badge. You mustn't talk during the test.",
+      "keywords": [
+        "القواعد",
+        "يجب",
+        "منع"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "اكتب قاعدة تفرض إحضار قلم وقاعدة تمنع الركض في الصف.",
+      "a": "You must bring a pencil. You mustn't run in the classroom.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح قراءة: تحدي الأشكال",
+      "a": "اقرأ التعليمات ثم استخرج الأدوات والقواعد. احسب الأشكال المذكورة دون حساب الشارات. مثال: Three teams are going to take part. You need a pencil and a ruler. First draw two triangles and one square. You must wear a badge. You mustn't copy another team.",
+      "keywords": [
+        "قراءة",
+        "تحدي",
+        "الأشكال"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "كم فريقاً؟ كم شكلاً؟ ما الشيء الواجب ارتداؤه؟ ما الشيء الممنوع؟",
+      "a": "Three teams. Three shapes. A badge. You mustn't copy another team.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح الخطة والماضي والعمل الآن",
+      "a": "فرّق بين yesterday (ماضٍ) وnow (يحدث الآن) وtomorrow (خطة مقبلة). اكتب الزمن بصيغة مطابقة. مثال: Yesterday I went to the park. I'm reading now. I'm going to visit a museum tomorrow.",
+      "keywords": [
+        "الخطة",
+        "والماضي",
+        "والعمل",
+        "الآن"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "اكتب ثلاثة أفعال في هذا الترتيب: شاهدت فيلماً أمس، أرسم الآن، سأذهب إلى السوق غداً.",
+      "a": "I saw a film yesterday. I'm drawing now. I'm going to go to the market tomorrow.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح تقوية القواعد",
+      "a": "taller than تقارن اثنين، the tallest تميّز الأطول ضمن مجموعة، must وmustn't يحددان قاعدة، carefully تبين طريقة الفعل. مثال: Of the three towers, the blue one is the tallest. We must walk carefully.",
+      "keywords": [
+        "تقوية",
+        "القواعد"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "اختر: A is (bigger / biggest) than B. اكتب قاعدة تمنع الكلام أثناء الاختبار.",
+      "a": "bigger. You mustn't talk during the test.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح قراءة: العرض المدرسي",
+      "a": "حوّل الفقرة إلى ثلاثة أسئلة عن المكان والوقت ومتطلبات المسابقة ثم أجب. مثال: Yesterday, Omar saw a poster at school. The art challenge is on Thursday at nine o'clock. It is in the library. Pupils must bring a pencil and a ruler.",
+      "keywords": [
+        "قراءة",
+        "العرض",
+        "المدرسي"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "متى التحدي؟ أين؟ ماذا يجب أن يحضر التلاميذ؟",
+      "a": "On Thursday at nine o'clock. In the library. A pencil and a ruler.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح مهمة ختامية: إعلان قصير",
+      "a": "اكتب أربعة أسطر: المناسبة، الوقت والمكان، شيء يجب فعله، شيء يُمنع. ثم اختبر قارئاً بسؤالين. مثال: Join our school trip! It's in May at nine thirty. You must bring water. You mustn't litter.",
+      "keywords": [
+        "مهمة",
+        "ختامية",
+        "إعلان",
+        "قصير"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "اكتب إعلاناً لمسابقة رياضيات يوم الاثنين الساعة الثامنة في المدرسة؛ يجب إحضار مسطرة ويُمنع الركض.",
+      "a": "Join our maths challenge at school! It's on Monday at eight o'clock. You must bring a ruler. You mustn't run.",
+      "keywords": [],
+      "unit": 8
+    }
+  ],
+  "sources": []
+}

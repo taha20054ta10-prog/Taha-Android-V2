@@ -1,0 +1,770 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "description": "ملزمة اللغة الإنكليزية لـالخامس الابتدائي: شرح أصلي موجز، أمثلة وتمارين محلولة، وأسئلة يجيب عنها محتوى الملزمة.",
+  "edition": "مراجعة أصلية للموضوعات الواردة في الفهرس المدرسي الذي أمكن تدقيقه.",
+  "units": [
+    {
+      "title": "الوحدة ١  /  Where are you from?",
+      "paragraphs": [
+        "البلد والجنسية: الاسم بعد from بلد، مثل Iraq. أمّا Iraqi فصفة جنسية. أمثلة أخرى: Egypt → Egyptian، Italy → Italian، Turkey → Turkish، Japan → Japanese، France → French، Thailand → Thai، England → English. ابدأ الاسم والصفة بحرف كبير.",
+        "مثال: I'm from Iraq. I'm Iraqi. She's from Japan. She's Japanese.",
+        "الأسئلة المفردة والجمع: Where is ... from? للمفرد، وWhere are ... from? للجمع. بعد Are they from ...? يكون الجواب Yes, they are أو No, they aren't حسب المعلومة.",
+        "مثال: Where is Farah from?  -  She's from Iraq. Are Ben and Leo from France?  -  No, they aren't.",
+        "بطاقة بلد وسبب الدراسة: capital عاصمة، flag علم، map خريطة، coastline ساحل، palace قصر، famous مشهور، beautiful جميل، interesting ممتع أو شيّق. because تصل الجملة بالسبب.",
+        "مثال: Baghdad is the capital of Iraq. I want to learn English because I want to read short stories.",
+        "قراءة: بطاقتان للصف: استخرج البلد والجنسية والسبب. لا تستبدل كلمة البلد بالصفة في جواب Where ... from?",
+        "مثال: My name is Lina. I'm Iraqi. I live in Baghdad. My friend Kenji is from Japan. He wants to learn English because he wants to read about other countries."
+      ],
+      "exercises": [
+        {
+          "q": "املأ: He's from Egypt. He's ___. They're from Italy. They're ___. واشرح الفرق بين Turkey وTurkish.",
+          "a": "Egyptian؛ Italian. Turkey بلد، وTurkish صفة جنسية."
+        },
+        {
+          "q": "Nadia من مصر، وYuki وAiko من اليابان. اكتب السؤال عن بلد نادية وسؤال نعم/لا عن بلد الزميلتين وأجب عنهما.",
+          "a": "Where is Nadia from?  -  She's from Egypt. Are Yuki and Aiko from Japan?  -  Yes, they are."
+        },
+        {
+          "q": "أكمل: The capital of Iraq is ___. اكتب سبباً لتعلّم الإنكليزية، واذكر معنى coastline.",
+          "a": "Baghdad. مثال: I want to learn English because I want to talk to new friends. | الساحل."
+        },
+        {
+          "q": "أين تعيش لينا؟ ما جنسية كينجي؟ لماذا يتعلّم الإنكليزية؟",
+          "a": "In Baghdad. He's Japanese. Because he wants to read about other countries."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  Routines and animals",
+      "paragraphs": [
+        "الوقت والروتين: نستخدم at قبل وقتٍ محدّد وon قبل يوم. 7:45 seven forty-five؛ 12:00 twelve o'clock؛ 9:30 nine thirty. من أعمال اليوم: wash clothes يغسل الملابس، clean ينظّف، cook يطبخ، go shopping يذهب للتسوّق.",
+        "مثال: I go shopping on Saturday. I finish school at twelve thirty.",
+        "الروتين مع he وshe: في الجملة المثبتة نضيف غالباً s أو es بعد الفعل مع he/she. في سؤال Does ...? يعود الفعل إلى أصله: Does she cook? لا Does she cooks?",
+        "مثال: He feeds the animals at eight. When does he feed the animals?",
+        "حيوانات وحشرات وصفات: dolphin دلفين، shark قرش، dove حمامة، butterfly فراشة، bee نحلة، ant نملة، spider عنكبوت. friendly ودود، playful لعوب، lazy كسول، brave شجاع، dangerous خطير. What is ... like? يطلب الوصف.",
+        "مثال: What's a dolphin like?  -  It's intelligent. A butterfly is not a bird.",
+        "قراءة: صباح في مركز حيوانات: دوّن الساعة لكل عمل، ثم طابق الصفة مع الحيوان لا مع العامل.",
+        "مثال: Hani arrives at eight fifteen. He feeds the birds at nine. He sees a friendly dog and a playful cat. He goes shopping at five thirty."
+      ],
+      "exercises": [
+        {
+          "q": "اكتب ١١:١٥ بالكلمات. اكتب أنك تشاهد التلفاز يوم الجمعة عند السابعة.",
+          "a": "eleven fifteen. I watch TV on Friday at seven o'clock."
+        },
+        {
+          "q": "حوّل She goes shopping on Tuesday إلى سؤال يبدأ بـ When وأجب؛ ثم صحح: Does he watches TV?",
+          "a": "When does she go shopping?  -  On Tuesday. Does he watch TV?"
+        },
+        {
+          "q": "صف قطاً لعوباً، وعقرباً خطيراً من دون تقريبه أو لمسه؛ اختر تصنيف ant: حشرة أم طائر؟",
+          "a": "A cat is playful. A scorpion can be dangerous. An ant is an insect."
+        },
+        {
+          "q": "متى يصل؟ ماذا يفعل الساعة التاسعة؟ ما صفة القط؟",
+          "a": "At eight fifteen. He feeds the birds. It's playful."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  Sports",
+      "paragraphs": [
+        "الرياضات: play وgo وdo: play مع ألعاب مثل football وbasketball وtennis؛ go مع أنشطة مثل swimming وcycling وrowing؛ do مع karate وgymnastics. اسأل Where do you ...? عن المكان.",
+        "مثال: I play football at school. I go swimming at the sports club. I do karate.",
+        "كم مرّة؟: How often do you ...? للسؤال عن التكرار. always دائماً، often غالباً، sometimes أحياناً، never أبداً. مرة في اليوم once a day، مرتين في الأسبوع twice a week، ثلاث مرات في الشهر three times a month.",
+        "مثال: I usually cycle after school. I play tennis twice a week.",
+        "وقت النشاط والخطة: اسأل What time does it start/finish? عن موعد بدء النشاط أو انتهائه. am/is/are going to تستعمل للخطة المقبلة. في نشاط استطلاع: all الكل، most الغالبية، only فقط.",
+        "مثال: The match starts at three. I'm going to watch it on Friday.",
+        "قراءة: استطلاع الصف: حدّد إجابات الاستطلاع من الأعداد؛ most ليس بالضرورة كل التلاميذ.",
+        "مثال: In Zahra's class, most pupils play football. Only six pupils go swimming. Zahra goes swimming twice a week. She's going to watch a race on Saturday."
+      ],
+      "exercises": [
+        {
+          "q": "اختر go أو play أو do: ___ cycling، ___ tennis، ___ gymnastics.",
+          "a": "go cycling؛ play tennis؛ do gymnastics."
+        },
+        {
+          "q": "اكتب سؤال تكرار السباحة وأجب «مرة في الأسبوع». ترجم I never play basketball.",
+          "a": "How often do you go swimming?  -  Once a week. | لا ألعب كرة السلة أبداً."
+        },
+        {
+          "q": "اكتب سؤالاً عن وقت انتهاء المباراة. قل إنك ستشاهد كرة السلة يوم الخميس.",
+          "a": "What time does the match finish? I'm going to watch basketball on Thursday."
+        },
+        {
+          "q": "ما الرياضة الأكثر انتشاراً؟ كم تلميذاً يسبح؟ كم مرة تسبح زهراء في الأسبوع؟ ماذا ستشاهد؟",
+          "a": "Football. Six. Twice a week. A race."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  Revision 1",
+      "paragraphs": [
+        "البلد، الجنسية، موعد الذهاب: تكشف from البلد، أما الساعة فتتبع at. إذا سأل شخص How often فلا يكفي ذكر الساعة وحدها.",
+        "مثال: He's from France. He's French. He does karate at six, twice a week.",
+        "صحّح الروتين: افصل بين صيغة فعل الغائب في الخبر وصيغة الفعل بعد does في السؤال.",
+        "مثال: She finishes school at two. When does she finish school?",
+        "قراءة: بطاقة فريق صغير: اقرأ البطاقة ثم استخرج النشاط والتكرار. اختبر نفسك في الفرق بين الاسم والصفة.",
+        "مثال: Mona is Iraqi. She plays tennis on Monday and Wednesday. Her friend Karim plays football every Friday. They're going to watch basketball tomorrow.",
+        "اكتب إعلان فريق: ضع اسم الرياضة، المكان، اليوم، والساعة. ضع سؤال الوقت أسفل الإعلان وأجب اعتماداً على كلامك.",
+        "مثال: Come to the school basketball game! It starts on Friday at four o'clock. When does it start?  -  On Friday at four."
+      ],
+      "exercises": [
+        {
+          "q": "أكمل: Sara is from Egypt. She's ___. She goes ___ at seven (swim / swimming).",
+          "a": "Egyptian؛ swimming."
+        },
+        {
+          "q": "صحّح: Does he plays tennis? He go swimming on Monday.",
+          "a": "Does he play tennis? He goes swimming on Monday."
+        },
+        {
+          "q": "ما جنسية منى؟ كم مرة بالأسبوع تلعب التنس؟ متى يلعب كريم؟ ماذا سيشاهدان؟",
+          "a": "Iraqi. Twice a week. Every Friday. Basketball."
+        },
+        {
+          "q": "اكتب إعلاناً لمباراة تنس في النادي يوم الأحد ٥:٣٠، وسؤالاً عن الساعة.",
+          "a": "Come to the tennis match at the sports club! It's on Sunday at five thirty. What time does it start?"
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥  /  Food and drink",
+      "paragraphs": [
+        "معدود وغير معدود: يمكن عدّ apple وcherry وsandwich؛ يشيع استعمال rice وbread وwater وmilk أسماءً غير معدودة. للمقدار نستعمل وعاءً أو كمية: a bottle of water، a bag of rice، a tin of beans، a cup of tea، a packet of biscuits.",
+        "مثال: There are three apples. There is some bread. There are two bottles of water.",
+        "some وany والوجود: some شائع في الإثبات، وany شائع في السؤال أو النفي. في العرض والطلب المهذّب يشيع some حتى في السؤال. Is there مع غير المعدود؛ Are there مع الجمع.",
+        "مثال: Is there any rice?  -  Yes, there is. Are there any cherries?  -  No, there aren't. Would you like some salad?",
+        "الطلب والاختيار وعادات العناية: Would you like ...? لعرض شيء. I'd like ... تعني «أودّ». I'd prefer ... تعني «أفضّل». مفردات: lettuce خس، cucumber خيار، onion بصل، carrot جزر. اذكر عادة عامة مثل ممارسة الرياضة أو شرب الماء، دون ربط الصحة بطعام واحد.",
+        "مثال: Would you like tea or water?  -  I'd prefer water, please. I'd like some salad.",
+        "قراءة: نزهةٌ قرب الماء: حدّد ما يوجد وما لا يوجد، ثم اكتب طلباً يناسب الموجودات.",
+        "مثال: At the picnic, there is some bread and there are four tomatoes. There isn't any ice cream. Sara would like some water. Ali would like two apples."
+      ],
+      "exercises": [
+        {
+          "q": "اختر is أو are: There ___ some milk. There ___ six tomatoes. اكتب كيسين من الرز.",
+          "a": "is؛ are؛ two bags of rice."
+        },
+        {
+          "q": "اسأل إن وُجد حليب وأجب بالنفي. اسأل إن وُجد تفاح وأجب بوجود كثير.",
+          "a": "Is there any milk?  -  No, there isn't. Are there any apples?  -  Yes, there are lots."
+        },
+        {
+          "q": "اطلب أربع موزات بلطف. اعرض عصير الليمون على صديق واكتب رفضاً مهذّباً.",
+          "a": "I'd like four bananas, please. Would you like some lemonade?  -  No, thank you."
+        },
+        {
+          "q": "كم طماطة؟ هل يوجد مثلّجات؟ من يريد الماء؟ كم تفاحة يريد علي؟",
+          "a": "Four tomatoes. No, there isn't. Sara. Two apples."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦  /  Where is it?",
+      "paragraphs": [
+        "المتاجر والاتجاهات: bakery مخبز، butcher's محل قصّاب، pharmacy صيدلية، shoe shop متجر أحذية، clothes shop محل ملابس، toy shop متجر ألعاب. opposite مقابل، behind خلف، between بين، next to بجانب.",
+        "مثال: The bakery is between the pharmacy and the shoe shop. The toy shop is opposite the bakery.",
+        "التواجد الآن وفي الماضي: في الماضي استعمل was للمفرد وwere للجمع أو you. نسأل Where was ...? أو Where were ...? ونكتب at قبل الساعة وفي عبارات مثل at the park.",
+        "مثال: Where was Nadia at eleven?  -  She was at the park. Where were the boys?  -  They were at the toy shop.",
+        "مدينة الألعاب والهدايا: roller coaster قطار أفعواني، bumper cars سيارات تصادم، merry-go-round دوّامة خيل، big wheel عجلة كبيرة، postcard بطاقة بريدية، mug كوب، key ring علاقة مفاتيح. Would you like to go on ...? دعوة مؤدبة.",
+        "مثال: Would you like to go on the big wheel?  -  Yes, I would.",
+        "قراءة: الطريق إلى محلّ الهدايا: ارسم الشارع في خط واقرأ موقع المحال من الكلام. انتبه إلى الفرق بين مكان الشخص الآن ومكانه صباحاً.",
+        "مثال: At ten, Rasha was at the bakery. Now she is at the gift shop. It is next to the toy shop and opposite the bank. She wants a postcard."
+      ],
+      "exercises": [
+        {
+          "q": "محلّ الأحذية بجوار الصيدلية، ومحلّ الألعاب مقابل المخبز. صِغ الجملتين.",
+          "a": "The shoe shop is next to the pharmacy. The toy shop is opposite the bakery."
+        },
+        {
+          "q": "اسأل أين كان رامي الساعة التاسعة وأجب أنه كان في المخبز. اختر was أو were: Where ___ you?",
+          "a": "Where was Rami at nine o'clock?  -  He was at the bakery. | were."
+        },
+        {
+          "q": "اقترح ركوب السيارات المتصادمة. أجب برفض مهذّب لأنك تفضّل العجلة الكبيرة.",
+          "a": "Would you like to go on the bumper cars?  -  No, thank you. I'd prefer the big wheel."
+        },
+        {
+          "q": "أين كانت رشا الساعة العاشرة؟ ما المقابل لمحلّ الهدايا؟ ماذا تريد؟",
+          "a": "At the bakery. The bank. A postcard."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧  /  Seasons and holidays",
+      "paragraphs": [
+        "الفصول والجوّ: winter شتاء، spring ربيع، summer صيف، autumn خريف. الطقس: sunny مشمس، rainy ممطر، cloudy غائم، cool لطيف مائل للبرودة، mild معتدل، windy كثير الرياح، humid رطب.",
+        "مثال: What's the weather like today?  -  It's cloudy. What was the weather like yesterday?  -  It was windy.",
+        "سفر وعطلة في الماضي: airport مطار، flight رحلة جوّية، beach شاطئ، mountains جبال، marshes أهوار. by car/plane/train/ferry boat بالسيارة/الطائرة/القطار/العبّارة. في الماضي went للذهاب، bought للشراء. بعد didn't يعود الفعل إلى أصله.",
+        "مثال: We went to the marshes by car. We didn't take any photos because it was windy.",
+        "لمن الشيء؟ والهدية: الصفة مع الاسم: my bag / your book / his cap / her mug. الضمير من دون الاسم: mine / yours / his / hers. Whose ... is this? للسؤال عن الملكية. هذه هدية لك: I bought this for you.",
+        "مثال: Whose book is this?  -  It's hers. That's my bag. It's mine.",
+        "قراءة: عطلة في الأهوار: اقرأ النص وميِّز وسيلة السفر والطقس والهدية وصاحبها.",
+        "مثال: Last spring, Layla went to the marshes by car. It was warm but windy. She bought a postcard for Omar. The blue cap in her bag is hers."
+      ],
+      "exercises": [
+        {
+          "q": "اكتب أن الجو الآن مشمس، وكان أمس دافئاً. اكتب الربيع والخريف بالإنكليزية.",
+          "a": "It's sunny now. It was warm yesterday. spring؛ autumn."
+        },
+        {
+          "q": "اكتب ذهابكم إلى الجبال بالقطار. صحّح: We didn't bought a postcard.",
+          "a": "We went to the mountains by train. We didn't buy a postcard."
+        },
+        {
+          "q": "القلم لأحمد، والحقيبة لك: أجب بجملتين باستخدام his وyours. حوّل This is her mug إلى جملة لا تحتوي mug.",
+          "a": "It's his. It's yours. | It's hers."
+        },
+        {
+          "q": "متى سافرت؟ كيف؟ ما حالة الطقس؟ لمن البطاقة ولمن القبعة؟",
+          "a": "Last spring. By car. Warm but windy. The postcard is for Omar, and the cap is Layla's."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨  /  Revision 2",
+      "paragraphs": [
+        "استعمال الصيغة الأنسب: اسأل Are there any ...? عن جمع، وIs there any ...? عن غير المعدود. اسأل Where were you? عن مكان سابق، وWhat was the weather like? عن الطقس السابق.",
+        "مثال: Were you at the market?  -  Yes, I was. Is there any water?  -  No, there isn't.",
+        "خريطة صغيرة وروتين: اسأل عن المكان بـ Where is، وعن التكرار بـ How often، ثم اذكر جواباً مختلفاً لكل منهما.",
+        "مثال: Where is the bakery?  -  Next to the park. How often do you go there?  -  Twice a week.",
+        "قراءة: الخميس في المدينة: ابحث عن المكان والمشروب والسبب؛ ثم استخرج دليلين في الماضي من النص.",
+        "مثال: On Thursday, Hassan went to town by bus. The weather was rainy. He bought bread at the bakery. His mum was at the café. She had tea because she was cold.",
+        "مهمة نهائية: بريد عن رحلة: اكتب إلى صديق أربع جمل: متى وأين ذهبت، كيف وصلت، كيف كان الطقس، وماذا اشتريت. لا تستعمل بياناتك الحقيقية إذا شاركت التدريب.",
+        "مثال: Last Friday, I went to the mountains. I went by car. It was cool and cloudy. I bought a postcard."
+      ],
+      "exercises": [
+        {
+          "q": "صحّح: Are there any milk? وأجب بالنفي. اكتب سؤال مكان فريق الأمس.",
+          "a": "Is there any milk?  -  No, there isn't. Where was the team yesterday?"
+        },
+        {
+          "q": "الصيدلية مقابل المدرسة وأنت تذهب إليها مرة في الشهر. اكتب السؤالين والأجوبة.",
+          "a": "Where is the pharmacy?  -  Opposite the school. How often do you go there?  -  Once a month."
+        },
+        {
+          "q": "كيف ذهب حسن؟ أين كانَت أمّه؟ لماذا شربت الشاي؟ اذكر فعلين ماضيين من الفقرة.",
+          "a": "By bus. At the café. Because she was cold. مثال: went, bought."
+        },
+        {
+          "q": "اكتب عن رحلة خيالية إلى الشاطئ الأسبوع الماضي بالقطار، والجو مشمس، وشراء كوب هدية.",
+          "a": "Last week, I went to the beach. I went by train. It was sunny. I bought a mug as a present."
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "اشرح البلد والجنسية",
+      "a": "الاسم بعد from بلد، مثل Iraq. أمّا Iraqi فصفة جنسية. أمثلة أخرى: Egypt → Egyptian، Italy → Italian، Turkey → Turkish، Japan → Japanese، France → French، Thailand → Thai، England → English. ابدأ الاسم والصفة بحرف كبير. مثال: I'm from Iraq. I'm Iraqi. She's from Japan. She's Japanese.",
+      "keywords": [
+        "البلد",
+        "والجنسية"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "املأ: He's from Egypt. He's ___. They're from Italy. They're ___. واشرح الفرق بين Turkey وTurkish.",
+      "a": "Egyptian؛ Italian. Turkey بلد، وTurkish صفة جنسية.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الأسئلة المفردة والجمع",
+      "a": "Where is ... from? للمفرد، وWhere are ... from? للجمع. بعد Are they from ...? يكون الجواب Yes, they are أو No, they aren't حسب المعلومة. مثال: Where is Farah from?  -  She's from Iraq. Are Ben and Leo from France?  -  No, they aren't.",
+      "keywords": [
+        "الأسئلة",
+        "المفردة",
+        "والجمع"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "Nadia من مصر، وYuki وAiko من اليابان. اكتب السؤال عن بلد نادية وسؤال نعم/لا عن بلد الزميلتين وأجب عنهما.",
+      "a": "Where is Nadia from?  -  She's from Egypt. Are Yuki and Aiko from Japan?  -  Yes, they are.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح بطاقة بلد وسبب الدراسة",
+      "a": "capital عاصمة، flag علم، map خريطة، coastline ساحل، palace قصر، famous مشهور، beautiful جميل، interesting ممتع أو شيّق. because تصل الجملة بالسبب. مثال: Baghdad is the capital of Iraq. I want to learn English because I want to read short stories.",
+      "keywords": [
+        "بطاقة",
+        "بلد",
+        "وسبب",
+        "الدراسة"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "أكمل: The capital of Iraq is ___. اكتب سبباً لتعلّم الإنكليزية، واذكر معنى coastline.",
+      "a": "Baghdad. مثال: I want to learn English because I want to talk to new friends. | الساحل.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح قراءة: بطاقتان للصف",
+      "a": "استخرج البلد والجنسية والسبب. لا تستبدل كلمة البلد بالصفة في جواب Where ... from? مثال: My name is Lina. I'm Iraqi. I live in Baghdad. My friend Kenji is from Japan. He wants to learn English because he wants to read about other countries.",
+      "keywords": [
+        "قراءة",
+        "بطاقتان",
+        "للصف"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "أين تعيش لينا؟ ما جنسية كينجي؟ لماذا يتعلّم الإنكليزية؟",
+      "a": "In Baghdad. He's Japanese. Because he wants to read about other countries.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الوقت والروتين",
+      "a": "نستخدم at قبل وقتٍ محدّد وon قبل يوم. 7:45 seven forty-five؛ 12:00 twelve o'clock؛ 9:30 nine thirty. من أعمال اليوم: wash clothes يغسل الملابس، clean ينظّف، cook يطبخ، go shopping يذهب للتسوّق. مثال: I go shopping on Saturday. I finish school at twelve thirty.",
+      "keywords": [
+        "الوقت",
+        "والروتين"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اكتب ١١:١٥ بالكلمات. اكتب أنك تشاهد التلفاز يوم الجمعة عند السابعة.",
+      "a": "eleven fifteen. I watch TV on Friday at seven o'clock.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الروتين مع he وshe",
+      "a": "في الجملة المثبتة نضيف غالباً s أو es بعد الفعل مع he/she. في سؤال Does ...? يعود الفعل إلى أصله: Does she cook? لا Does she cooks? مثال: He feeds the animals at eight. When does he feed the animals?",
+      "keywords": [
+        "الروتين",
+        "وshe"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "حوّل She goes shopping on Tuesday إلى سؤال يبدأ بـ When وأجب؛ ثم صحح: Does he watches TV?",
+      "a": "When does she go shopping?  -  On Tuesday. Does he watch TV?",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح حيوانات وحشرات وصفات",
+      "a": "dolphin دلفين، shark قرش، dove حمامة، butterfly فراشة، bee نحلة، ant نملة، spider عنكبوت. friendly ودود، playful لعوب، lazy كسول، brave شجاع، dangerous خطير. What is ... like? يطلب الوصف. مثال: What's a dolphin like?  -  It's intelligent. A butterfly is not a bird.",
+      "keywords": [
+        "حيوانات",
+        "وحشرات",
+        "وصفات"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "صف قطاً لعوباً، وعقرباً خطيراً من دون تقريبه أو لمسه؛ اختر تصنيف ant: حشرة أم طائر؟",
+      "a": "A cat is playful. A scorpion can be dangerous. An ant is an insect.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح قراءة: صباح في مركز حيوانات",
+      "a": "دوّن الساعة لكل عمل، ثم طابق الصفة مع الحيوان لا مع العامل. مثال: Hani arrives at eight fifteen. He feeds the birds at nine. He sees a friendly dog and a playful cat. He goes shopping at five thirty.",
+      "keywords": [
+        "قراءة",
+        "صباح",
+        "مركز",
+        "حيوانات"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "متى يصل؟ ماذا يفعل الساعة التاسعة؟ ما صفة القط؟",
+      "a": "At eight fifteen. He feeds the birds. It's playful.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الرياضات: play وgo وdo",
+      "a": "play مع ألعاب مثل football وbasketball وtennis؛ go مع أنشطة مثل swimming وcycling وrowing؛ do مع karate وgymnastics. اسأل Where do you ...? عن المكان. مثال: I play football at school. I go swimming at the sports club. I do karate.",
+      "keywords": [
+        "الرياضات",
+        "play",
+        "وgo",
+        "وdo"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اختر go أو play أو do: ___ cycling، ___ tennis، ___ gymnastics.",
+      "a": "go cycling؛ play tennis؛ do gymnastics.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح كم مرّة؟",
+      "a": "How often do you ...? للسؤال عن التكرار. always دائماً، often غالباً، sometimes أحياناً، never أبداً. مرة في اليوم once a day، مرتين في الأسبوع twice a week، ثلاث مرات في الشهر three times a month. مثال: I usually cycle after school. I play tennis twice a week.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اكتب سؤال تكرار السباحة وأجب «مرة في الأسبوع». ترجم I never play basketball.",
+      "a": "How often do you go swimming?  -  Once a week. | لا ألعب كرة السلة أبداً.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح وقت النشاط والخطة",
+      "a": "اسأل What time does it start/finish? عن موعد بدء النشاط أو انتهائه. am/is/are going to تستعمل للخطة المقبلة. في نشاط استطلاع: all الكل، most الغالبية، only فقط. مثال: The match starts at three. I'm going to watch it on Friday.",
+      "keywords": [
+        "وقت",
+        "النشاط",
+        "والخطة"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اكتب سؤالاً عن وقت انتهاء المباراة. قل إنك ستشاهد كرة السلة يوم الخميس.",
+      "a": "What time does the match finish? I'm going to watch basketball on Thursday.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح قراءة: استطلاع الصف",
+      "a": "حدّد إجابات الاستطلاع من الأعداد؛ most ليس بالضرورة كل التلاميذ. مثال: In Zahra's class, most pupils play football. Only six pupils go swimming. Zahra goes swimming twice a week. She's going to watch a race on Saturday.",
+      "keywords": [
+        "قراءة",
+        "استطلاع",
+        "الصف"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "ما الرياضة الأكثر انتشاراً؟ كم تلميذاً يسبح؟ كم مرة تسبح زهراء في الأسبوع؟ ماذا ستشاهد؟",
+      "a": "Football. Six. Twice a week. A race.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح البلد، الجنسية، موعد الذهاب",
+      "a": "تكشف from البلد، أما الساعة فتتبع at. إذا سأل شخص How often فلا يكفي ذكر الساعة وحدها. مثال: He's from France. He's French. He does karate at six, twice a week.",
+      "keywords": [
+        "البلد",
+        "الجنسية",
+        "موعد",
+        "الذهاب"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "أكمل: Sara is from Egypt. She's ___. She goes ___ at seven (swim / swimming).",
+      "a": "Egyptian؛ swimming.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح صحّح الروتين",
+      "a": "افصل بين صيغة فعل الغائب في الخبر وصيغة الفعل بعد does في السؤال. مثال: She finishes school at two. When does she finish school?",
+      "keywords": [
+        "الروتين"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "صحّح: Does he plays tennis? He go swimming on Monday.",
+      "a": "Does he play tennis? He goes swimming on Monday.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح قراءة: بطاقة فريق صغير",
+      "a": "اقرأ البطاقة ثم استخرج النشاط والتكرار. اختبر نفسك في الفرق بين الاسم والصفة. مثال: Mona is Iraqi. She plays tennis on Monday and Wednesday. Her friend Karim plays football every Friday. They're going to watch basketball tomorrow.",
+      "keywords": [
+        "قراءة",
+        "بطاقة",
+        "فريق",
+        "صغير"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "ما جنسية منى؟ كم مرة بالأسبوع تلعب التنس؟ متى يلعب كريم؟ ماذا سيشاهدان؟",
+      "a": "Iraqi. Twice a week. Every Friday. Basketball.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح اكتب إعلان فريق",
+      "a": "ضع اسم الرياضة، المكان، اليوم، والساعة. ضع سؤال الوقت أسفل الإعلان وأجب اعتماداً على كلامك. مثال: Come to the school basketball game! It starts on Friday at four o'clock. When does it start?  -  On Friday at four.",
+      "keywords": [
+        "اكتب",
+        "إعلان",
+        "فريق"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "اكتب إعلاناً لمباراة تنس في النادي يوم الأحد ٥:٣٠، وسؤالاً عن الساعة.",
+      "a": "Come to the tennis match at the sports club! It's on Sunday at five thirty. What time does it start?",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح معدود وغير معدود",
+      "a": "يمكن عدّ apple وcherry وsandwich؛ يشيع استعمال rice وbread وwater وmilk أسماءً غير معدودة. للمقدار نستعمل وعاءً أو كمية: a bottle of water، a bag of rice، a tin of beans، a cup of tea، a packet of biscuits. مثال: There are three apples. There is some bread. There are two bottles of water.",
+      "keywords": [
+        "معدود",
+        "وغير",
+        "معدود"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "اختر is أو are: There ___ some milk. There ___ six tomatoes. اكتب كيسين من الرز.",
+      "a": "is؛ are؛ two bags of rice.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح some وany والوجود",
+      "a": "some شائع في الإثبات، وany شائع في السؤال أو النفي. في العرض والطلب المهذّب يشيع some حتى في السؤال. Is there مع غير المعدود؛ Are there مع الجمع. مثال: Is there any rice?  -  Yes, there is. Are there any cherries?  -  No, there aren't. Would you like some salad?",
+      "keywords": [
+        "some",
+        "وany",
+        "والوجود"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "اسأل إن وُجد حليب وأجب بالنفي. اسأل إن وُجد تفاح وأجب بوجود كثير.",
+      "a": "Is there any milk?  -  No, there isn't. Are there any apples?  -  Yes, there are lots.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح الطلب والاختيار وعادات العناية",
+      "a": "Would you like ...? لعرض شيء. I'd like ... تعني «أودّ». I'd prefer ... تعني «أفضّل». مفردات: lettuce خس، cucumber خيار، onion بصل، carrot جزر. اذكر عادة عامة مثل ممارسة الرياضة أو شرب الماء، دون ربط الصحة بطعام واحد. مثال: Would you like tea or water?  -  I'd prefer water, please. I'd like some salad.",
+      "keywords": [
+        "الطلب",
+        "والاختيار",
+        "وعادات",
+        "العناية"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "اطلب أربع موزات بلطف. اعرض عصير الليمون على صديق واكتب رفضاً مهذّباً.",
+      "a": "I'd like four bananas, please. Would you like some lemonade?  -  No, thank you.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح قراءة: نزهةٌ قرب الماء",
+      "a": "حدّد ما يوجد وما لا يوجد، ثم اكتب طلباً يناسب الموجودات. مثال: At the picnic, there is some bread and there are four tomatoes. There isn't any ice cream. Sara would like some water. Ali would like two apples.",
+      "keywords": [
+        "قراءة",
+        "نزهة",
+        "قرب",
+        "الماء"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "كم طماطة؟ هل يوجد مثلّجات؟ من يريد الماء؟ كم تفاحة يريد علي؟",
+      "a": "Four tomatoes. No, there isn't. Sara. Two apples.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح المتاجر والاتجاهات",
+      "a": "bakery مخبز، butcher's محل قصّاب، pharmacy صيدلية، shoe shop متجر أحذية، clothes shop محل ملابس، toy shop متجر ألعاب. opposite مقابل، behind خلف، between بين، next to بجانب. مثال: The bakery is between the pharmacy and the shoe shop. The toy shop is opposite the bakery.",
+      "keywords": [
+        "المتاجر",
+        "والاتجاهات"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "محلّ الأحذية بجوار الصيدلية، ومحلّ الألعاب مقابل المخبز. صِغ الجملتين.",
+      "a": "The shoe shop is next to the pharmacy. The toy shop is opposite the bakery.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح التواجد الآن وفي الماضي",
+      "a": "في الماضي استعمل was للمفرد وwere للجمع أو you. نسأل Where was ...? أو Where were ...? ونكتب at قبل الساعة وفي عبارات مثل at the park. مثال: Where was Nadia at eleven?  -  She was at the park. Where were the boys?  -  They were at the toy shop.",
+      "keywords": [
+        "التواجد",
+        "الآن",
+        "وفي",
+        "الماضي"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "اسأل أين كان رامي الساعة التاسعة وأجب أنه كان في المخبز. اختر was أو were: Where ___ you?",
+      "a": "Where was Rami at nine o'clock?  -  He was at the bakery. | were.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح مدينة الألعاب والهدايا",
+      "a": "roller coaster قطار أفعواني، bumper cars سيارات تصادم، merry-go-round دوّامة خيل، big wheel عجلة كبيرة، postcard بطاقة بريدية، mug كوب، key ring علاقة مفاتيح. Would you like to go on ...? دعوة مؤدبة. مثال: Would you like to go on the big wheel?  -  Yes, I would.",
+      "keywords": [
+        "مدينة",
+        "الألعاب",
+        "والهدايا"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "اقترح ركوب السيارات المتصادمة. أجب برفض مهذّب لأنك تفضّل العجلة الكبيرة.",
+      "a": "Would you like to go on the bumper cars?  -  No, thank you. I'd prefer the big wheel.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح قراءة: الطريق إلى محلّ الهدايا",
+      "a": "ارسم الشارع في خط واقرأ موقع المحال من الكلام. انتبه إلى الفرق بين مكان الشخص الآن ومكانه صباحاً. مثال: At ten, Rasha was at the bakery. Now she is at the gift shop. It is next to the toy shop and opposite the bank. She wants a postcard.",
+      "keywords": [
+        "قراءة",
+        "الطريق",
+        "إلى",
+        "محل",
+        "الهدايا"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "أين كانت رشا الساعة العاشرة؟ ما المقابل لمحلّ الهدايا؟ ماذا تريد؟",
+      "a": "At the bakery. The bank. A postcard.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح الفصول والجوّ",
+      "a": "winter شتاء، spring ربيع، summer صيف، autumn خريف. الطقس: sunny مشمس، rainy ممطر، cloudy غائم، cool لطيف مائل للبرودة، mild معتدل، windy كثير الرياح، humid رطب. مثال: What's the weather like today?  -  It's cloudy. What was the weather like yesterday?  -  It was windy.",
+      "keywords": [
+        "الفصول",
+        "والجو"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "اكتب أن الجو الآن مشمس، وكان أمس دافئاً. اكتب الربيع والخريف بالإنكليزية.",
+      "a": "It's sunny now. It was warm yesterday. spring؛ autumn.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح سفر وعطلة في الماضي",
+      "a": "airport مطار، flight رحلة جوّية، beach شاطئ، mountains جبال، marshes أهوار. by car/plane/train/ferry boat بالسيارة/الطائرة/القطار/العبّارة. في الماضي went للذهاب، bought للشراء. بعد didn't يعود الفعل إلى أصله. مثال: We went to the marshes by car. We didn't take any photos because it was windy.",
+      "keywords": [
+        "سفر",
+        "وعطلة",
+        "الماضي"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "اكتب ذهابكم إلى الجبال بالقطار. صحّح: We didn't bought a postcard.",
+      "a": "We went to the mountains by train. We didn't buy a postcard.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح لمن الشيء؟ والهدية",
+      "a": "الصفة مع الاسم: my bag / your book / his cap / her mug. الضمير من دون الاسم: mine / yours / his / hers. Whose ... is this? للسؤال عن الملكية. هذه هدية لك: I bought this for you. مثال: Whose book is this?  -  It's hers. That's my bag. It's mine.",
+      "keywords": [
+        "لمن",
+        "الشيء",
+        "والهدية"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "القلم لأحمد، والحقيبة لك: أجب بجملتين باستخدام his وyours. حوّل This is her mug إلى جملة لا تحتوي mug.",
+      "a": "It's his. It's yours. | It's hers.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح قراءة: عطلة في الأهوار",
+      "a": "اقرأ النص وميِّز وسيلة السفر والطقس والهدية وصاحبها. مثال: Last spring, Layla went to the marshes by car. It was warm but windy. She bought a postcard for Omar. The blue cap in her bag is hers.",
+      "keywords": [
+        "قراءة",
+        "عطلة",
+        "الأهوار"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "متى سافرت؟ كيف؟ ما حالة الطقس؟ لمن البطاقة ولمن القبعة؟",
+      "a": "Last spring. By car. Warm but windy. The postcard is for Omar, and the cap is Layla's.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح استعمال الصيغة الأنسب",
+      "a": "اسأل Are there any ...? عن جمع، وIs there any ...? عن غير المعدود. اسأل Where were you? عن مكان سابق، وWhat was the weather like? عن الطقس السابق. مثال: Were you at the market?  -  Yes, I was. Is there any water?  -  No, there isn't.",
+      "keywords": [
+        "استعمال",
+        "الصيغة",
+        "الأنسب"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "صحّح: Are there any milk? وأجب بالنفي. اكتب سؤال مكان فريق الأمس.",
+      "a": "Is there any milk?  -  No, there isn't. Where was the team yesterday?",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح خريطة صغيرة وروتين",
+      "a": "اسأل عن المكان بـ Where is، وعن التكرار بـ How often، ثم اذكر جواباً مختلفاً لكل منهما. مثال: Where is the bakery?  -  Next to the park. How often do you go there?  -  Twice a week.",
+      "keywords": [
+        "خريطة",
+        "صغيرة",
+        "وروتين"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "الصيدلية مقابل المدرسة وأنت تذهب إليها مرة في الشهر. اكتب السؤالين والأجوبة.",
+      "a": "Where is the pharmacy?  -  Opposite the school. How often do you go there?  -  Once a month.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح قراءة: الخميس في المدينة",
+      "a": "ابحث عن المكان والمشروب والسبب؛ ثم استخرج دليلين في الماضي من النص. مثال: On Thursday, Hassan went to town by bus. The weather was rainy. He bought bread at the bakery. His mum was at the café. She had tea because she was cold.",
+      "keywords": [
+        "قراءة",
+        "الخميس",
+        "المدينة"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "كيف ذهب حسن؟ أين كانَت أمّه؟ لماذا شربت الشاي؟ اذكر فعلين ماضيين من الفقرة.",
+      "a": "By bus. At the café. Because she was cold. مثال: went, bought.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح مهمة نهائية: بريد عن رحلة",
+      "a": "اكتب إلى صديق أربع جمل: متى وأين ذهبت، كيف وصلت، كيف كان الطقس، وماذا اشتريت. لا تستعمل بياناتك الحقيقية إذا شاركت التدريب. مثال: Last Friday, I went to the mountains. I went by car. It was cool and cloudy. I bought a postcard.",
+      "keywords": [
+        "مهمة",
+        "نهائية",
+        "بريد",
+        "رحلة"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "اكتب عن رحلة خيالية إلى الشاطئ الأسبوع الماضي بالقطار، والجو مشمس، وشراء كوب هدية.",
+      "a": "Last week, I went to the beach. I went by train. It was sunny. I bought a mug as a present.",
+      "keywords": [],
+      "unit": 8
+    }
+  ],
+  "sources": []
+}
