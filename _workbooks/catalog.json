@@ -802,6 +802,127 @@
       "alsoIn": [
         "prep-5-literary"
       ]
+    },
+    {
+      "grade": "primary-1",
+      "slug": "reading",
+      "pages": 30,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-science",
+      "slug": "arabic",
+      "pages": 26,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-literary",
+      "slug": "arabic",
+      "pages": 27,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-science",
+      "slug": "english",
+      "pages": 27,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03",
+      "alsoIn": [
+        "prep-6-literary"
+      ]
+    },
+    {
+      "grade": "prep-6-science",
+      "slug": "islamic",
+      "pages": 17,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03",
+      "alsoIn": [
+        "prep-6-literary"
+      ]
+    },
+    {
+      "grade": "prep-6-science",
+      "slug": "math",
+      "pages": 20,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-literary",
+      "slug": "math",
+      "pages": 16,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-science",
+      "slug": "physics",
+      "pages": 21,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-science",
+      "slug": "chemistry",
+      "pages": 18,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-science",
+      "slug": "biology",
+      "pages": 14,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-literary",
+      "slug": "history",
+      "pages": 29,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-literary",
+      "slug": "geography",
+      "pages": 27,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-literary",
+      "slug": "economics",
+      "pages": 18,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "prep-6-science",
+      "slug": "french",
+      "pages": 13,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03",
+      "alsoIn": [
+        "prep-6-literary"
+      ]
     }
   ],
   "gradeNotes": {
@@ -809,6 +930,8 @@
     "prep-4-science": "الرياضيات: الفصل الأول فقط من طبعة ٢٠٢٦ الجديدة؛ بقية الفصول لم تُنشر بعد. الفرنسية للمدارس التي تدرّسها. الكردية حيث تُدرَّس تنتظر مراجعة لغوية.",
     "prep-4-literary": "الرياضيات: الفصل الأول فقط من طبعة ٢٠٢٦ الجديدة؛ بقية الفصول لم تُنشر بعد. الفرنسية للمدارس التي تدرّسها. الكردية حيث تُدرَّس تنتظر مراجعة لغوية.",
     "prep-5-science": "الفرنسية للمدارس التي تدرّسها. الكردية حيث تُدرَّس تنتظر مراجعة لغوية.",
-    "prep-5-literary": "الفرنسية للمدارس التي تدرّسها. الكردية حيث تُدرَّس تنتظر مراجعة لغوية."
+    "prep-5-literary": "الفرنسية للمدارس التي تدرّسها. الكردية حيث تُدرَّس تنتظر مراجعة لغوية.",
+    "prep-6-science": "ملزمة الفرنسية للمدارس التي تدرّس Le Nouveau Sans Frontières 6 ولا تغطي منهج Génération للمدارس التجريبية. لا يُعمَّم نطاق الدراسة الكردية والتركمانية على الفرعين. حدود الامتحان الوزاري تُراجَع في تعميم العام الحالي.",
+    "prep-6-literary": "ملزمة الفرنسية للمدارس التي تدرّس Le Nouveau Sans Frontières 6 ولا تغطي منهج Génération للمدارس التجريبية. لا يُعمَّم نطاق الدراسة الكردية والتركمانية على الفرعين. حدود الامتحان الوزاري تُراجَع في تعميم العام الحالي."
   }
 }

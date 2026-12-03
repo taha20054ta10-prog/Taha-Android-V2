@@ -19,11 +19,12 @@ body+=f'</ol><p class=small>{e(d.get("edition_note","ملزمة تعليمية �
 for s in (d.get('sources',[]) if d.get('public_sources',True) else []): body+=f'<li><a href="{html.escape(s["url"],quote=True)}">{e(s["title"])}</a></li>'
 body+='</ul></section>'
 answers=[]
+lesson_chunk=2 if d.get('starter_reader') else 3
 for i,u in enumerate(d['units'],1):
  ts=u['topics']
- for start in range(0,len(ts),3):
+ for start in range(0,len(ts),lesson_chunk):
   body+=f'<section><header><small>الفصل / الوحدة {i}'+(' / تابع' if start else '')+f'</small><h2>{e(u["title"])}</h2></header>'
-  for j,t in enumerate(ts[start:start+3],start+1):
+  for j,t in enumerate(ts[start:start+lesson_chunk],start+1):
    body+=f'<article><h3>{j}. {e(t["title"])}</h3><p>{e(t["explain"])}</p><p class=example><b>مثال:</b> {e(t["example"])}</p><p class=practice><b>جرّب:</b> {e(t["practice"])}</p></article>'
   body+='</section>'
  answers.append((u['title'],[t['answer'] for t in ts]))
@@ -50,6 +51,8 @@ page_count=0; visual={}
 for idx,sec in enumerate(sections):
  sec=re.sub(r"<svg.*?</svg>","",sec,flags=re.S)
  section_css=css
+ if d.get('starter_reader') and '<article>' in sec:
+  section_css+=' body{font-size:16pt;line-height:1.58} h3{font-size:19pt}'
  if d.get('compact_answers') and '<div class=answers>' in sec:
   section_css+=' body{font-size:12pt;line-height:1.33} h3{font-size:14pt} ol{margin-top:1pt;margin-bottom:6pt}'
  story=fitz.Story('<html dir="rtl"><body dir="rtl">'+str(sec)+'</body></html>',user_css=section_css,archive=basefont)
@@ -120,6 +123,30 @@ def draw_review_diagram(pg,box,label):
   for x,tag in [(cx-f,'F'),(cx+f,'F'),(objx,'2F'),(imgx,'2F')]:
    line(x,y-3,x,y+4,navy,2)
    pg.insert_text(pt(x+6 if x==imgx else x-5,y+18),tag,fontsize=10,color=navy)
+ elif label=='reading-traces':
+  for y,kind in [(85,1),(180,2),(275,3)]:
+   mark(390,y,kind)
+   for yy in (y-25,y+25): line(43,yy,346,yy,muted,1,'[2 4] 0')
+   if kind==1:
+    line(56,y,332,y,teal,3,'[6 5] 0')
+   else:
+    import math
+    points=[pt(56+i*4,y+(14*math.sin(i/7) if kind==2 else abs(i%16-8)*4-16)) for i in range(70)]
+    pg.draw_polyline(points,color=teal,width=2,dashes='[6 5] 0')
+ elif label=='parabola-tangent':
+  cx,cy,scale=220,263,44
+  for i in range(-2,3):
+   line(cx+i*scale,53,cx+i*scale,312,(.80,.88,.89),.6)
+  for i in range(-1,5):
+   line(96,cy-i*scale,344,cy-i*scale,(.80,.88,.89),.6)
+  arrow(88,cy,365,cy,navy);arrow(cx,315,cx,37,navy)
+  def fx(x,y):return (cx+x*scale,cy-y*scale)
+  points=[fx(t/20,(t/20)**2) for t in range(-43,44)]
+  for (x,y),(u,v) in zip(points,points[1:]):line(x,y,u,v,teal,2)
+  x,y=fx(0,-1);u,v=fx(2.55,4.1);line(x,y,u,v,gold,2.3)
+  x,y=fx(1,1);pg.draw_circle(pt(x,y),4,color=navy,fill=navy)
+  for xx,yy,tag in [(x+8,y+15,'(1, 1)'),(366,cy+4,'x'),(cx+9,43,'y'),(66,86,'y = x^2'),(336,108,'y = 2x - 1')]:
+   pg.insert_text(pt(xx,yy),tag,fontsize=12,color=navy)
  elif label=='vector-components':
   x0,y0,x1,y1=100,264,292,120
   arrow(75,y0,368,y0,navy)
@@ -179,7 +206,7 @@ with fitz.open(tmp) as doc:
  for ix,label in visual.items():
   pg=doc[ix]
   last=max((b[3] for b in pg.get_text('blocks')),default=0)
-  if label in ('coordinate','reflection','rivers','resistors','thin-lens','number-line','vector-components'):
+  if label in ('coordinate','reflection','rivers','resistors','thin-lens','number-line','vector-components','parabola-tangent','reading-traces'):
    box=fitz.Rect(77,max(last+34,285),518,max(last+34,285)+355)
    draw_review_diagram(pg,box,label)
    continue
