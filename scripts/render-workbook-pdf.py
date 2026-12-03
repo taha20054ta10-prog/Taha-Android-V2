@@ -103,6 +103,30 @@ def draw_review_diagram(pg,box,label):
   line(220,233,237,233,navy,1);line(237,233,237,250,navy,1)
   mark(184,181,1);mark(257,181,2)
   pg.insert_text(pt(165,302),'i = r',fontsize=25,color=navy)
+ elif label=='thin-lens':
+  cx,y,f=220,179,75
+  line(33,y,407,y,muted,1.5)
+  line(cx,51,cx,306,teal,2)
+  for yy,sign in ((51,1),(306,-1)):
+   line(cx-10,yy+10*sign,cx,yy,teal,2)
+   line(cx+10,yy+10*sign,cx,yy,teal,2)
+  objx,imgx,oh=70,370,77
+  arrow(objx,y,objx,y-oh,navy);arrow(imgx,y,imgx,y+oh,navy)
+  arrow(objx,y-oh,cx,y-oh,gold);arrow(cx,y-oh,imgx,y+oh,gold)
+  arrow(objx,y-oh,cx,y,teal);arrow(cx,y,imgx,y+oh,teal)
+  for x,tag in [(cx-f,'F'),(cx+f,'F'),(objx,'2F'),(imgx,'2F')]:
+   line(x,y-3,x,y+4,navy,2)
+   pg.insert_text(pt(x+6 if x==imgx else x-5,y+18),tag,fontsize=10,color=navy)
+ elif label=='number-line':
+  for y,right,closed in [(106,328,False),(251,328,True)]:
+   arrow(72,y,382,y,navy)
+   for x,n in [(125,'-2'),(175,'-1'),(225,'0'),(275,'1'),(325,'2')]:
+    line(x,y-7,x,y+7,navy)
+    pg.insert_text(pt(x-4,y+26),n,fontsize=11,color=navy)
+   line(125,y,325,y,teal,5)
+   pg.draw_circle(pt(125,y),7,color=teal,fill=teal,width=2)
+   pg.draw_circle(pt(325,y),7,color=teal,fill=teal if closed else (1,1,1),width=2)
+  mark(40,106,1);mark(40,251,2)
  elif label=='resistors':
   def resistor(x,y,u,name):
    line(x,y,x+13,y,navy)
@@ -141,7 +165,7 @@ with fitz.open(tmp) as doc:
  for ix,label in visual.items():
   pg=doc[ix]
   last=max((b[3] for b in pg.get_text('blocks')),default=0)
-  if label in ('coordinate','reflection','rivers','resistors'):
+  if label in ('coordinate','reflection','rivers','resistors','thin-lens','number-line'):
    box=fitz.Rect(77,max(last+34,285),518,max(last+34,285)+355)
    draw_review_diagram(pg,box,label)
    continue
