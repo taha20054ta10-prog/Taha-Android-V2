@@ -1,0 +1,902 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "description": "ملزمة اللغة الإنكليزية للأول الابتدائي: شرح موجز، أمثلة، تمارين محلولة وأسئلة من محتوى الملزمة.",
+  "edition": "مراجعة أصلية لوحدات كتاب التلميذ الثماني، إصدار Garnet المنقّح 2021. لا تشمل حلول كتاب النشاط، ولم نتحقق من طبعة وزارية أحدث.",
+  "units": [
+    {
+      "title": "الوحدة ١ · Hello",
+      "paragraphs": [
+        "التحية والتعارف: قل Hello عند اللقاء وGoodbye عند الوداع. للسؤال عن الاسم استعمل What's your name? والجواب يبدأ بـ I'm.",
+        "مثال: Hello! I'm Noor. What's your name? — I'm Omar.",
+        "التقديم والشكر: إذا أشرت إلى شخص وسألت عن هويته قل Who's this? واذكر اسمه في الجواب. عند مناولة شيء قل Here you are، وعند أخذه قل Thank you.",
+        "مثال: Who's this? — This is Layla. | Here you are. — Thank you.",
+        "لوحة الألوان: blue أزرق، red أحمر، yellow أصفر، orange برتقالي، green أخضر، pink وردي. اقرأ اللون قبل اسم الشيء في المثال.",
+        "مثال: a green apple = تفاحة خضراء؛ a yellow ball = كرة صفراء.",
+        "أصوات البداية a–f: انظر لأول حرف لا لآخره: a apple، b ball، c cat، d duck، e egg، f fish. اكتب الحروف الصغيرة من اليسار إلى اليمين.",
+        "مثال: كلمة dog تبدأ بـ d؛ وكلمة flower تبدأ بـ f.",
+        "اقرأ واسأل: اقرأ جملة واحدة ثم اجمع معلومتين فقط: اسم الشخص واللون. يستطيع ولي الأمر قراءة الجملة أولاً.",
+        "مثال: Hello! I'm Zaid. A red ball!"
+      ],
+      "exercises": [
+        {
+          "q": "أي عبارة تقولها عند المغادرة؟ ثم عرّف نفسك باسم تختاره.",
+          "a": "Goodbye. نموذج التعريف: I'm Sara."
+        },
+        {
+          "q": "يناولك صديقك ورقة. ماذا تقول؟ وأي سؤال تستعمل للتعرّف إلى شخص؟",
+          "a": "Thank you. | Who's this?"
+        },
+        {
+          "q": "ارسم دائرتين؛ لوّن الأولى red والثانية pink. ترجم a blue ball.",
+          "a": "دائرة حمراء وأخرى وردية. كرة زرقاء."
+        },
+        {
+          "q": "اجمع الحرف بكلمته: a, c, f مع fish, apple, cat. انسخ b وd في سطرين مختلفين.",
+          "a": "a–apple، c–cat، f–fish؛ b عصاه قبل الحلقة، وd عصاه بعدها."
+        },
+        {
+          "q": "ما اسم المتكلم؟ وما لون الكرة؟ عبّر عن اللقاء والوداع مع زميل.",
+          "a": "Zaid. Red. نموذج الحديث: Hello! — Goodbye!"
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢ · My school",
+      "paragraphs": [
+        "أدوات الصف: book كتاب، ruler مسطرة، bag حقيبة، pencil case مقلمة، rubber ممحاة، pen قلم حبر، pencil قلم رصاص.",
+        "مثال: أشير إلى مقلمة: a pencil case.",
+        "نتعرّف إلى الأشياء: اسأل What's this? عندما لا تعرف الشيء. إذا كنت تقترح إجابته قل Is it a ...? ثم اقبل الجواب Yes أو No.",
+        "مثال: What's this? — It's a ruler. Is it a pen? — No.",
+        "أوامر الصف: رمّز الحركة إلى عبارة: Stand up قف؛ Sit down اجلس؛ Hands up ارفع يديك؛ Hands down أنزل يديك؛ Turn around استدر؛ Open افتح؛ Close أغلق؛ Draw ارسم.",
+        "مثال: Open your book. ثم Close your book.",
+        "أصوات البداية g–l: g goat، h horse، i ink، j juice، k kite، l lemon. تدرّب على سماع أول صوت ثم أشر إلى الحرف.",
+        "مثال: كلمة key تبدأ بالحرف k، وكلمة lion بـ l.",
+        "حوار في الصف: استعمل What's this? واسأل عمّن في مكان بعبارة Who's in ...? للتدريب الشفهي.",
+        "مثال: Rana: What's this? Sami: It's a bag. Rana: Who's in the bus? Sami: Ali."
+      ],
+      "exercises": [
+        {
+          "q": "أي كلمة للمسطرة؟ وأيُّ أداة تمحو كتابة الرصاص؟",
+          "a": "ruler؛ rubber."
+        },
+        {
+          "q": "معك كتاب. أجب: Is it a book? ثم Is it a bag?",
+          "a": "Yes. ثم No."
+        },
+        {
+          "q": "نفّذ Sit down ثم Hands up. أي عبارة تقول لطلب الدوران؟",
+          "a": "اجلس ثم ارفع يديك؛ Turn around."
+        },
+        {
+          "q": "أكمل الحرف الأول: _orse، _uice، _ite. ثم اكتب g h i j k l.",
+          "a": "h، j، k؛ السلسلة: g h i j k l."
+        },
+        {
+          "q": "أي شيء ذكر سامي أولاً؟ ومن في الحافلة؟ مثّل المشهد بأداة مختلفة.",
+          "a": "A bag. Ali. مثال بديل: It's a pen."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣ · My toys",
+      "paragraphs": [
+        "الألعاب والهدايا: bear دب لعبة، bike دراجة، doll دمية، net شبكة، skates زلاجات، yo-yo يويو، toy لعبة، balloon بالون، present هدية.",
+        "مثال: What is it? — It's a doll.",
+        "الأعداد والعمر: one, two, three, four, five, six, seven, eight, nine, ten. نسأل How many ...? للعدد، وHow old are you? للعمر.",
+        "مثال: How many balloons? — Four. How old are you? — I'm seven.",
+        "أصوات البداية m–t: m moon، n nose، o olive، p plane، q queen، r rabbit، s sun، t taxi. حرف q يأتي غالباً مع u كما في queen.",
+        "مثال: لعبة robot تبدأ بـ r؛ كلمة tomato تبدأ بـ t.",
+        "اقرأ وعدّ: لا تخلط بين رقم العمر ورقم الأشياء. اقرأ السطر مرتين: مرة لتحديد العمر ومرة للأشياء.",
+        "مثال: I'm Huda. I'm six. Two dolls and one bike.",
+        "مشروع الأعداد: قسّم ورقة إلى عشر خانات. دوّن 1 إلى 10، ثم ارسم في كل خانة عدداً مناسباً من الدوائر الصغيرة.",
+        "مثال: في خانة 4: ● ● ● ●، وأكتب four."
+      ],
+      "exercises": [
+        {
+          "q": "ما معنى bike؟ أجب بـ It's a ... عندما يشير شخص إلى يويو.",
+          "a": "دراجة؛ It's a yo-yo."
+        },
+        {
+          "q": "ارسم ٣ هدايا وقل عددها بالإنكليزية. أجب عن سؤال العمر بعمر تخيّلي.",
+          "a": "Three. نموذج: I'm six."
+        },
+        {
+          "q": "ضع الكلمات في مجموعاتها: net، sun، pizza، taxi. اكتب الحرف الأول لكل كلمة.",
+          "a": "n، s، p، t على الترتيب."
+        },
+        {
+          "q": "كم عمر هدى؟ كم لعبة ذُكرت كلها؟ اكتب جواباً بالإنكليزية لكل سؤال.",
+          "a": "Six. Three toys."
+        },
+        {
+          "q": "ما الكلمة التي تحتها خمس نقاط؟ وما الرقم الذي تُلصقه بجانب ten؟",
+          "a": "five؛ 10."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤ · Revision 1",
+      "paragraphs": [
+        "أصوات البداية u–z: u umbrella، v van، w watch، x x-ray، y yo-yo، z zebra. الحرف x في أول x-ray اسمه في هذه الكلمة، وليس اختباراً لصوت x في كل الكلمات.",
+        "مثال: v في van، وw في window.",
+        "اسم الشيء وعدده: What can you see? للسؤال عمّا ترى. How many ... can you see? للسؤال عن عدده.",
+        "مثال: تخيل قلمين وكتاباً: What can you see? — Two pens and a book.",
+        "قصة مراجعة قصيرة: اليوم عيد ميلاد. اقرأ العدّ والألوان ولا تستعمل ترتيب الكلمات العربي عند قراءة وصف اللون.",
+        "مثال: Happy birthday, Salma! A present for you. A green bike!",
+        "اختبار منتصف الملزمة: صحّح بمراجعة الحرف الأول والسؤال المناسب قبل النظر إلى الحل.",
+        "مثال: Is it a ruler? — Yes. | I'm eight. تُجيب عن العمر."
+      ],
+      "exercises": [
+        {
+          "q": "اختر الحرف الأول: _ebra، _iolin، _mbrella. أكمل: u v w x y __.",
+          "a": "z، v، u. الحرف الأخير z."
+        },
+        {
+          "q": "تخيّل ثلاث كرات حمراء. أجب: What can you see? ثم How many balls can you see?",
+          "a": "Three red balls. | Three."
+        },
+        {
+          "q": "لمن الهدية؟ ما الهدية وما لونها؟ قل عبارة التهنئة.",
+          "a": "Salma. A green bike. Happy birthday!"
+        },
+        {
+          "q": "أكمل: What's your ___? اختر العدد المناسب لخمس كرات: five / nine. اكتب أول حرف من yellow.",
+          "a": "name؛ five؛ y."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥ · At the zoo",
+      "paragraphs": [
+        "حيوانات وألوان: camel جمل؛ tiger نمر؛ penguin بطريق؛ monkey قرد؛ snake أفعى؛ elephant فيل. black أسود؛ white أبيض؛ brown بني؛ grey رمادي.",
+        "مثال: a grey elephant؛ a brown camel.",
+        "الصفات: big كبير، little صغير، long طويل، funny طريف. توضع الصفة قبل اسم الحيوان.",
+        "مثال: a long snake؛ a little rabbit.",
+        "مكان الشيء والعدّ: in داخل؛ on على. Where's ...? تسأل عن المكان. There is لمفرد؛ There are لأكثر من واحد.",
+        "مثال: There is a toy tiger in the bag. There are two toy camels on the table.",
+        "قراءة مصغّرة: اقرأ كل وصف وحدد المكان والعدد. النص تدريبي جديد وليس نص الكتاب.",
+        "مثال: At the zoo I see two monkeys. One monkey is on a rock. I see a long snake.",
+        "مراجعة الكبير والصغير A–H: صِل الكبير بالصغير، واكتب أحرفاً كبيرة على بطاقات تسميات للحيوانات.",
+        "مثال: A–a، B–b، C–c، D–d، E–e، F–f، G–g، H–h."
+      ],
+      "exercises": [
+        {
+          "q": "ما الحيوان في a black and white penguin؟ كيف تصف جملاً بنياً؟",
+          "a": "بطريق؛ a brown camel."
+        },
+        {
+          "q": "اختر للكلمة الناقصة: a ___ elephant (big / two). صف قرداً طريفاً.",
+          "a": "big؛ a funny monkey."
+        },
+        {
+          "q": "الكتاب داخل الحقيبة: أجب عن Where's the book? ثم اختر is أو are: There ___ three cats.",
+          "a": "In the bag. | are."
+        },
+        {
+          "q": "كم قرداً ترى؟ أين أحدهما؟ ما الحيوان الطويل؟",
+          "a": "Two monkeys. On a rock. A snake."
+        },
+        {
+          "q": "صل G وB وH مع h وg وb؛ ثم ارسم قناع حيوان على ورقة واكتب اسمه تحت الرسم.",
+          "a": "G–g، B–b، H–h؛ مثال تسمية: tiger."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦ · My body",
+      "paragraphs": [
+        "الرأس والوجه: head رأس؛ nose أنف؛ ears أذنان؛ eyes عينان. my تعني «لي» أو الملكية.",
+        "مثال: my nose = أنفي؛ my eyes = عيناي.",
+        "أجزاء الجسم الأخرى: arm ذراع؛ hands يدان؛ leg ساق؛ feet أقدام؛ toes أصابع القدم؛ body جسم. foot مفرد وfeet جمع غير منتظم.",
+        "مثال: I have two hands. I have two feet.",
+        "أصف وأعتني: I have أستعملها لوصف ما عندي، وI wash my ... أستعملها لقول ما أغسله من جسمي.",
+        "مثال: I have two eyes. I wash my hands.",
+        "رسم وقراءة: اقرأ وصف المهرج ثم ارسم ما سمعته. ليس مطلوباً أن تتطابق كل الرسوم.",
+        "مثال: My clown has a red nose and big ears. It has two black shoes.",
+        "مراجعة الكبير والصغير I–P: الحرف الكبير يظهر في أول الجملة والأسماء. طابق الأحرف الكبيرة من I إلى P بأشكالها الصغيرة.",
+        "مثال: I–i، J–j، K–k، L–l، M–m، N–n، O–o، P–p."
+      ],
+      "exercises": [
+        {
+          "q": "أشر إلى رأسك وقل العبارة. أترجم my ears.",
+          "a": "my head؛ أذناي."
+        },
+        {
+          "q": "اختر foot أو feet: I have two ___. ما معنى toes؟",
+          "a": "feet؛ أصابع القدم."
+        },
+        {
+          "q": "أكمل غسل اليدين: I wash my ___. أكمل: I have one ___ (nose / eyes).",
+          "a": "hands؛ nose."
+        },
+        {
+          "q": "ما لون الأنف؟ ما صفة الأذنين؟ كم حذاءً؟",
+          "a": "Red؛ big؛ two."
+        },
+        {
+          "q": "اكتب الكبير من j وm وp؛ ثم رتّب N وI وP وفق ترتيب الأبجدية.",
+          "a": "J، M، P. | I، N، P."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧ · My family",
+      "paragraphs": [
+        "العائلة والأصدقاء: mum أم؛ dad أب؛ sister أخت؛ brother أخ؛ grandma جدّة؛ grandpa جدّ؛ friend صديق أو صديقة.",
+        "مثال: I have a sister. It's my friend.",
+        "أشياء في البيت: bed سرير، bin سلة، chair كرسي، desk مكتب، table طاولة، door باب، roof سقف خارجي، wall جدار، window نافذة.",
+        "مثال: A book on a desk. A chair by the door.",
+        "ملكية وصفّ: my تستعمل للحديث عما يخصني. وin a line تعني «في صف واحد».",
+        "مثال: my friend؛ three chairs in a line.",
+        "اقرأ وارسم: اقرأ فقرة تعريف قصيرة وارسم ما يرد فيها؛ إذا شاركت رسمك، استخدم أسماء مستعارة.",
+        "مثال: I'm Yasmin. I have a brother. This is my mum. There is a table by the window.",
+        "مراجعة الكبير والصغير Q–Z: اتبع اتجاه الكتابة من اليسار إلى اليمين. انتبه إلى أن Q وq يختلف فيهما شكل الذيل.",
+        "مثال: Q–q، R–r، S–s، T–t، U–u، V–v، W–w، X–x، Y–y، Z–z."
+      ],
+      "exercises": [
+        {
+          "q": "ترجم my grandma. اختر brother أو sister لتقول: عندي أخ.",
+          "a": "جدّتي؛ I have a brother."
+        },
+        {
+          "q": "ما اسم النافذة؟ ضع قلمك على طاولة ثم صف المشهد بالإنكليزية.",
+          "a": "window؛ A pen on a table."
+        },
+        {
+          "q": "صف ثلاث حقائب مصطفّة. ثم ترجم my sister.",
+          "a": "Three bags in a line. | أختي."
+        },
+        {
+          "q": "كم أخاً ذكرت ياسمين؟ ما الشيء القريب من النافذة؟",
+          "a": "One brother. A table."
+        },
+        {
+          "q": "أكمل: Q R __ T U __ W X Y __؛ ثم اكتب الشكل الصغير للأحرف الناقصة.",
+          "a": "S، V، Z؛ s، v، z."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨ · Revision 2",
+      "paragraphs": [
+        "لوحة تعارف: تعارف مع زميل بجملتين، ثم بدّل الأدوار. استعمل اسماً تختاره للتدريب.",
+        "مثال: What's your name? — I'm Lina. How old are you? — I'm seven.",
+        "أشياء في مكانها: عند وصف شيء واحد استعمل There is، وعند وصف أكثر من شيء استعمل There are. ميّز in عن on.",
+        "مثال: There is a kite in the bag. There are three pencils on the desk.",
+        "قراءة قصيرة: حديقة وسرير: اقرأ القصة وجاوب عن كل تفصيل دون تخمين. هذه قصة تدريب جديدة.",
+        "مثال: Sami has a green bag. There is a toy tiger in the bag. At home, the tiger is on the bed.",
+        "تحدي الحروف والأعداد: راجع الحروف مرتبة. عند كتابة حرف اختر شكله الكبير أو الصغير بحسب المطلوب. راجع الأعداد من one إلى ten.",
+        "مثال: a/A؛ t/T؛ z/Z. عدد الأقلام هنا: ● ● ● ● ● ● = six.",
+        "اختبار ختامي مختصر: تجربة شفوية: اطلب من شخص قراءة السؤال دون عرض الحل. حدّد ثلاث مهارات أتقنتها ومهارة تراجعها.",
+        "مثال: إذا سمعت Where's the pen? فالمطلوب مكان لا لون."
+      ],
+      "exercises": [
+        {
+          "q": "أعد تركيب الجملة: eight / I'm. ثم اختر السؤال عن الاسم.",
+          "a": "I'm eight. | What's your name?"
+        },
+        {
+          "q": "أكمل: There ___ two books in the bag. ثم ترجم on the desk.",
+          "a": "are؛ على المكتب."
+        },
+        {
+          "q": "من صاحب الحقيبة؟ ما لونها؟ أين النمر اللعبة في البيت؟",
+          "a": "Sami. Green. On the bed."
+        },
+        {
+          "q": "اكتب الصغير من Q وW، والكبير من j وb. اكتب بالإنكليزية رقم 9.",
+          "a": "q، w؛ J، B؛ nine."
+        },
+        {
+          "q": "اختر: my ___ للأنف (nose / leg). أجب بـ Yes أو No: عند الإشارة إلى مسطرة، Is it a ruler? املأ: There ___ one green bag.",
+          "a": "nose؛ Yes؛ is."
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "اشرح التحية والتعارف",
+      "a": "قل Hello عند اللقاء وGoodbye عند الوداع. للسؤال عن الاسم استعمل What's your name? والجواب يبدأ بـ I'm. مثال: Hello! I'm Noor. What's your name? — I'm Omar.",
+      "keywords": [
+        "التحية",
+        "والتعارف"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "أي عبارة تقولها عند المغادرة؟ ثم عرّف نفسك باسم تختاره.",
+      "a": "Goodbye. نموذج التعريف: I'm Sara.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح التقديم والشكر",
+      "a": "إذا أشرت إلى شخص وسألت عن هويته قل Who's this? واذكر اسمه في الجواب. عند مناولة شيء قل Here you are، وعند أخذه قل Thank you. مثال: Who's this? — This is Layla. | Here you are. — Thank you.",
+      "keywords": [
+        "التقديم",
+        "والشكر"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "يناولك صديقك ورقة. ماذا تقول؟ وأي سؤال تستعمل للتعرّف إلى شخص؟",
+      "a": "Thank you. | Who's this?",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح لوحة الألوان",
+      "a": "blue أزرق، red أحمر، yellow أصفر، orange برتقالي، green أخضر، pink وردي. اقرأ اللون قبل اسم الشيء في المثال. مثال: a green apple = تفاحة خضراء؛ a yellow ball = كرة صفراء.",
+      "keywords": [
+        "لوحة",
+        "الألوان"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "ارسم دائرتين؛ لوّن الأولى red والثانية pink. ترجم a blue ball.",
+      "a": "دائرة حمراء وأخرى وردية. كرة زرقاء.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح أصوات البداية a–f",
+      "a": "انظر لأول حرف لا لآخره: a apple، b ball، c cat، d duck، e egg، f fish. اكتب الحروف الصغيرة من اليسار إلى اليمين. مثال: كلمة dog تبدأ بـ d؛ وكلمة flower تبدأ بـ f.",
+      "keywords": [
+        "أصوات",
+        "البداية"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اجمع الحرف بكلمته: a, c, f مع fish, apple, cat. انسخ b وd في سطرين مختلفين.",
+      "a": "a–apple، c–cat، f–fish؛ b عصاه قبل الحلقة، وd عصاه بعدها.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح اقرأ واسأل",
+      "a": "اقرأ جملة واحدة ثم اجمع معلومتين فقط: اسم الشخص واللون. يستطيع ولي الأمر قراءة الجملة أولاً. مثال: Hello! I'm Zaid. A red ball!",
+      "keywords": [
+        "اقرأ",
+        "واسأل"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "ما اسم المتكلم؟ وما لون الكرة؟ عبّر عن اللقاء والوداع مع زميل.",
+      "a": "Zaid. Red. نموذج الحديث: Hello! — Goodbye!",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح أدوات الصف",
+      "a": "book كتاب، ruler مسطرة، bag حقيبة، pencil case مقلمة، rubber ممحاة، pen قلم حبر، pencil قلم رصاص. مثال: أشير إلى مقلمة: a pencil case.",
+      "keywords": [
+        "أدوات",
+        "الصف"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "أي كلمة للمسطرة؟ وأيُّ أداة تمحو كتابة الرصاص؟",
+      "a": "ruler؛ rubber.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح نتعرّف إلى الأشياء",
+      "a": "اسأل What's this? عندما لا تعرف الشيء. إذا كنت تقترح إجابته قل Is it a ...? ثم اقبل الجواب Yes أو No. مثال: What's this? — It's a ruler. Is it a pen? — No.",
+      "keywords": [
+        "نتعر",
+        "إلى",
+        "الأشياء"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "معك كتاب. أجب: Is it a book? ثم Is it a bag?",
+      "a": "Yes. ثم No.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح أوامر الصف",
+      "a": "رمّز الحركة إلى عبارة: Stand up قف؛ Sit down اجلس؛ Hands up ارفع يديك؛ Hands down أنزل يديك؛ Turn around استدر؛ Open افتح؛ Close أغلق؛ Draw ارسم. مثال: Open your book. ثم Close your book.",
+      "keywords": [
+        "أوامر",
+        "الصف"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "نفّذ Sit down ثم Hands up. أي عبارة تقول لطلب الدوران؟",
+      "a": "اجلس ثم ارفع يديك؛ Turn around.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح أصوات البداية g–l",
+      "a": "g goat، h horse، i ink، j juice، k kite، l lemon. تدرّب على سماع أول صوت ثم أشر إلى الحرف. مثال: كلمة key تبدأ بالحرف k، وكلمة lion بـ l.",
+      "keywords": [
+        "أصوات",
+        "البداية"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "أكمل الحرف الأول: _orse، _uice، _ite. ثم اكتب g h i j k l.",
+      "a": "h، j، k؛ السلسلة: g h i j k l.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح حوار في الصف",
+      "a": "استعمل What's this? واسأل عمّن في مكان بعبارة Who's in ...? للتدريب الشفهي. مثال: Rana: What's this? Sami: It's a bag. Rana: Who's in the bus? Sami: Ali.",
+      "keywords": [
+        "حوار",
+        "الصف"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "أي شيء ذكر سامي أولاً؟ ومن في الحافلة؟ مثّل المشهد بأداة مختلفة.",
+      "a": "A bag. Ali. مثال بديل: It's a pen.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الألعاب والهدايا",
+      "a": "bear دب لعبة، bike دراجة، doll دمية، net شبكة، skates زلاجات، yo-yo يويو، toy لعبة، balloon بالون، present هدية. مثال: What is it? — It's a doll.",
+      "keywords": [
+        "الألعاب",
+        "والهدايا"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "ما معنى bike؟ أجب بـ It's a ... عندما يشير شخص إلى يويو.",
+      "a": "دراجة؛ It's a yo-yo.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح الأعداد والعمر",
+      "a": "one, two, three, four, five, six, seven, eight, nine, ten. نسأل How many ...? للعدد، وHow old are you? للعمر. مثال: How many balloons? — Four. How old are you? — I'm seven.",
+      "keywords": [
+        "الأعداد",
+        "والعمر"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "ارسم ٣ هدايا وقل عددها بالإنكليزية. أجب عن سؤال العمر بعمر تخيّلي.",
+      "a": "Three. نموذج: I'm six.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح أصوات البداية m–t",
+      "a": "m moon، n nose، o olive، p plane، q queen، r rabbit، s sun، t taxi. حرف q يأتي غالباً مع u كما في queen. مثال: لعبة robot تبدأ بـ r؛ كلمة tomato تبدأ بـ t.",
+      "keywords": [
+        "أصوات",
+        "البداية"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "ضع الكلمات في مجموعاتها: net، sun، pizza، taxi. اكتب الحرف الأول لكل كلمة.",
+      "a": "n، s، p، t على الترتيب.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح اقرأ وعدّ",
+      "a": "لا تخلط بين رقم العمر ورقم الأشياء. اقرأ السطر مرتين: مرة لتحديد العمر ومرة للأشياء. مثال: I'm Huda. I'm six. Two dolls and one bike.",
+      "keywords": [
+        "اقرأ",
+        "وعد"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "كم عمر هدى؟ كم لعبة ذُكرت كلها؟ اكتب جواباً بالإنكليزية لكل سؤال.",
+      "a": "Six. Three toys.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح مشروع الأعداد",
+      "a": "قسّم ورقة إلى عشر خانات. دوّن 1 إلى 10، ثم ارسم في كل خانة عدداً مناسباً من الدوائر الصغيرة. مثال: في خانة 4: ● ● ● ●، وأكتب four.",
+      "keywords": [
+        "مشروع",
+        "الأعداد"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "ما الكلمة التي تحتها خمس نقاط؟ وما الرقم الذي تُلصقه بجانب ten؟",
+      "a": "five؛ 10.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح أصوات البداية u–z",
+      "a": "u umbrella، v van، w watch، x x-ray، y yo-yo، z zebra. الحرف x في أول x-ray اسمه في هذه الكلمة، وليس اختباراً لصوت x في كل الكلمات. مثال: v في van، وw في window.",
+      "keywords": [
+        "أصوات",
+        "البداية"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "اختر الحرف الأول: _ebra، _iolin، _mbrella. أكمل: u v w x y __.",
+      "a": "z، v، u. الحرف الأخير z.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح اسم الشيء وعدده",
+      "a": "What can you see? للسؤال عمّا ترى. How many ... can you see? للسؤال عن عدده. مثال: تخيل قلمين وكتاباً: What can you see? — Two pens and a book.",
+      "keywords": [
+        "اسم",
+        "الشيء",
+        "وعدده"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "تخيّل ثلاث كرات حمراء. أجب: What can you see? ثم How many balls can you see?",
+      "a": "Three red balls. | Three.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح قصة مراجعة قصيرة",
+      "a": "اليوم عيد ميلاد. اقرأ العدّ والألوان ولا تستعمل ترتيب الكلمات العربي عند قراءة وصف اللون. مثال: Happy birthday, Salma! A present for you. A green bike!",
+      "keywords": [
+        "قصة",
+        "مراجعة",
+        "قصيرة"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "لمن الهدية؟ ما الهدية وما لونها؟ قل عبارة التهنئة.",
+      "a": "Salma. A green bike. Happy birthday!",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح اختبار منتصف الملزمة",
+      "a": "صحّح بمراجعة الحرف الأول والسؤال المناسب قبل النظر إلى الحل. مثال: Is it a ruler? — Yes. | I'm eight. تُجيب عن العمر.",
+      "keywords": [
+        "اختبار",
+        "منتصف",
+        "الملزمة"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "أكمل: What's your ___? اختر العدد المناسب لخمس كرات: five / nine. اكتب أول حرف من yellow.",
+      "a": "name؛ five؛ y.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح حيوانات وألوان",
+      "a": "camel جمل؛ tiger نمر؛ penguin بطريق؛ monkey قرد؛ snake أفعى؛ elephant فيل. black أسود؛ white أبيض؛ brown بني؛ grey رمادي. مثال: a grey elephant؛ a brown camel.",
+      "keywords": [
+        "حيوانات",
+        "وألوان"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "ما الحيوان في a black and white penguin؟ كيف تصف جملاً بنياً؟",
+      "a": "بطريق؛ a brown camel.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح الصفات",
+      "a": "big كبير، little صغير، long طويل، funny طريف. توضع الصفة قبل اسم الحيوان. مثال: a long snake؛ a little rabbit.",
+      "keywords": [
+        "الصفات"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "اختر للكلمة الناقصة: a ___ elephant (big / two). صف قرداً طريفاً.",
+      "a": "big؛ a funny monkey.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح مكان الشيء والعدّ",
+      "a": "in داخل؛ on على. Where's ...? تسأل عن المكان. There is لمفرد؛ There are لأكثر من واحد. مثال: There is a toy tiger in the bag. There are two toy camels on the table.",
+      "keywords": [
+        "مكان",
+        "الشيء",
+        "والعد"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "الكتاب داخل الحقيبة: أجب عن Where's the book? ثم اختر is أو are: There ___ three cats.",
+      "a": "In the bag. | are.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح قراءة مصغّرة",
+      "a": "اقرأ كل وصف وحدد المكان والعدد. النص تدريبي جديد وليس نص الكتاب. مثال: At the zoo I see two monkeys. One monkey is on a rock. I see a long snake.",
+      "keywords": [
+        "قراءة",
+        "مصغ"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "كم قرداً ترى؟ أين أحدهما؟ ما الحيوان الطويل؟",
+      "a": "Two monkeys. On a rock. A snake.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح مراجعة الكبير والصغير A–H",
+      "a": "صِل الكبير بالصغير، واكتب أحرفاً كبيرة على بطاقات تسميات للحيوانات. مثال: A–a، B–b، C–c، D–d، E–e، F–f، G–g، H–h.",
+      "keywords": [
+        "مراجعة",
+        "الكبير",
+        "والصغير"
+      ],
+      "unit": 5
+    },
+    {
+      "q": "صل G وB وH مع h وg وb؛ ثم ارسم قناع حيوان على ورقة واكتب اسمه تحت الرسم.",
+      "a": "G–g، B–b، H–h؛ مثال تسمية: tiger.",
+      "keywords": [],
+      "unit": 5
+    },
+    {
+      "q": "اشرح الرأس والوجه",
+      "a": "head رأس؛ nose أنف؛ ears أذنان؛ eyes عينان. my تعني «لي» أو الملكية. مثال: my nose = أنفي؛ my eyes = عيناي.",
+      "keywords": [
+        "الرأس",
+        "والوجه"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "أشر إلى رأسك وقل العبارة. أترجم my ears.",
+      "a": "my head؛ أذناي.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح أجزاء الجسم الأخرى",
+      "a": "arm ذراع؛ hands يدان؛ leg ساق؛ feet أقدام؛ toes أصابع القدم؛ body جسم. foot مفرد وfeet جمع غير منتظم. مثال: I have two hands. I have two feet.",
+      "keywords": [
+        "أجزاء",
+        "الجسم",
+        "الأخرى"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "اختر foot أو feet: I have two ___. ما معنى toes؟",
+      "a": "feet؛ أصابع القدم.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح أصف وأعتني",
+      "a": "I have أستعملها لوصف ما عندي، وI wash my ... أستعملها لقول ما أغسله من جسمي. مثال: I have two eyes. I wash my hands.",
+      "keywords": [
+        "أصف",
+        "وأعتني"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "أكمل غسل اليدين: I wash my ___. أكمل: I have one ___ (nose / eyes).",
+      "a": "hands؛ nose.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح رسم وقراءة",
+      "a": "اقرأ وصف المهرج ثم ارسم ما سمعته. ليس مطلوباً أن تتطابق كل الرسوم. مثال: My clown has a red nose and big ears. It has two black shoes.",
+      "keywords": [
+        "رسم",
+        "وقراءة"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "ما لون الأنف؟ ما صفة الأذنين؟ كم حذاءً؟",
+      "a": "Red؛ big؛ two.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح مراجعة الكبير والصغير I–P",
+      "a": "الحرف الكبير يظهر في أول الجملة والأسماء. طابق الأحرف الكبيرة من I إلى P بأشكالها الصغيرة. مثال: I–i، J–j، K–k، L–l، M–m، N–n، O–o، P–p.",
+      "keywords": [
+        "مراجعة",
+        "الكبير",
+        "والصغير"
+      ],
+      "unit": 6
+    },
+    {
+      "q": "اكتب الكبير من j وm وp؛ ثم رتّب N وI وP وفق ترتيب الأبجدية.",
+      "a": "J، M، P. | I، N، P.",
+      "keywords": [],
+      "unit": 6
+    },
+    {
+      "q": "اشرح العائلة والأصدقاء",
+      "a": "mum أم؛ dad أب؛ sister أخت؛ brother أخ؛ grandma جدّة؛ grandpa جدّ؛ friend صديق أو صديقة. مثال: I have a sister. It's my friend.",
+      "keywords": [
+        "العائلة",
+        "والأصدقاء"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "ترجم my grandma. اختر brother أو sister لتقول: عندي أخ.",
+      "a": "جدّتي؛ I have a brother.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح أشياء في البيت",
+      "a": "bed سرير، bin سلة، chair كرسي، desk مكتب، table طاولة، door باب، roof سقف خارجي، wall جدار، window نافذة. مثال: A book on a desk. A chair by the door.",
+      "keywords": [
+        "أشياء",
+        "البيت"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "ما اسم النافذة؟ ضع قلمك على طاولة ثم صف المشهد بالإنكليزية.",
+      "a": "window؛ A pen on a table.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح ملكية وصفّ",
+      "a": "my تستعمل للحديث عما يخصني. وin a line تعني «في صف واحد». مثال: my friend؛ three chairs in a line.",
+      "keywords": [
+        "ملكية",
+        "وصف"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "صف ثلاث حقائب مصطفّة. ثم ترجم my sister.",
+      "a": "Three bags in a line. | أختي.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح اقرأ وارسم",
+      "a": "اقرأ فقرة تعريف قصيرة وارسم ما يرد فيها؛ إذا شاركت رسمك، استخدم أسماء مستعارة. مثال: I'm Yasmin. I have a brother. This is my mum. There is a table by the window.",
+      "keywords": [
+        "اقرأ",
+        "وارسم"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "كم أخاً ذكرت ياسمين؟ ما الشيء القريب من النافذة؟",
+      "a": "One brother. A table.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح مراجعة الكبير والصغير Q–Z",
+      "a": "اتبع اتجاه الكتابة من اليسار إلى اليمين. انتبه إلى أن Q وq يختلف فيهما شكل الذيل. مثال: Q–q، R–r، S–s، T–t، U–u، V–v، W–w، X–x، Y–y، Z–z.",
+      "keywords": [
+        "مراجعة",
+        "الكبير",
+        "والصغير"
+      ],
+      "unit": 7
+    },
+    {
+      "q": "أكمل: Q R __ T U __ W X Y __؛ ثم اكتب الشكل الصغير للأحرف الناقصة.",
+      "a": "S، V، Z؛ s، v، z.",
+      "keywords": [],
+      "unit": 7
+    },
+    {
+      "q": "اشرح لوحة تعارف",
+      "a": "تعارف مع زميل بجملتين، ثم بدّل الأدوار. استعمل اسماً تختاره للتدريب. مثال: What's your name? — I'm Lina. How old are you? — I'm seven.",
+      "keywords": [
+        "لوحة",
+        "تعارف"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "أعد تركيب الجملة: eight / I'm. ثم اختر السؤال عن الاسم.",
+      "a": "I'm eight. | What's your name?",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح أشياء في مكانها",
+      "a": "عند وصف شيء واحد استعمل There is، وعند وصف أكثر من شيء استعمل There are. ميّز in عن on. مثال: There is a kite in the bag. There are three pencils on the desk.",
+      "keywords": [
+        "أشياء",
+        "مكانها"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "أكمل: There ___ two books in the bag. ثم ترجم on the desk.",
+      "a": "are؛ على المكتب.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح قراءة قصيرة: حديقة وسرير",
+      "a": "اقرأ القصة وجاوب عن كل تفصيل دون تخمين. هذه قصة تدريب جديدة. مثال: Sami has a green bag. There is a toy tiger in the bag. At home, the tiger is on the bed.",
+      "keywords": [
+        "قراءة",
+        "قصيرة",
+        "حديقة",
+        "وسرير"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "من صاحب الحقيبة؟ ما لونها؟ أين النمر اللعبة في البيت؟",
+      "a": "Sami. Green. On the bed.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح تحدي الحروف والأعداد",
+      "a": "راجع الحروف مرتبة. عند كتابة حرف اختر شكله الكبير أو الصغير بحسب المطلوب. راجع الأعداد من one إلى ten. مثال: a/A؛ t/T؛ z/Z. عدد الأقلام هنا: ● ● ● ● ● ● = six.",
+      "keywords": [
+        "تحدي",
+        "الحروف",
+        "والأعداد"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "اكتب الصغير من Q وW، والكبير من j وb. اكتب بالإنكليزية رقم 9.",
+      "a": "q، w؛ J، B؛ nine.",
+      "keywords": [],
+      "unit": 8
+    },
+    {
+      "q": "اشرح اختبار ختامي مختصر",
+      "a": "تجربة شفوية: اطلب من شخص قراءة السؤال دون عرض الحل. حدّد ثلاث مهارات أتقنتها ومهارة تراجعها. مثال: إذا سمعت Where's the pen? فالمطلوب مكان لا لون.",
+      "keywords": [
+        "اختبار",
+        "ختامي",
+        "مختصر"
+      ],
+      "unit": 8
+    },
+    {
+      "q": "اختر: my ___ للأنف (nose / leg). أجب بـ Yes أو No: عند الإشارة إلى مسطرة، Is it a ruler? املأ: There ___ one green bag.",
+      "a": "nose؛ Yes؛ is.",
+      "keywords": [],
+      "unit": 8
+    }
+  ],
+  "sources": [
+    {
+      "title": "English for Iraq، كتاب الطالب للأول الابتدائي؛ فهرس الوحدات ص. ٤–٥؛ Garnet ووزارة التربية العراقية، طبعة منقحة 2021 (نسخة مصوّرة)",
+      "url": "https://madrasa.me/files/posts/2025-10-04_81759568202.pdf#page=4"
+    }
+  ]
+}

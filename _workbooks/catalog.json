@@ -1,0 +1,78 @@
+{
+  "legacy": [
+    {
+      "grade": "primary-6",
+      "slug": "math",
+      "title": "الرياضيات",
+      "description": "شرح وتمارين محلولة.",
+      "file": "math6.html"
+    },
+    {
+      "grade": "primary-6",
+      "slug": "science",
+      "title": "العلوم",
+      "description": "تمهيد و١١ فصلاً مع مفتاح الإجابات.",
+      "file": "science6.html"
+    },
+    {
+      "grade": "primary-6",
+      "slug": "social-studies",
+      "title": "الاجتماعيات",
+      "description": "دفتر مراجعة وتطبيق على الخريطة.",
+      "file": "social6.html"
+    },
+    {
+      "grade": "primary-6",
+      "slug": "arabic-grammar",
+      "title": "قواعد اللغة العربية",
+      "description": "دروس في الإعراب والتطبيق مع الحلول.",
+      "file": "arabic-grammar6.html"
+    },
+    {
+      "grade": "primary-6",
+      "slug": "english",
+      "title": "اللغة الإنكليزية",
+      "description": "تدريبات تأسيسية مع الحلول، لا تُعرض كملزمة مكتملة المنهج.",
+      "file": "english6-practice.html"
+    },
+    {
+      "grade": "primary-6",
+      "slug": "islamic-education",
+      "title": "التربية الإسلامية",
+      "description": "النسخة الموسّعة من الإسلامية.",
+      "file": "islamic6-book.html"
+    }
+  ],
+  "published": [
+    {
+      "grade": "primary-1",
+      "slug": "english",
+      "pages": 21,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-1",
+      "slug": "math",
+      "pages": 22,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-1",
+      "slug": "science",
+      "pages": 16,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-1",
+      "slug": "ethics",
+      "pages": 7,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-1",
+      "slug": "islamic",
+      "pages": 9,
+      "ratingRegistered": true
+    }
+  ]
+}
