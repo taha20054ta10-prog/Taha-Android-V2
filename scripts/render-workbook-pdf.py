@@ -15,8 +15,8 @@ body=f'''<!doctype html><html lang="ar" dir="rtl"><meta charset=utf-8><title>{ti
 <div class="credit">إعداد وإشراف: <strong>طه علي الزرجاوي</strong><br>المنفّذ والناشر: <strong>طه أندرويد</strong></div></section>
 <section><header><small>دليل الطالب</small><h2>فهرس الملزمة</h2></header><p>اقرأ الفكرة، تابع المثال، وحاول حل التدريب قبل فتح مفتاح الإجابات.</p><ol>'''
 for u in d['units']: body+=f'<li>{e(u["title"])}</li>'
-body+=f'</ol><p class=small>{e(d.get("edition_note","ملزمة تعليمية أصلية مساندة، وليست نسخة من الكتاب المدرسي."))}</p><h3>مرجع ترتيب المنهج</h3><ul>'
-for s in d.get('sources',[]): body+=f'<li><a href="{html.escape(s["url"],quote=True)}">{e(s["title"])}</a></li>'
+body+=f'</ol><p class=small>{e(d.get("edition_note","ملزمة تعليمية أصلية مساندة، وليست نسخة من الكتاب المدرسي."))}</p><ul>'
+for s in (d.get('sources',[]) if d.get('public_sources',True) else []): body+=f'<li><a href="{html.escape(s["url"],quote=True)}">{e(s["title"])}</a></li>'
 body+='</ul></section>'
 answers=[]
 for i,u in enumerate(d['units'],1):

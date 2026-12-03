@@ -76,6 +76,12 @@
     },
     {
       "grade": "primary-2",
+      "slug": "math",
+      "pages": 28,
+      "ratingRegistered": true
+    },
+    {
+      "grade": "primary-2",
       "slug": "islamic",
       "pages": 12,
       "ratingRegistered": true
@@ -100,8 +106,8 @@
     },
     {
       "grade": "primary-2",
-      "slug": "math",
-      "pages": 28,
+      "slug": "arabic",
+      "pages": 22,
       "ratingRegistered": true
     }
   ]
