@@ -37,7 +37,7 @@ class Element{
   append(...children){this.children.push(...children);}
   replaceChildren(...children){this.children=children;}
   addEventListener(type,fn){this.handlers[type]=fn;}
-  dispatch(type){this.handlers[type]?.();}
+  dispatch(type){this.handlers[type]?.({button:0,preventDefault(){}});}
   setAttribute(){}
   scrollIntoView(){}
   focus(){}
