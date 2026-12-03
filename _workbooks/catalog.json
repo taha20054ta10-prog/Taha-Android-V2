@@ -48,97 +48,241 @@
       "grade": "primary-1",
       "slug": "english",
       "pages": 21,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-1",
       "slug": "math",
       "pages": 22,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-1",
       "slug": "science",
       "pages": 16,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-1",
       "slug": "ethics",
       "pages": 7,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-1",
       "slug": "islamic",
       "pages": 9,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-2",
       "slug": "math",
       "pages": 28,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-2",
       "slug": "islamic",
       "pages": 12,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-2",
       "slug": "ethics",
       "pages": 7,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-2",
       "slug": "science",
       "pages": 17,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-2",
       "slug": "english",
       "pages": 21,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-2",
       "slug": "arabic",
       "pages": 22,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-3",
       "slug": "islamic",
       "pages": 14,
-      "ratingRegistered": true
-    },
-    {
-      "grade": "primary-3",
-      "slug": "science",
-      "pages": 16,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-3",
       "slug": "arabic",
       "pages": 26,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-3",
       "slug": "math",
       "pages": 24,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     },
     {
       "grade": "primary-3",
       "slug": "english",
       "pages": 21,
-      "ratingRegistered": true
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-4",
+      "slug": "math",
+      "pages": 25,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-4",
+      "slug": "english",
+      "pages": 21,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-4",
+      "slug": "islamic",
+      "pages": 14,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-4",
+      "slug": "grammar",
+      "pages": 11,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-4",
+      "slug": "social",
+      "pages": 16,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-5",
+      "slug": "science",
+      "pages": 16,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-5",
+      "slug": "english",
+      "pages": 21,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-5",
+      "slug": "islamic",
+      "pages": 14,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-4",
+      "slug": "arabic",
+      "pages": 21,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-5",
+      "slug": "social",
+      "pages": 20,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-5",
+      "slug": "math",
+      "pages": 24,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-3",
+      "slug": "science",
+      "pages": 16,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-4",
+      "slug": "science",
+      "pages": 18,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-5",
+      "slug": "grammar",
+      "pages": 8,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "primary-5",
+      "slug": "arabic",
+      "pages": 26,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     }
   ]
 }
