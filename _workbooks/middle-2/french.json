@@ -1,0 +1,582 @@
+{
+  "title": "ملزمة اللغة الفرنسية",
+  "description": "ملزمة اللغة الفرنسية للثاني المتوسط للمدارس التي تدرّسها، مع قراءات أصلية وتدريبات محلولة.",
+  "edition": "ملزمة A1 أصلية للمدارس التي تدرّس الفرنسية، مبنية على كتاب الطالب Le français en Irak  -  Cycle intermédiaire, 2e année، الطبعة الأولى ٢٠٢٥م / ١٤٤٧هـ. تقع في أربع وحدات أصليّة الشرح والتمارين والأسئلة والحلول؛ لا تستبدل كتاب الطالب ولا التسجيلات أو كتاب النشاط. توجيه ٢٠٢٦-٢٠٢٧ يخص المدارس التي تدرّس المادة.",
+  "units": [
+    {
+      "title": "الوحدة ١  /  Présentons nos amis !",
+      "paragraphs": [
+        "أقدّم صديقاً أو قريباً: ami/ amie صديق/صديقة، camarade زميل/زميلة، proche شخص مقرّب. C’est mon ami / C’est mon amie. في الحديث عنه: Il s’appelle ...، Il a ... ans، Il est ...، Il aime ...؛ للمؤنث: Elle s’appelle ...، Elle a ... ans، Elle est ...، Elle aime ... . استعمال mon amie بسبب البدء بصوت متحرّك لا لأن amie مذكّر.",
+        "مثال: C’est mon amie Zina. Elle a treize ans. Elle est irakienne et elle aime le cinéma.",
+        "أصف الشكل والطول: grand/grande طويل/طويلة، petit/petite قصير/قصيرة عند الحديث عن القامة، de taille moyenne متوسط القامة. نستعمل Il est/Elle est قبل وصف الطول. للعين والشعر نستعمل Il a/Elle a: les yeux bruns عيون بنّية، les cheveux courts شعر قصير.",
+        "مثال: Il est de taille moyenne. Elle est grande et elle a les cheveux courts.",
+        "أصف الشخصية وأميّز المذكر والمؤنث: gentil/gentille لطيف/لطيفة؛ drôle مرح/مرحة؛ sociable اجتماعي/اجتماعية. بعض الصفات يتغيّر آخرها، وغيرها يبقى كما هو. أدوات غير المعرّف: un مع مذكّر وune مع مؤنث، مثل un garçon وune fille. ما سؤال الوصف؟ Comment est-il ? أو Comment est-elle ?",
+        "مثال: Elle est gentille et sociable. Il est drôle. C’est une fille sociable.",
+        "الهواية والجنسية: le cinéma السينما، la natation السباحة، le ping-pong تنس الطاولة، la peinture الرسم بالألوان، la lecture القراءة، la musique الموسيقى. صفات الجنسيات: canadien/canadienne، marocain/marocaine، libanais/libanaise، belge للاثنين. نقول Il/Elle aime أو adore أو déteste ومع النفي n’aime pas.",
+        "مثال: Elle est canadienne. Elle adore le ping-pong, mais elle n’aime pas le cinéma.",
+        "قراءة أصلية: لعبة التعرّف إلى الصديق: اقرأ وصف شخصين. استخرج العمر والهواية والصفة، ولا تنسب إلى الواحد وصف الآخر.",
+        "مثال: J’ai deux amis dans ma classe. Maya a treize ans. Elle est petite, drôle et sociable. Elle adore la peinture. Karim a quatorze ans. Il est de taille moyenne. Il est gentil et il aime la natation. Aujourd’hui, je présente Karim à Maya.",
+        "مهمّة: قدِّم شخصيةً من دون ذكر اسمها: اكتب ثلاثة أدلّة فقط: العمر، صفتان، وهواية. اسأل Qui est-ce ? واختر اسماً خيالياً عند تقديم الجواب. استمع إلى وصف الزميل واذكر ما ساعدك في التخمين.",
+        "مثال: Elle a quatorze ans. Elle est grande et gentille. Elle aime le cinéma. Qui est-ce ?  -  C’est Nadia."
+      ],
+      "exercises": [
+        {
+          "q": "قدّم رامي: عمره ١٤، عراقي، ويحب القراءة. قدّم سلمى: عمرها ١٢ وتحب الموسيقى.",
+          "a": "C’est mon ami Rami. Il a quatorze ans. Il est irakien et il aime la lecture. | C’est mon amie Salma. Elle a douze ans et elle aime la musique."
+        },
+        {
+          "q": "اختر grand/grande: Leïla est ___. اكتب أن رامي متوسط القامة وله شعر قصير.",
+          "a": "grande. Rami est de taille moyenne. Il a les cheveux courts."
+        },
+        {
+          "q": "حوّل إلى المؤنث: Il est grand et gentil. ثم اكتب أن نور مرحة واجتماعية.",
+          "a": "Elle est grande et gentille. Nour est drôle et sociable."
+        },
+        {
+          "q": "اكتب أن الفتاة لبنانية وتحب السباحة جداً، وأن الولد مغربي يكره تنس الطاولة.",
+          "a": "Elle est libanaise et elle adore la natation. Il est marocain et il déteste le ping-pong."
+        },
+        {
+          "q": "1. Quel âge a Maya ? 2. Comment est-elle ? 3. Quelle activité Karim aime-t-il ? 4. Qui est de taille moyenne ?",
+          "a": "1. Elle a treize ans. 2. Elle est petite, drôle et sociable. 3. Il aime la natation. 4. Karim."
+        },
+        {
+          "q": "صِف فتىً خيالياً عمره ١٣، مرحاً وقصيراً، ويحب تنس الطاولة. اسأل «من هذا؟» ثم اكتب جواباً ممكناً.",
+          "a": "Il a treize ans. Il est petit et drôle. Il aime le ping-pong. Qui est-ce ?  -  C’est Amir."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  Découvrons les animaux !",
+      "paragraphs": [
+        "الحيوانات الأليفة وصغارها: un chat قطّ، un chien كلب، un oiseau طائر، une tortue سلحفاة، un poisson سمكة، un hamster هامستر، un lapin أرنب، un perroquet ببغاء. chaton هرّ صغير، chiot جرو، lapereau أرنب صغير. حيوان أليف: animal de compagnie.",
+        "مثال: C’est un chaton, le petit du chat. Le chiot est le petit du chien.",
+        "السؤال عن الامتلاك والنفي: As-tu un animal de compagnie ? أو Est-ce que tu as un animal de compagnie ? . مع الإثبات J’ai un/une ...؛ مع النفي Je n’ai pas de ... أو d’ قبل صوت متحرّك. للغائب: Il/Elle a ...، Il/Elle n’a pas ... .",
+        "مثال: As-tu un lapin ?  -  Non, je n’ai pas de lapin. J’ai une tortue.",
+        "ما الحيوان الذي أرغب فيه؟: J’aimerais avoir ... تعني «أودّ أن يكون عندي ...»، Il aimerait / Elle aimerait للغائب. للسؤال: Quel animal aimerais-tu avoir ? وللنفي: Je n’aimerais pas avoir de/d’ ... . يحسن الفصل بين الرغبة والواقع: عندي قط، وأود لو كان عندي أرنب أيضاً.",
+        "مثال: J’ai un chat. J’aimerais avoir un lapin. Elle aimerait avoir un poisson.",
+        "الحركة والطعام والوصف: courir يركض → il court؛ sauter يقفز → il saute؛ nager يسبح → il nage؛ marcher يمشي → il marche؛ voler يطير → il vole؛ galoper يعدو مثل الحصان. manger يأكل: du / de la / des بحسب الاسم. صغير petit/petite، أسود noir/noire، أبيض blanc/blanche. مثال لغوي لا تعليمات للعناية بالحيوان.",
+        "مثال: Le chien court. Le poisson nage. L’oiseau vole et il mange des graines.",
+        "قطعة أصلية: أرنب ياسمين: حلّ الفراغات من النص وحدّد أيّ معلومة تتعلق بحيوان موجود وأيّها برغبة. هذه قراءة تدريبية جديدة.",
+        "مثال: Yasmin a un petit lapin blanc. Il s’appelle Moka. Il saute dans un grand espace et il mange du foin. Son ami Nabil n’a pas d’animal, mais il aimerait avoir un oiseau. Il aime écouter les oiseaux dans le jardin.",
+        "مهمّة: بطاقة حيوان خيالي: أعدّ بطاقة تصف النوع، الاسم الخيالي والمظهر والحركة. اكتب سؤالين لصديق عن الامتلاك والحركة. لا تحوّل الوصف إلى وصفة للعناية؛ المسؤولية عن الحيوان أكبر من وصفه في تمرين.",
+        "مثال: Nom : Lulu. Animal : une tortue. Elle est petite. Elle marche lentement. As-tu une tortue ? Comment se déplace-t-elle ?"
+      ],
+      "exercises": [
+        {
+          "q": "سمِّ الصغير لكلّ من chat وchien وlapin. اختر un أو une: ___ tortue؛ ___ perroquet.",
+          "a": "chaton؛ chiot؛ lapereau. | une tortue؛ un perroquet."
+        },
+        {
+          "q": "حَوّل للنفي: Elle a un chien. J’ai un oiseau. اسأل صديقاً هل عنده حيوان أليف ثم أجب بالنفي.",
+          "a": "Elle n’a pas de chien. Je n’ai pas d’oiseau. As-tu un animal de compagnie ?  -  Non, je n’ai pas d’animal de compagnie."
+        },
+        {
+          "q": "صِف رغبة ليلى في ببغاء، وقل إنك لا ترغب في اقتناء سمكة. ثم اكتب السؤال المفتوح عن الحيوان المرغوب.",
+          "a": "Leïla aimerait avoir un perroquet. Je n’aimerais pas avoir de poisson. Quel animal aimerais-tu avoir ?"
+        },
+        {
+          "q": "أكمل (vole/nage/saute): Le poisson ___. L’oiseau ___. Le lapin ___. صِف سلحفاة صغيرة.",
+          "a": "nage؛ vole؛ saute. C’est une petite tortue."
+        },
+        {
+          "q": "1. Quel animal Yasmin a-t-elle ? 2. Quelle est sa couleur ? 3. Comment se déplace-t-il dans le texte ? 4. Quel animal Nabil aimerait-il avoir ?",
+          "a": "1. Un lapin. 2. Il est blanc. 3. Il saute. 4. Un oiseau."
+        },
+        {
+          "q": "صِغ بطاقة لكلب بني يُدعى نونو ويركض. اسأل هل عند زميلك كلب.",
+          "a": "Animal : un chien. Nom : Nono. Il est brun et il court. As-tu un chien ?"
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  Allons en classe !",
+      "paragraphs": [
+        "في الصف والحقيبة والمقلمة: un tableau blanc سبورة بيضاء، une armoire خزانة، un bureau مكتب، un ordinateur حاسوب، une poubelle سلّة مهملات؛ un cartable حقيبة مدرسية، une trousse مقلمة، un cahier دفتر، un manuel كتاب مدرسي، un stylo قلم حبر، une gomme ممحاة، une règle مسطرة، un taille-crayon مبراة. احفظ الأداة مع الكلمة.",
+        "مثال: Dans ma trousse, il y a un stylo, une gomme et une règle.",
+        "الوجود وعدم الوجود: Il y a + un/une/des + اسم، وIl n’y a pas de/d’ + اسم. لا تستبدل de بـ un/une في النفي المعتاد. للاستفهام: Qu’y a-t-il dans le cartable ? أو Est-ce qu’il y a un cahier ? . نستعمل dans للدلالة على مكان داخل شيء.",
+        "مثال: Il y a des chaises dans la classe. Il n’y a pas d’ordinateur dans la classe.",
+        "المواد ووسائل السؤال عنها: le français فرنسي، les mathématiques رياضيات، l’histoire-géographie تاريخ وجغرافيا، les sciences علوم، l’éducation physique تربية رياضية، les arts plastiques فنون تشكيلية. سؤال: Quelle est ta matière préférée ? جواب: Ma matière préférée, c’est le français. بعد cours نستخدم de/d’: cours de français، cours d’histoire.",
+        "مثال: Ma matière préférée, ce sont les mathématiques. J’ai un cours d’histoire.",
+        "ماذا نفعل في الدرس؟: lire: je lis، il lit، nous lisons، ils lisent. écrire: j’écris، elle écrit، nous écrivons، elles écrivent. calculer: je calcule، il calcule، nous calculons، ils calculent. faire: je fais، il fait، nous faisons، ils font. تُكتب نهايات الجمع ولو لم تُنطق جميعها.",
+        "مثال: En cours de français, nous lisons et nous écrivons. En mathématiques, ils calculent. Elle fait du sport.",
+        "قطعة أصلية: صندوق الصف: استخرج الأدوات الموجودة وغير الموجودة، ثم اربط النشاط بالمادة المذكورة. لا تستنتج أدوات أخرى من الصور.",
+        "مثال: Voici la classe de Rami. Il y a un tableau blanc et des chaises, mais il n’y a pas d’ordinateur. Dans le cartable de Rami, il y a deux cahiers et une trousse. Il aime les mathématiques : en classe, il calcule. Son amie Nour préfère le français : elle lit et elle écrit.",
+        "مهمّة: أصف صفّي: في ثلاثة أسطر اذكر شيئين موجودين، شيئاً غير موجود، ومادة تحبها وما تفعله فيها. اقرأ الوصف لزميلك، واجعله يحدّد أدواتك من النص دون النظر إلى الرسم.",
+        "مثال: Dans ma classe, il y a des tables et un tableau. Il n’y a pas d’armoire. J’aime le français : je lis des histoires."
+      ],
+      "exercises": [
+        {
+          "q": "صنّف هذه الكلمات بين الصف والمقلمة: un tableau blanc، une gomme، un bureau، un stylo. اكتب مثالاً واحداً لما تجده في الحقيبة.",
+          "a": "Classe : un tableau blanc, un bureau. Trousse : une gomme, un stylo. Dans mon cartable, il y a un cahier."
+        },
+        {
+          "q": "انفِ: Il y a un ordinateur. Il y a des crayons. ثم اسأل إن كان في الحقيبة دفتر واحد.",
+          "a": "Il n’y a pas d’ordinateur. Il n’y a pas de crayons. Est-ce qu’il y a un cahier dans le cartable ?"
+        },
+        {
+          "q": "اذكر الفرنسية بوصفها مادتك المفضّلة؛ اكتب «عندي درس تاريخ» و«عندي درس علوم».",
+          "a": "Ma matière préférée, c’est le français. J’ai un cours d’histoire. J’ai un cours de sciences."
+        },
+        {
+          "q": "صرّف: Lina ___ (lire). Nous ___ (écrire). Les élèves ___ (faire) du sport. ثم اكتب ماذا نفعل في الرياضيات.",
+          "a": "lit؛ écrivons؛ font. En mathématiques, nous calculons."
+        },
+        {
+          "q": "1. Est-ce qu’il y a un ordinateur ? 2. Combien de cahiers a Rami ? 3. Que fait-il en mathématiques ? 4. Quelle matière Nour préfère-t-elle ?",
+          "a": "1. Non, il n’y a pas d’ordinateur. 2. Deux cahiers. 3. Il calcule. 4. Le français."
+        },
+        {
+          "q": "اكتب فقرة بوجود مكتب وسبّورة، وعدم وجود حاسوب، وحب الرياضيات والحساب.",
+          "a": "Dans ma classe, il y a un bureau et un tableau. Il n’y a pas d’ordinateur. J’aime les mathématiques : je calcule."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  Organisons notre emploi du temps !",
+      "paragraphs": [
+        "أيام الأسبوع والسؤال عن اليوم: lundi الاثنين، mardi الثلاثاء، mercredi الأربعاء، jeudi الخميس، vendredi الجمعة، samedi السبت، dimanche الأحد. تُكتب أسماء الأيام بحروف صغيرة عادة. Aujourd’hui, quel jour sommes-nous ? صيغة مدرسية؛ Quel jour est-on ? بديل شائع. Nous sommes ... أو On est ... مع اسم اليوم.",
+        "مثال: Quel jour sommes-nous ?  -  Nous sommes mardi. Aujourd’hui, on est jeudi.",
+        "أسأل عن الساعة وأقرأها: Quelle heure est-il ? وIl est ... لضبط الساعة. une heure بالمفرد، deux heures بالجمع. 12:00 midi؛ 00:00 minuit؛ 08:15 huit heures quinze أو huit heures et quart؛ 08:30 huit heures trente أو huit heures et demie. 13:30 treize heures trente في جدول ٢٤ ساعة.",
+        "مثال: Il est sept heures quarante-cinq. Il est treize heures trente. Le cours commence à huit heures.",
+        "أقرأ الجدول وأربط اليوم بالمادة: emploi du temps جدول الدروس، matière مادة، cours درس، récréation استراحة. نكتب cours de français وcours d’éducation physique، وفي الجدول الفرنسي قد نقابل SVT (sciences de la vie et de la Terre) وEPS (éducation physique et sportive). لا تفترض أن ترتيب المواد الفرنسي يطابق المدرسة العراقية.",
+        "مثال: Quel jour as-tu cours d’arts plastiques ?  -  J’ai cours d’arts plastiques le mardi à quatorze heures.",
+        "أبني يوماً مثالياً: le matin صباحاً، à midi ظهراً، l’après-midi بعد الظهر، le soir مساءً. للوقت المحدّد استخدم à، وللتكرار chaque + يوم. للترتيب: d’abord أولاً، ensuite ثم، enfin أخيراً. أضف وقت الاستراحة لكل جدول خيالي.",
+        "مثال: D’abord, j’ai cours de français à huit heures. Ensuite, j’ai une récréation à dix heures. Enfin, je lis à midi.",
+        "قطعة أصلية: جدول فيه لقاء: اقرأ مرة للبحث عن اليوم، ثم استخرج الساعة والمادة. انتبه إلى الاختلاف بين 08:00 و18:00 وبين الفصل واللقاء خارج الفصل.",
+        "مثال: Aujourd’hui, nous sommes jeudi. Sami a cours de français à huit heures et de mathématiques à neuf heures trente. La récréation commence à dix heures trente. L’après-midi, il lit à la bibliothèque. Il rencontre son amie Aya à seize heures quinze, devant le collège.",
+        "مراجعة ختامية بجدول محادثة: كوّن سؤالين عن توقيتين، وجملة عن مادة، وجملة عن وصف شخص أو حيوان. استعمل الفرق الأساسي: Il est للساعة؛ J’ai cours للمادة؛ Il a للإخبار عن عمر أو ملكية؛ Il est grand للصفة.",
+        "مثال: Quelle heure est-il ?  -  Il est huit heures. Quel jour as-tu cours de français ?  -  Le lundi. Mon ami a treize ans. Il a un petit chat."
+      ],
+      "exercises": [
+        {
+          "q": "اكتب اسم اليوم الذي يلي mardi. اسأل عن اليوم وأجب بأنه الجمعة. اكتب «كل اثنين».",
+          "a": "mercredi. Quel jour sommes-nous ?  -  Nous sommes vendredi. | Chaque lundi."
+        },
+        {
+          "q": "اقرأ 09:15 و14:30 و12:00. اختر À quelle heure/Quelle heure est-il: ___ commence le cours ?",
+          "a": "neuf heures quinze (ou neuf heures et quart)؛ quatorze heures trente؛ midi. | À quelle heure commence le cours ?"
+        },
+        {
+          "q": "في جدول خيالي: الثلاثاء فرنسي 08:00؛ الخميس رياضيات 10:30؛ الجمعة علوم 09:15. اسأل عن يوم العلوم وساعة الرياضيات ثم أجب.",
+          "a": "Quel jour as-tu cours de sciences ?  -  Le vendredi. À quelle heure as-tu cours de mathématiques ?  -  À dix heures trente."
+        },
+        {
+          "q": "اكتب ثلاثة أحداث ليومك المثالي: رياضة 08:00، استراحة 10:00، قراءة 14:15.",
+          "a": "D’abord, j’ai cours d’éducation physique à huit heures. Ensuite, j’ai une récréation à dix heures. Enfin, je lis à quatorze heures quinze."
+        },
+        {
+          "q": "1. Quel jour sommes-nous ? 2. À quelle heure est le cours de mathématiques ? 3. Où Sami lit-il ? 4. À quelle heure retrouve-t-il Aya ?",
+          "a": "1. Jeudi. 2. À neuf heures trente. 3. À la bibliothèque. 4. À seize heures quinze."
+        },
+        {
+          "q": "في الجدول: فنون يوم السبت الساعة 11:00 ورياضيات يوم الأحد الساعة 09:15. اسأل عن موعد الفنون وأجب. ثم اكتب أن صديقك طويل ولديه قطة صغيرة.",
+          "a": "Quand as-tu cours d’arts plastiques ?  -  Le samedi à onze heures. Mon ami est grand et il a un petit chat."
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "اشرح أقدّم صديقاً أو قريباً",
+      "a": "ami/ amie صديق/صديقة، camarade زميل/زميلة، proche شخص مقرّب. C’est mon ami / C’est mon amie. في الحديث عنه: Il s’appelle ...، Il a ... ans، Il est ...، Il aime ...؛ للمؤنث: Elle s’appelle ...، Elle a ... ans، Elle est ...، Elle aime ... . استعمال mon amie بسبب البدء بصوت متحرّك لا لأن amie مذكّر. مثال: C’est mon amie Zina. Elle a treize ans. Elle est irakienne et elle aime le cinéma.",
+      "keywords": [
+        "أقد",
+        "صديقا",
+        "قريبا"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "قدّم رامي: عمره ١٤، عراقي، ويحب القراءة. قدّم سلمى: عمرها ١٢ وتحب الموسيقى.",
+      "a": "C’est mon ami Rami. Il a quatorze ans. Il est irakien et il aime la lecture. | C’est mon amie Salma. Elle a douze ans et elle aime la musique.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح أصف الشكل والطول",
+      "a": "grand/grande طويل/طويلة، petit/petite قصير/قصيرة عند الحديث عن القامة، de taille moyenne متوسط القامة. نستعمل Il est/Elle est قبل وصف الطول. للعين والشعر نستعمل Il a/Elle a: les yeux bruns عيون بنّية، les cheveux courts شعر قصير. مثال: Il est de taille moyenne. Elle est grande et elle a les cheveux courts.",
+      "keywords": [
+        "أصف",
+        "الشكل",
+        "والطول"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اختر grand/grande: Leïla est ___. اكتب أن رامي متوسط القامة وله شعر قصير.",
+      "a": "grande. Rami est de taille moyenne. Il a les cheveux courts.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح أصف الشخصية وأميّز المذكر والمؤنث",
+      "a": "gentil/gentille لطيف/لطيفة؛ drôle مرح/مرحة؛ sociable اجتماعي/اجتماعية. بعض الصفات يتغيّر آخرها، وغيرها يبقى كما هو. أدوات غير المعرّف: un مع مذكّر وune مع مؤنث، مثل un garçon وune fille. ما سؤال الوصف؟ Comment est-il ? أو Comment est-elle ? مثال: Elle est gentille et sociable. Il est drôle. C’est une fille sociable.",
+      "keywords": [
+        "أصف",
+        "الشخصية",
+        "وأمي",
+        "المذكر",
+        "والمؤنث"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "حوّل إلى المؤنث: Il est grand et gentil. ثم اكتب أن نور مرحة واجتماعية.",
+      "a": "Elle est grande et gentille. Nour est drôle et sociable.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الهواية والجنسية",
+      "a": "le cinéma السينما، la natation السباحة، le ping-pong تنس الطاولة، la peinture الرسم بالألوان، la lecture القراءة، la musique الموسيقى. صفات الجنسيات: canadien/canadienne، marocain/marocaine، libanais/libanaise، belge للاثنين. نقول Il/Elle aime أو adore أو déteste ومع النفي n’aime pas. مثال: Elle est canadienne. Elle adore le ping-pong, mais elle n’aime pas le cinéma.",
+      "keywords": [
+        "الهواية",
+        "والجنسية"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب أن الفتاة لبنانية وتحب السباحة جداً، وأن الولد مغربي يكره تنس الطاولة.",
+      "a": "Elle est libanaise et elle adore la natation. Il est marocain et il déteste le ping-pong.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح قراءة أصلية: لعبة التعرّف إلى الصديق",
+      "a": "اقرأ وصف شخصين. استخرج العمر والهواية والصفة، ولا تنسب إلى الواحد وصف الآخر. مثال: J’ai deux amis dans ma classe. Maya a treize ans. Elle est petite, drôle et sociable. Elle adore la peinture. Karim a quatorze ans. Il est de taille moyenne. Il est gentil et il aime la natation. Aujourd’hui, je présente Karim à Maya.",
+      "keywords": [
+        "قراءة",
+        "أصلية",
+        "لعبة",
+        "التعر",
+        "إلى",
+        "الصديق"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "1. Quel âge a Maya ? 2. Comment est-elle ? 3. Quelle activité Karim aime-t-il ? 4. Qui est de taille moyenne ?",
+      "a": "1. Elle a treize ans. 2. Elle est petite, drôle et sociable. 3. Il aime la natation. 4. Karim.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح مهمّة: قدِّم شخصيةً من دون ذكر اسمها",
+      "a": "اكتب ثلاثة أدلّة فقط: العمر، صفتان، وهواية. اسأل Qui est-ce ? واختر اسماً خيالياً عند تقديم الجواب. استمع إلى وصف الزميل واذكر ما ساعدك في التخمين. مثال: Elle a quatorze ans. Elle est grande et gentille. Elle aime le cinéma. Qui est-ce ?  -  C’est Nadia.",
+      "keywords": [
+        "مهم",
+        "شخصية",
+        "دون",
+        "ذكر",
+        "اسمها"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "صِف فتىً خيالياً عمره ١٣، مرحاً وقصيراً، ويحب تنس الطاولة. اسأل «من هذا؟» ثم اكتب جواباً ممكناً.",
+      "a": "Il a treize ans. Il est petit et drôle. Il aime le ping-pong. Qui est-ce ?  -  C’est Amir.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح الحيوانات الأليفة وصغارها",
+      "a": "un chat قطّ، un chien كلب، un oiseau طائر، une tortue سلحفاة، un poisson سمكة، un hamster هامستر، un lapin أرنب، un perroquet ببغاء. chaton هرّ صغير، chiot جرو، lapereau أرنب صغير. حيوان أليف: animal de compagnie. مثال: C’est un chaton, le petit du chat. Le chiot est le petit du chien.",
+      "keywords": [
+        "الحيوانات",
+        "الأليفة",
+        "وصغارها"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "سمِّ الصغير لكلّ من chat وchien وlapin. اختر un أو une: ___ tortue؛ ___ perroquet.",
+      "a": "chaton؛ chiot؛ lapereau. | une tortue؛ un perroquet.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح السؤال عن الامتلاك والنفي",
+      "a": "As-tu un animal de compagnie ? أو Est-ce que tu as un animal de compagnie ? . مع الإثبات J’ai un/une ...؛ مع النفي Je n’ai pas de ... أو d’ قبل صوت متحرّك. للغائب: Il/Elle a ...، Il/Elle n’a pas ... . مثال: As-tu un lapin ?  -  Non, je n’ai pas de lapin. J’ai une tortue.",
+      "keywords": [
+        "السؤال",
+        "الامتلاك",
+        "والنفي"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "حَوّل للنفي: Elle a un chien. J’ai un oiseau. اسأل صديقاً هل عنده حيوان أليف ثم أجب بالنفي.",
+      "a": "Elle n’a pas de chien. Je n’ai pas d’oiseau. As-tu un animal de compagnie ?  -  Non, je n’ai pas d’animal de compagnie.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح ما الحيوان الذي أرغب فيه؟",
+      "a": "J’aimerais avoir ... تعني «أودّ أن يكون عندي ...»، Il aimerait / Elle aimerait للغائب. للسؤال: Quel animal aimerais-tu avoir ? وللنفي: Je n’aimerais pas avoir de/d’ ... . يحسن الفصل بين الرغبة والواقع: عندي قط، وأود لو كان عندي أرنب أيضاً. مثال: J’ai un chat. J’aimerais avoir un lapin. Elle aimerait avoir un poisson.",
+      "keywords": [
+        "الحيوان",
+        "الذي",
+        "أرغب",
+        "فيه"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "صِف رغبة ليلى في ببغاء، وقل إنك لا ترغب في اقتناء سمكة. ثم اكتب السؤال المفتوح عن الحيوان المرغوب.",
+      "a": "Leïla aimerait avoir un perroquet. Je n’aimerais pas avoir de poisson. Quel animal aimerais-tu avoir ?",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الحركة والطعام والوصف",
+      "a": "courir يركض → il court؛ sauter يقفز → il saute؛ nager يسبح → il nage؛ marcher يمشي → il marche؛ voler يطير → il vole؛ galoper يعدو مثل الحصان. manger يأكل: du / de la / des بحسب الاسم. صغير petit/petite، أسود noir/noire، أبيض blanc/blanche. مثال لغوي لا تعليمات للعناية بالحيوان. مثال: Le chien court. Le poisson nage. L’oiseau vole et il mange des graines.",
+      "keywords": [
+        "الحركة",
+        "والطعام",
+        "والوصف"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "أكمل (vole/nage/saute): Le poisson ___. L’oiseau ___. Le lapin ___. صِف سلحفاة صغيرة.",
+      "a": "nage؛ vole؛ saute. C’est une petite tortue.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح قطعة أصلية: أرنب ياسمين",
+      "a": "حلّ الفراغات من النص وحدّد أيّ معلومة تتعلق بحيوان موجود وأيّها برغبة. هذه قراءة تدريبية جديدة. مثال: Yasmin a un petit lapin blanc. Il s’appelle Moka. Il saute dans un grand espace et il mange du foin. Son ami Nabil n’a pas d’animal, mais il aimerait avoir un oiseau. Il aime écouter les oiseaux dans le jardin.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "أرنب",
+        "ياسمين"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "1. Quel animal Yasmin a-t-elle ? 2. Quelle est sa couleur ? 3. Comment se déplace-t-il dans le texte ? 4. Quel animal Nabil aimerait-il avoir ?",
+      "a": "1. Un lapin. 2. Il est blanc. 3. Il saute. 4. Un oiseau.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح مهمّة: بطاقة حيوان خيالي",
+      "a": "أعدّ بطاقة تصف النوع، الاسم الخيالي والمظهر والحركة. اكتب سؤالين لصديق عن الامتلاك والحركة. لا تحوّل الوصف إلى وصفة للعناية؛ المسؤولية عن الحيوان أكبر من وصفه في تمرين. مثال: Nom : Lulu. Animal : une tortue. Elle est petite. Elle marche lentement. As-tu une tortue ? Comment se déplace-t-elle ?",
+      "keywords": [
+        "مهم",
+        "بطاقة",
+        "حيوان",
+        "خيالي"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "صِغ بطاقة لكلب بني يُدعى نونو ويركض. اسأل هل عند زميلك كلب.",
+      "a": "Animal : un chien. Nom : Nono. Il est brun et il court. As-tu un chien ?",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح في الصف والحقيبة والمقلمة",
+      "a": "un tableau blanc سبورة بيضاء، une armoire خزانة، un bureau مكتب، un ordinateur حاسوب، une poubelle سلّة مهملات؛ un cartable حقيبة مدرسية، une trousse مقلمة، un cahier دفتر، un manuel كتاب مدرسي، un stylo قلم حبر، une gomme ممحاة، une règle مسطرة، un taille-crayon مبراة. احفظ الأداة مع الكلمة. مثال: Dans ma trousse, il y a un stylo, une gomme et une règle.",
+      "keywords": [
+        "الصف",
+        "والحقيبة",
+        "والمقلمة"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "صنّف هذه الكلمات بين الصف والمقلمة: un tableau blanc، une gomme، un bureau، un stylo. اكتب مثالاً واحداً لما تجده في الحقيبة.",
+      "a": "Classe : un tableau blanc, un bureau. Trousse : une gomme, un stylo. Dans mon cartable, il y a un cahier.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح الوجود وعدم الوجود",
+      "a": "Il y a + un/une/des + اسم، وIl n’y a pas de/d’ + اسم. لا تستبدل de بـ un/une في النفي المعتاد. للاستفهام: Qu’y a-t-il dans le cartable ? أو Est-ce qu’il y a un cahier ? . نستعمل dans للدلالة على مكان داخل شيء. مثال: Il y a des chaises dans la classe. Il n’y a pas d’ordinateur dans la classe.",
+      "keywords": [
+        "الوجود",
+        "وعدم",
+        "الوجود"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "انفِ: Il y a un ordinateur. Il y a des crayons. ثم اسأل إن كان في الحقيبة دفتر واحد.",
+      "a": "Il n’y a pas d’ordinateur. Il n’y a pas de crayons. Est-ce qu’il y a un cahier dans le cartable ?",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح المواد ووسائل السؤال عنها",
+      "a": "le français فرنسي، les mathématiques رياضيات، l’histoire-géographie تاريخ وجغرافيا، les sciences علوم، l’éducation physique تربية رياضية، les arts plastiques فنون تشكيلية. سؤال: Quelle est ta matière préférée ? جواب: Ma matière préférée, c’est le français. بعد cours نستخدم de/d’: cours de français، cours d’histoire. مثال: Ma matière préférée, ce sont les mathématiques. J’ai un cours d’histoire.",
+      "keywords": [
+        "المواد",
+        "ووسائل",
+        "السؤال",
+        "عنها"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اذكر الفرنسية بوصفها مادتك المفضّلة؛ اكتب «عندي درس تاريخ» و«عندي درس علوم».",
+      "a": "Ma matière préférée, c’est le français. J’ai un cours d’histoire. J’ai un cours de sciences.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح ماذا نفعل في الدرس؟",
+      "a": "lire: je lis، il lit، nous lisons، ils lisent. écrire: j’écris، elle écrit، nous écrivons، elles écrivent. calculer: je calcule، il calcule، nous calculons، ils calculent. faire: je fais، il fait، nous faisons، ils font. تُكتب نهايات الجمع ولو لم تُنطق جميعها. مثال: En cours de français, nous lisons et nous écrivons. En mathématiques, ils calculent. Elle fait du sport.",
+      "keywords": [
+        "ماذا",
+        "نفعل",
+        "الدرس"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "صرّف: Lina ___ (lire). Nous ___ (écrire). Les élèves ___ (faire) du sport. ثم اكتب ماذا نفعل في الرياضيات.",
+      "a": "lit؛ écrivons؛ font. En mathématiques, nous calculons.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح قطعة أصلية: صندوق الصف",
+      "a": "استخرج الأدوات الموجودة وغير الموجودة، ثم اربط النشاط بالمادة المذكورة. لا تستنتج أدوات أخرى من الصور. مثال: Voici la classe de Rami. Il y a un tableau blanc et des chaises, mais il n’y a pas d’ordinateur. Dans le cartable de Rami, il y a deux cahiers et une trousse. Il aime les mathématiques : en classe, il calcule. Son amie Nour préfère le français : elle lit et elle écrit.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "صندوق",
+        "الصف"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "1. Est-ce qu’il y a un ordinateur ? 2. Combien de cahiers a Rami ? 3. Que fait-il en mathématiques ? 4. Quelle matière Nour préfère-t-elle ?",
+      "a": "1. Non, il n’y a pas d’ordinateur. 2. Deux cahiers. 3. Il calcule. 4. Le français.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح مهمّة: أصف صفّي",
+      "a": "في ثلاثة أسطر اذكر شيئين موجودين، شيئاً غير موجود، ومادة تحبها وما تفعله فيها. اقرأ الوصف لزميلك، واجعله يحدّد أدواتك من النص دون النظر إلى الرسم. مثال: Dans ma classe, il y a des tables et un tableau. Il n’y a pas d’armoire. J’aime le français : je lis des histoires.",
+      "keywords": [
+        "مهم",
+        "أصف"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اكتب فقرة بوجود مكتب وسبّورة، وعدم وجود حاسوب، وحب الرياضيات والحساب.",
+      "a": "Dans ma classe, il y a un bureau et un tableau. Il n’y a pas d’ordinateur. J’aime les mathématiques : je calcule.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح أيام الأسبوع والسؤال عن اليوم",
+      "a": "lundi الاثنين، mardi الثلاثاء، mercredi الأربعاء، jeudi الخميس، vendredi الجمعة، samedi السبت، dimanche الأحد. تُكتب أسماء الأيام بحروف صغيرة عادة. Aujourd’hui, quel jour sommes-nous ? صيغة مدرسية؛ Quel jour est-on ? بديل شائع. Nous sommes ... أو On est ... مع اسم اليوم. مثال: Quel jour sommes-nous ?  -  Nous sommes mardi. Aujourd’hui, on est jeudi.",
+      "keywords": [
+        "أيام",
+        "الأسبوع",
+        "والسؤال",
+        "اليوم"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "اكتب اسم اليوم الذي يلي mardi. اسأل عن اليوم وأجب بأنه الجمعة. اكتب «كل اثنين».",
+      "a": "mercredi. Quel jour sommes-nous ?  -  Nous sommes vendredi. | Chaque lundi.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح أسأل عن الساعة وأقرأها",
+      "a": "Quelle heure est-il ? وIl est ... لضبط الساعة. une heure بالمفرد، deux heures بالجمع. 12:00 midi؛ 00:00 minuit؛ 08:15 huit heures quinze أو huit heures et quart؛ 08:30 huit heures trente أو huit heures et demie. 13:30 treize heures trente في جدول ٢٤ ساعة. مثال: Il est sept heures quarante-cinq. Il est treize heures trente. Le cours commence à huit heures.",
+      "keywords": [
+        "أسأل",
+        "الساعة",
+        "وأقرأها"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "اقرأ 09:15 و14:30 و12:00. اختر À quelle heure/Quelle heure est-il: ___ commence le cours ?",
+      "a": "neuf heures quinze (ou neuf heures et quart)؛ quatorze heures trente؛ midi. | À quelle heure commence le cours ?",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح أقرأ الجدول وأربط اليوم بالمادة",
+      "a": "emploi du temps جدول الدروس، matière مادة، cours درس، récréation استراحة. نكتب cours de français وcours d’éducation physique، وفي الجدول الفرنسي قد نقابل SVT (sciences de la vie et de la Terre) وEPS (éducation physique et sportive). لا تفترض أن ترتيب المواد الفرنسي يطابق المدرسة العراقية. مثال: Quel jour as-tu cours d’arts plastiques ?  -  J’ai cours d’arts plastiques le mardi à quatorze heures.",
+      "keywords": [
+        "أقرأ",
+        "الجدول",
+        "وأربط",
+        "اليوم",
+        "بالمادة"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "في جدول خيالي: الثلاثاء فرنسي 08:00؛ الخميس رياضيات 10:30؛ الجمعة علوم 09:15. اسأل عن يوم العلوم وساعة الرياضيات ثم أجب.",
+      "a": "Quel jour as-tu cours de sciences ?  -  Le vendredi. À quelle heure as-tu cours de mathématiques ?  -  À dix heures trente.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح أبني يوماً مثالياً",
+      "a": "le matin صباحاً، à midi ظهراً، l’après-midi بعد الظهر، le soir مساءً. للوقت المحدّد استخدم à، وللتكرار chaque + يوم. للترتيب: d’abord أولاً، ensuite ثم، enfin أخيراً. أضف وقت الاستراحة لكل جدول خيالي. مثال: D’abord, j’ai cours de français à huit heures. Ensuite, j’ai une récréation à dix heures. Enfin, je lis à midi.",
+      "keywords": [
+        "أبني",
+        "يوما",
+        "مثاليا"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "اكتب ثلاثة أحداث ليومك المثالي: رياضة 08:00، استراحة 10:00، قراءة 14:15.",
+      "a": "D’abord, j’ai cours d’éducation physique à huit heures. Ensuite, j’ai une récréation à dix heures. Enfin, je lis à quatorze heures quinze.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح قطعة أصلية: جدول فيه لقاء",
+      "a": "اقرأ مرة للبحث عن اليوم، ثم استخرج الساعة والمادة. انتبه إلى الاختلاف بين 08:00 و18:00 وبين الفصل واللقاء خارج الفصل. مثال: Aujourd’hui, nous sommes jeudi. Sami a cours de français à huit heures et de mathématiques à neuf heures trente. La récréation commence à dix heures trente. L’après-midi, il lit à la bibliothèque. Il rencontre son amie Aya à seize heures quinze, devant le collège.",
+      "keywords": [
+        "قطعة",
+        "أصلية",
+        "جدول",
+        "فيه",
+        "لقاء"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "1. Quel jour sommes-nous ? 2. À quelle heure est le cours de mathématiques ? 3. Où Sami lit-il ? 4. À quelle heure retrouve-t-il Aya ?",
+      "a": "1. Jeudi. 2. À neuf heures trente. 3. À la bibliothèque. 4. À seize heures quinze.",
+      "keywords": [],
+      "unit": 4
+    },
+    {
+      "q": "اشرح مراجعة ختامية بجدول محادثة",
+      "a": "كوّن سؤالين عن توقيتين، وجملة عن مادة، وجملة عن وصف شخص أو حيوان. استعمل الفرق الأساسي: Il est للساعة؛ J’ai cours للمادة؛ Il a للإخبار عن عمر أو ملكية؛ Il est grand للصفة. مثال: Quelle heure est-il ?  -  Il est huit heures. Quel jour as-tu cours de français ?  -  Le lundi. Mon ami a treize ans. Il a un petit chat.",
+      "keywords": [
+        "مراجعة",
+        "ختامية",
+        "بجدول",
+        "محادثة"
+      ],
+      "unit": 4
+    },
+    {
+      "q": "في الجدول: فنون يوم السبت الساعة 11:00 ورياضيات يوم الأحد الساعة 09:15. اسأل عن موعد الفنون وأجب. ثم اكتب أن صديقك طويل ولديه قطة صغيرة.",
+      "a": "Quand as-tu cours d’arts plastiques ?  -  Le samedi à onze heures. Mon ami est grand et il a un petit chat.",
+      "keywords": [],
+      "unit": 4
+    }
+  ],
+  "sources": []
+}
