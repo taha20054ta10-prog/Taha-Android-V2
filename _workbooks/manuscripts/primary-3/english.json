@@ -1,0 +1,283 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "grade": "الثالث الابتدائي",
+  "subject": "اللغة الإنكليزية",
+  "author": "طه علي الزرجاوي",
+  "publisher": "طه أندرويد",
+  "description": "مراجعة أصلية للوحدات الثماني وفق فهرس كتاب الطالب English for Iraq، الطبعة الأولى 2015 كما تظهر في النسخة المصوّرة المتداولة بعنوان 2027. لم نتحقق من طبعة مستقلة 2026-2027. الشروح والقراءات والتمارين جديدة؛ لا تستبدل نصوص الكتاب أو تسجيلاته أو كتاب النشاط.",
+  "units": [
+    {
+      "title": "الوحدة ١  /  الصف والجسم",
+      "topics": [
+        {
+          "title": "أتعرّف إلى زميلي",
+          "explain": "نتبادل الاسم والعمر والحال في الصف. What's your name? للاسم، How old are you? للعمر، How are you? للحال.",
+          "example": "I'm Maya. I'm nine. I'm fine, thank you.",
+          "practice": "صِل كل جواب بالسؤال المناسب: I'm eight / I'm fine / My name's Samir.",
+          "answer": "How old are you? / How are you? / What's your name?"
+        },
+        {
+          "title": "أدوات الصف ومكانها",
+          "explain": "desk مكتب، ruler مسطرة، rubber ممحاة، pencil case مقلمة، crayon قلم تلوين، sharpener مبراة. in في، on على، under تحت، next to بجانب، between بين.",
+          "example": "The ruler is between the notebook and the rubber.",
+          "practice": "ضع قلمك تحت الدفتر واكتب وصفه. ما معنى pencil case؟",
+          "answer": "The pencil is under the notebook. | مقلمة."
+        },
+        {
+          "title": "أوامر وأجزاء الجسم",
+          "explain": "Stand up قف، Sit down اجلس، Turn around استدر، Clap your hands صفّق. knee ركبة، shoulder كتف، thumb إبهام، toes أصابع القدم. I have للمتكلم وHe/She has للغائب.",
+          "example": "My robot has two eyes and ten toes. I have a small nose.",
+          "practice": "أكمل have أو has: Lina ___ long hair. I ___ two hands. ثم اكتب أمر التصفيق.",
+          "answer": "has؛ have؛ Clap your hands."
+        },
+        {
+          "title": "قراءة: قلم يغيّر لونه",
+          "explain": "اقرأ الفقرة وحدد موقع القلم أولاً ثم لونه. أخيراً ارسم ما رسمته الشخصية بقلمها.",
+          "example": "Amal has a pencil. It is next to her book. First it is blue. Then it is green! Amal draws five little birds.",
+          "practice": "أين القلم؟ ما لونه أولاً؟ كم عصفوراً رسمت أمل؟",
+          "answer": "Next to her book. Blue. Five birds."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  القدرة والملابس والطعام",
+      "topics": [
+        {
+          "title": "الحيوانات وأفعالها",
+          "explain": "jump يقفز، run يركض، skip ينطّ، cycle يركب الدراجة، swim يسبح، hop يحجل. bee نحلة، goat عنزة، camel جمل، frog ضفدع، hen دجاجة، snake أفعى. الفعل بعد can يبقى بلا زيادة.",
+          "example": "A frog can jump. A hen can't swim across a river. Can a bee fly?  -  Yes, it can.",
+          "practice": "اكتب عن ضفدع يستطيع السباحة. صِغ سؤالاً عن طيران الجمل وأجب بالنفي.",
+          "answer": "A frog can swim. Can a camel fly?  -  No, it can't."
+        },
+        {
+          "title": "أحب الطعام أو لا أحبّه",
+          "explain": "rice رز، peas بازلّاء، bread خبز، chicken دجاج، jelly هلام حلو، soup شوربة. استخدم I like للأشياء التي تحبها وI don't like لما لا تحب.",
+          "example": "I like soup. I don't like peas.",
+          "practice": "قل إنك تحب الرز ولا تحب الهلام الحلو. ترجم chicken.",
+          "answer": "I like rice. I don't like jelly. | دجاج."
+        },
+        {
+          "title": "الألوان والملابس",
+          "explain": "cap قبعة، scarf وشاح، trousers بنطال، shirt قميص، skirt تنّورة، trainers حذاء رياضي. نصف الملابس الآن بصيغة She's/He's wearing، ويوضع اللون قبل اسم القطعة.",
+          "example": "Mina is wearing a grey skirt. Samir is wearing brown shoes.",
+          "practice": "صف طفلة ترتدي قميصاً بنفسجياً ووشاحاً أخضر. اسأل عن لون القبعة.",
+          "answer": "She's wearing a purple shirt and a green scarf. What's the colour of the cap?"
+        },
+        {
+          "title": "قراءة: عنزة قرب البيت",
+          "explain": "اقرأ لتجد اللون، الملابس والقدرة. راجع من يلبس الوشاح قبل الإجابة.",
+          "example": "A white goat is in the garden. It can run. Nawal is wearing an orange scarf. She likes apples.",
+          "practice": "ما لون العنزة؟ ماذا تستطيع فعله؟ ما لون وشاح نوال؟ ما الطعام الذي تحبه؟",
+          "answer": "White. It can run. Orange. Apples."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  عائلتي وغرفتي ويومي",
+      "topics": [
+        {
+          "title": "أفراد العائلة والملكية",
+          "explain": "dad أب، mum أم، sister أخت، brother أخ، grandma جدّة، grandpa جدّ، uncle عم أو خال، aunt عمّة أو خالة. How many ... have you got? للسؤال عن العدد.",
+          "example": "How many sisters have you got?  -  I've got two sisters.",
+          "practice": "صِغ سؤالاً عن عدد الإخوة. أجب جواباً خيالياً بوجود أخ واحد.",
+          "answer": "How many brothers have you got?  -  I've got one brother."
+        },
+        {
+          "title": "الغرفة والعدد والمكان",
+          "explain": "wardrobe خزانة، shelf رف، pillow وسادة، mat حصيرة، bin سلّة، lamp مصباح. وصف وجود واحدة يبدأ بـ There is، وأكثر من واحدة بـ There are. thirteen ١٣، fourteen ١٤، fifteen ١٥.",
+          "example": "There is a pillow on the bed. There are fifteen cards on the table.",
+          "practice": "اكتب أن هناك ثلاثة كتب على الرف ووسادة واحدة تحت الطاولة.",
+          "answer": "There are three books on the shelf. There is one pillow under the table."
+        },
+        {
+          "title": "أنا ويومي والساعة",
+          "explain": "wake up أستيقظ، get dressed أرتدي ملابسي، eat breakfast أتناول إفطاري، go to school أذهب إلى المدرسة، go to sleep أنام. in the morning صباحاً، after school بعد المدرسة، at night ليلاً.",
+          "example": "What time do you eat breakfast?  -  At seven o'clock. I play in the park after school.",
+          "practice": "اكتب أنك تستيقظ الساعة السادسة. واسأل متى يذهب أخوك إلى النوم.",
+          "answer": "I wake up at six o'clock. What time does your brother go to sleep?"
+        },
+        {
+          "title": "قراءة: بطاقة عيد ميلاد",
+          "explain": "اقرأ النص واستخرج ترتيب الأعمال وعدد الأشياء. balloon بالون، present هدية، card بطاقة.",
+          "example": "Rim wakes up at seven o'clock. In the afternoon she finds a card on her desk. There are ten balloons by the door and one present on the chair.",
+          "practice": "متى استيقظت ريم؟ أين البطاقة؟ وكم بالوناً؟",
+          "answer": "At seven o'clock. On her desk. Ten balloons."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  Revision 1",
+      "topics": [
+        {
+          "title": "صف ولون ورقم",
+          "explain": "ابدأ بتحديد المعدود، ثم العدد واللون. قبل أكثر من شيء استعمل الجمع.",
+          "example": "There are four blue notebooks on the desk.",
+          "practice": "صف ثلاثة أقلام حمراء داخل المقلمة، وافصل بين اللون والمكان في السؤال.",
+          "answer": "There are three red pencils in the pencil case."
+        },
+        {
+          "title": "مراجعة مفرد وموقع وقدرة",
+          "explain": "Is it ...? سؤال عن شيء واحد. Can it ...? سؤال عن قدرته. Where is ...? يطلب المكان.",
+          "example": "Is the kite on the bed?  -  No, it isn't. It's under the bed.",
+          "practice": "الحيوان ضفدع ويستطيع القفز. أجب: Is it a bee? Can it jump?",
+          "answer": "No, it isn't. Yes, it can."
+        },
+        {
+          "title": "تهجئة من الذاكرة",
+          "explain": "اقرأ الكلمة، غطّها واكتبها. ركّز على حروف is, have, has, what, she, does, they, can't. في can't تُظهر الفاصلة موضع الحرف المحذوف.",
+          "example": "C-A-N صحيح لـ can، وC-A-N-’-T يكتب can't.",
+          "practice": "أكمل: h_ve، d_es، th_y، wh_t. اكتب اختصار cannot.",
+          "answer": "have، does، they، what؛ can't."
+        },
+        {
+          "title": "قراءة: من النافذة",
+          "explain": "قد تجمع القصة وصفاً ومكاناً وقدرة. ابحث عن كل إجابة في جملة محددة.",
+          "example": "Zaid is in his bedroom. He can see a brown dog in the street. There are two green trainers under his bed. He goes out at four o'clock.",
+          "practice": "أين زيد؟ كم حذاءً تحت السرير؟ متى خرج؟",
+          "answer": "In his bedroom. Two. At four o'clock."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥  /  صحتي ومدرستي وبيتي",
+      "topics": [
+        {
+          "title": "عادات صحية وتمرين",
+          "explain": "brush my teeth أفرّش أسناني، comb my hair أمشّط شعري، exercise أتمرّن، eat healthy food آكل طعاماً صحياً، sleep أنام. في التمرين hop يحجل، bend ينحني، twist يدير جسمه، jump يقفز.",
+          "example": "Do you exercise?  -  Yes, I do. Do you sleep well?  -  No, I don't.",
+          "practice": "قل إنك تفرش أسنانك صباحاً. اكتب طلب قفزتين وثلاث حَجَلات.",
+          "answer": "I brush my teeth in the morning. Do two jumps and three hops."
+        },
+        {
+          "title": "دروسي وأيام الأسبوع",
+          "explain": "Arabic عربي، English إنكليزي، maths رياضيات، science علوم، PE تربية رياضية، art فنّ، music موسيقى، RE تربية دينية. نكتب أسماء الأيام بحرف كبير؛ on Monday تعني يوم الاثنين.",
+          "example": "What's your favourite lesson?  -  It's science. On Tuesday, I have English.",
+          "practice": "اكتب أن درسك المفضّل الرياضيات وأنك تدرس الفن يوم الجمعة بجدول تخيّلي.",
+          "answer": "My favourite lesson is maths. On Friday, I have art."
+        },
+        {
+          "title": "منزلي والأشكال",
+          "explain": "living room غرفة جلوس، cooker موقد، fridge ثلّاجة، blanket بطّانية، basin حوض غسيل، toilet مرحاض. circle دائرة، triangle مثلّث، square مربّع، rectangle مستطيل. اسأل عن وجود أي عدد بـ Do we have any ...?",
+          "example": "My house has a living room. Do we have any triangles?  -  Yes, we do.",
+          "practice": "ارسم مربعاً ومثلثين واكتب العدد. ماذا يعني fridge؟",
+          "answer": "There is one square. There are two triangles. | ثلّاجة."
+        },
+        {
+          "title": "قراءة: يوم نشاط",
+          "explain": "اقرأ لماذا كان النشاط ممتعاً، ودوّن اليوم وعدد الأشكال. راجع الأعداد حتى twenty.",
+          "example": "On Wednesday, Sara has PE and art. In art, she draws sixteen circles and four squares. After school, she plays with her friends.",
+          "practice": "في أي يوم؟ كم دائرة؟ كم شكلاً رسمت بالمجموع؟",
+          "answer": "On Wednesday. Sixteen circles. Twenty shapes."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦  /  مدينتي والمواصلات والنبات",
+      "topics": [
+        {
+          "title": "أماكن المدينة والاتجاه",
+          "explain": "park حديقة عامة، supermarket سوق كبير، cinema سينما، hospital مستشفى، library مكتبة. opposite مقابل، in front of أمام، behind خلف، turn right/left انعطف يميناً/يساراً.",
+          "example": "The library is opposite the park. The bus is in front of the school.",
+          "practice": "صف مستشفى بجانب السينما وحديقة خلف المدرسة. ما معنى Turn left؟",
+          "answer": "The hospital is next to the cinema. The park is behind the school. | انعطف يساراً."
+        },
+        {
+          "title": "كيف أذهب؟ وكم يبلغ الطول؟",
+          "explain": "by bus بالحافلة، by bike بالدراجة، by train بالقطار، by boat بالقارب، on foot مشياً. نقول How tall is ...? عن الطول. أعداد العشرات: thirty ٣٠، forty ٤٠، fifty ٥٠، sixty ٦٠، seventy ٧٠، eighty ٨٠، ninety ٩٠، a hundred ١٠٠.",
+          "example": "I go to school by bus. How tall is the plant?  -  It's forty centimetres.",
+          "practice": "اكتب أن علياً يذهب إلى المدرسة مشياً. اكتب ٨٥ سم بالكلمات.",
+          "answer": "Ali goes to school on foot. Eighty-five centimetres."
+        },
+        {
+          "title": "النبات والنظافة",
+          "explain": "seed بذرة، root جذر، shoot برعم نامٍ أو ساق فتية، stem ساق، leaf ورقة، bud برعم، soil تربة. pick up litter يلتقط النفايات، empty bins يفرغ السلال، water flowers يسقي الأزهار.",
+          "example": "First put the seed in soil. Then water it. Leaves grow on the plant.",
+          "practice": "رتّب: أسقي البذرة، أضعها في التربة. ما معنى root؟",
+          "answer": "First I put the seed in soil. Then I water it. | جذر."
+        },
+        {
+          "title": "قراءة: خريطة حي صغيرة",
+          "explain": "ارسم المكتبة والحديقة والمدرسة بحسب النص، واحتفظ بالترتيب ليصل صديقك للمكان.",
+          "example": "Hala goes to school on foot. The school is next to a library. The park is opposite the library. Hala waters the flowers at the park.",
+          "practice": "كيف تذهب هالة للمدرسة؟ أين الحديقة؟ ماذا تفعل هناك؟",
+          "answer": "On foot. Opposite the library. She waters the flowers."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧  /  التسوّق والحيوانات والطقس",
+      "topics": [
+        {
+          "title": "في السوق والكميات",
+          "explain": "a loaf of bread رغيف خبز؛ a bottle of milk زجاجة حليب؛ a bag of rice كيس رز؛ a box of eggs علبة بيض؛ a bunch of carrots حزمة جزر. للطلب المهذّب Can I have ... please? وفي الماضي I bought تعني اشتريت.",
+          "example": "Can I have a loaf of bread, please?  -  Here you are. I bought a bag of rice.",
+          "practice": "اطلب علبة بيض بأدب. اكتب أنك اشتريت زجاجة ماء.",
+          "answer": "Can I have a box of eggs, please? I bought a bottle of water."
+        },
+        {
+          "title": "الحيوان وموطنه",
+          "explain": "parrot ببغاء، elephant فيل، crocodile تمساح، shark قرش، frog ضفدع، monkey قرد. wing جناح، tail ذيل، beak منقار. on land على اليابسة، in water في الماء.",
+          "example": "Where does a shark live?  -  It lives in water. A parrot has wings and a beak.",
+          "practice": "اسأل عن موطن الفيل وأجب. أي جزء من الجسم يستعمله الطائر للطيران؟",
+          "answer": "Where does an elephant live?  -  It lives on land. | A wing / wings."
+        },
+        {
+          "title": "ماذا يحدث الآن؟ وما الطقس؟",
+          "explain": "للحدث الآن: am/is/are ثم فعل ينتهي بـ ing. الطقس: cold بارد، hot حار، snowy مثلج، sunny مشمس، cloudy غائم، windy عاصف، rainy ممطر.",
+          "example": "What's the weather like?  -  It's cloudy. I'm drawing. They're swimming.",
+          "practice": "صف أن الجو ممطر وأن رنا ترسم الآن. اسأل عن حالة الطقس.",
+          "answer": "It's rainy. Rana is drawing. What's the weather like?"
+        },
+        {
+          "title": "قراءة: يوم في السوق",
+          "explain": "ابحث عن الطقس وطعام اشترته الشخصية وما تفعله بعد ذلك. فرّق بين الماضي والعمل الآن.",
+          "example": "It's windy today. Yusuf bought a box of eggs and a bottle of water. He's carrying them home. His sister is reading by the window.",
+          "practice": "ما حالة الجو؟ ماذا اشترى يوسف؟ ماذا تفعل أخته الآن؟",
+          "answer": "It's windy. A box of eggs and a bottle of water. She's reading."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨  /  Revision 2",
+      "topics": [
+        {
+          "title": "استمع للسؤال واختر الجواب",
+          "explain": "أسئلة What وWhere وHow many تفتّش عن نوع مختلف من الجواب. اقرأ السؤال كاملاً قبل اختيار كلمة أو رسم.",
+          "example": "Where does a fish live?  -  In water. How many fins can you see?  -  Two.",
+          "practice": "اسأل عن عدد الكتب على الرف. اسأل عن حالة الطقس. أجب: سبعة كتب، والجو مشمس.",
+          "answer": "How many books are on the shelf?  -  Seven. What's the weather like?  -  It's sunny."
+        },
+        {
+          "title": "الإملاء والتصحيح",
+          "explain": "راجع you، they، do، don't، your، how، by، then، next، who، here، some، are، where. لا تتبدل where «أين» مع who «من».",
+          "example": "Where is your bag?  -  It's here. Who is behind the door?  -  Ali.",
+          "practice": "أكمل: ___ is your book? (Where / Who). ___ is behind you? (Where / Who).",
+          "answer": "Where؛ Who."
+        },
+        {
+          "title": "قراءة: مهمة يوم السبت",
+          "explain": "دوّن وقت الخروج وطريقة الذهاب والشيء الذي اشتراه الطفل. اقرأ الجملة الأخيرة لتعرف ما يحدث الآن.",
+          "example": "On Saturday, Sami goes to the market by bike at nine o'clock. He buys a loaf of bread. At home, he's putting it on the table.",
+          "practice": "في أي يوم وكيف ذهب؟ في أي ساعة؟ ماذا يفعل الآن؟",
+          "answer": "On Saturday, by bike. At nine o'clock. He's putting the bread on the table."
+        },
+        {
+          "title": "مهمّة ختامية: أصمّم صفحة واحدة",
+          "explain": "ارسم مكاناً واحداً في حيّ خيالي. اكتب وصف المكان، اليوم، وسيلة الوصول، وحدثاً يحدث الآن. اقرأ عملك وأصلح ترتيب الكلمات.",
+          "example": "The park is next to the library. On Thursday I go there on foot. I'm drawing a tree in the park now.",
+          "practice": "اكتب وصفاً لمكتبة خلف المدرسة، وقل إنك تذهب لها بالسبت بالحافلة وإنك تقرأ فيها الآن.",
+          "answer": "The library is behind the school. I go there by bus on Saturday. I'm reading in the library now."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "English for Iraq 3rd Primary Pupil’s Book، وزارة التربية العراقية وGarnet، الطبعة الأولى 2015؛ صفحة النشر والفهرس (أوراق PDF 3-6)",
+      "url": "https://drive.google.com/file/d/1iqpDEJoUimDI1dbkR4X6lBIrZHJKJB5Z/view"
+    }
+  ],
+  "public_sources": false,
+  "year": "سلسلة ملازم طه برو",
+  "edition_note": "مراجعة أصلية للموضوعات الواردة في الفهرس المدرسي الذي أمكن تدقيقه."
+}
