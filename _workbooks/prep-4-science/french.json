@@ -1,0 +1,404 @@
+{
+  "title": "ملزمة اللغة الفرنسية | Génération A2",
+  "description": "ملزمة الوحدتين الأولى والثانية من Génération A2، للمدارس التي تدرّس الفرنسية فقط.",
+  "edition": "ملزمة أصلية للوحدتين المعتمدتين 1 و2 في المدارس التي تدرّس الفرنسية وفق المنهج العام. قراءة، قواعد، نطق، تمارين محلولة، واستماع بنص أصلي. لا تستبدل كتاب الطالب أو تسجيلاته.",
+  "units": [
+    {
+      "title": "الوحدة 1 | التنقل في المدينة والاستعلام السياحي",
+      "paragraphs": [
+        "قراءة: جولة من المكتبة إلى المتحف: اقرأ أولًا لمعرفة مسار سلمى، ثم حدّد الكلمات التي تثبت الإجابة.",
+        "مثال: Samedi, Salma retrouve sa cousine Leïla devant la gare. Elles prennent le tram jusqu’à la bibliothèque. Ensuite, elles traversent la place et longent le parc. Le musée se trouve à droite, en face de la mairie. Salma demande à l’accueil si l’entrée est gratuite. L’agent lui répond que les élèves ne paient pas le samedi. Les deux cousines y restent une heure.",
+        "مفردات وأماكن ومسار: وسائل النقل: à pied, à vélo, en bus, en tram, en métro. الاتجاهات: le nord, le sud, l’est, l’ouest. للتحديد: au nord de, au bout de, au coin de, à côté de, entre, en face de.",
+        "مثال: La station est entre le parc et la mairie. Le quai est au bout de la rue. Le centre-ville est à l’ouest du pont.",
+        "المقارنة: مع الصفة أو الظرف: plus/aussi/moins … que. مع الاسم: plus/autant/moins de … que. مع الفعل: verbe + plus/autant/moins que. الصفة bon تُقارن بـ meilleur، والظرف bien بـ mieux.",
+        "مثال: Ce trajet est plus court que l’autre. Il y a autant de bus ici que près de la gare. Ce tram roule mieux que l’ancien.",
+        "أسماء الأماكن الجغرافية: للوجهة أو الموقع: à لمدينة، en لبلد مؤنث أو مذكر يبدأ بصائت، au لمذكر يبدأ بصامت، aux للجمع. للأصل: de/d’ للمدينة ولبلد مؤنث أو مذكر يبدأ بصائت، du للمذكر الذي يبدأ بصامت، des للجمع.",
+        "مثال: J’habite à Bagdad, en Irak. Il part au Canada puis aux Pays-Bas. Elle revient d’Irak, du Canada et des Pays-Bas.",
+        "ضمير المفعول غير المباشر وضمير المكان: ضمائر COI: me, te, lui, nous, vous, leur مع أفعال مثل parler à وrépondre à. يحل y محل مكان مذكور. قبل الفعل المصرف عادة: me/te/nous/vous ثم le/la/les ثم lui/leur ثم y؛ وإذا كان الضمير متعلقًا بالمصدر يأتي قبله.",
+        "مثال: J’écris à mes amis → Je leur écris. Je montre le plan à Sara → Je le lui montre. Je vais visiter le musée → Je vais le visiter. Je vais au musée → J’y vais.",
+        "تصريف الحاضر والتنبيه الإملائي: أفعال -ger تحافظ على صوت g بإضافة e في nous: nous mangeons. أفعال -cer تأخذ ç في nous: nous commençons. ouvrir وaccueillir يتصرفان في الحاضر بنهايات شبيهة بـ -er: -e, -es, -e, -ons, -ez, -ent.",
+        "مثال: j’ouvre, tu ouvres, ils ouvrent; j’accueille, nous accueillons; nous rangeons, nous avançons.",
+        "توجيه واستعلام ونطق: ابدأ بـ Excusez-moi، ثم اسأل عن المكان أو الساعة أو السعر. ميّز في القراءة بين [ɛ̃] في pain و[ɛn] في reine و[in] في mine؛ مع حركة بعد n غالبًا لا يكون الصوت أنفيًا.",
+        "مثال: Excusez-moi, comment aller à la gare ? Prenez la première rue à gauche. À quelle heure le musée ferme-t-il ? Il ferme à dix-sept heures."
+      ],
+      "exercises": [
+        {
+          "q": "1. Où se retrouvent-elles ? 2. Quel moyen de transport utilisent-elles ? 3. Où est le musée ? 4. Pourquoi ne paient-elles pas ? 5. Que remplace y dans la dernière phrase ?",
+          "a": "1. Devant la gare. 2. Le tram. 3. À droite, en face de la mairie. 4. Parce que l’entrée est gratuite pour les élèves le samedi. 5. Au musée."
+        },
+        {
+          "q": "اكتب بالفرنسية: 1. المحطة مقابل المكتبة. 2. نذهب بالحافلة إلى وسط المدينة. 3. الحديقة شمال الجسر.",
+          "a": "1. La station est en face de la bibliothèque. 2. Nous allons en bus au centre-ville. 3. Le parc est au nord du pont."
+        },
+        {
+          "q": "1. Le bus est … rapide … le tram (=). 2. Il y a … stations ici … au centre (+). 3. صحح: Le trajet est plus bon.",
+          "a": "1. aussi rapide que. 2. plus de stations ici qu’au centre. 3. Le trajet est meilleur."
+        },
+        {
+          "q": "أكمل: 1. Nous allons … France. 2. Il revient … Japon. 3. Lina est … Mossoul. 4. Ils viennent … États-Unis.",
+          "a": "1. en. 2. du. 3. à. 4. des."
+        },
+        {
+          "q": "1. Je réponds à Lina. 2. Nous allons à la mairie. 3. Il donne les billets aux élèves. 4. Elles veulent entrer au musée. استبدل الجزء المناسب بضمير.",
+          "a": "1. Je lui réponds. 2. Nous y allons. 3. Il les leur donne. 4. Elles veulent y entrer."
+        },
+        {
+          "q": "1. Nous (changer) de bus. 2. Nous (placer) les panneaux. 3. Vous (ouvrir) la porte. 4. Elles (accueillir) les visiteurs.",
+          "a": "1. changeons. 2. plaçons. 3. ouvrez. 4. accueillent."
+        },
+        {
+          "q": "1. اسأل عن سعر بطاقة واحدة. 2. أعطِ توجيهًا فيه «اعبر الساحة ثم انعطف يمينًا». 3. طابق pain, mine, reine مع [ɛ̃], [in], [ɛn].",
+          "a": "1. Combien coûte un billet ? 2. Traversez la place, puis tournez à droite. 3. pain [ɛ̃]، mine [in]، reine [ɛn]."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة 2 | البيع والشراء ووصف الأشياء",
+      "paragraphs": [
+        "قراءة: سوق لإعادة استعمال الأشياء: اقرأ إعلان السوق، ثم اربط كل إجابة بتفصيل واضح.",
+        "مثال: Avant, Nour gardait ses vieux appareils dans un tiroir. Samedi, elle apporte une petite lampe en métal et un clavier gris au marché de l’école. La lampe mesure vingt centimètres. Le règlement permet de vendre des objets en bon état, mais il interdit de brancher les appareils dans la cour. Un élève achète le clavier pour cinq euros. Nour garde la lampe, car sa sœur veut l’utiliser.",
+        "وصف الغرض: اللون والشكل والمادة والقياس: صف اسم الشيء، ثم شكله ولونه ومادته وأبعاده. أشكال: rond, carré, rectangulaire, ovale. مواد: en bois, en verre, en métal, en plastique. حاسوب: un écran, une souris, un clavier, une clé USB.",
+        "مثال: C’est une boîte rectangulaire en bois. Elle mesure 30 cm de long et pèse 500 g. Il y a un port USB sur le côté.",
+        "الجمع وتوافق الألوان والصفات: عادة نضيف s؛ -eau و-au و-eu غالبًا x مع استثناءات مثل pneus وbleus. كثير من -al تصبح -aux مثل journaux؛ festivals استثناء. الألوان البسيطة تتوافق؛ marron وorange غالبًا ثابتتان، وكذلك اللون المركب مثل bleu clair. قبل اسم مذكر يبدأ بصائت: bel, nouvel, vieil؛ المؤنث belle, nouvelle, vieille.",
+        "مثال: un beau bureau → de beaux bureaux; un vieil ordinateur → de vieux ordinateurs; une nouvelle souris → de nouvelles souris; des portes vertes, des lampes orange.",
+        "ضميرا الوصل qui وque: يحل qui محل الفاعل، ويحل que / qu’ محل المفعول به المباشر. بعد qui يأتي غالبًا الفعل، وبعد que يأتي الفاعل عادة.",
+        "مثال: Voici un vendeur qui répare ces lampes. Voici la lampe que je préfère. La table qu’il vend est ancienne.",
+        "الماضي الناقص L’imparfait: للعادة أو الوصف في الماضي. خذ جذر nous في الحاضر دون -ons وأضف -ais, -ais, -ait, -ions, -iez, -aient. الاستثناء être بجذر ét-.",
+        "مثال: Nous vendons → je vendais. Avant, la boutique était petite. Tous les vendredis, nous écrivions une annonce.",
+        "الحاضر: connaître, écrire, mettre, vendre: قارن صور المفرد والجمع: je connais / nous connaissons / ils connaissent؛ j’écris / nous écrivons / ils écrivent؛ je mets / nous mettons / ils mettent؛ je vends / nous vendons / ils vendent. نكتب il connaît وil écrit وil met وil vend.",
+        "مثال: Vous connaissez le marché ? Tu écris le prix, puis tu mets l’étiquette sur la boîte. Ils vendent des livres.",
+        "السماح والمنع والإلزام والنطق: السماح: on peut + مصدر / il est permis de. المنع: il est interdit de / il ne faut pas. الإلزام: il faut / on doit. ميّز عائلات الأصوات الكتابية [E], [O], [Œ] في تدريبات القراءة: été / mère، dos / porte، deux / fleur؛ لا تنطق نهايات الكلمات الصامتة لمجرد رؤيتها.",
+        "مثال: On peut toucher les objets. Il est interdit de manger ici. Il faut écrire le prix."
+      ],
+      "exercises": [
+        {
+          "q": "1. Où rangeait-elle ses appareils avant ? 2. De quelle matière est la lampe ? 3. Quelle taille a-t-elle ? 4. Que défend le règlement ? 5. Pourquoi Nour garde-t-elle la lampe ?",
+          "a": "1. Dans un tiroir. 2. Elle est en métal. 3. Elle mesure vingt centimètres. 4. Il interdit de brancher les appareils dans la cour. 5. Parce que sa sœur veut l’utiliser."
+        },
+        {
+          "q": "حوّل إلى وصف: (une table / rond / bois / diamètre 80 cm) و(un écran / noir / largeur 45 cm).",
+          "a": "C’est une table ronde en bois. Elle mesure 80 cm de diamètre. C’est un écran noir. Il mesure 45 cm de large."
+        },
+        {
+          "q": "اجمع: 1. un journal local 2. un bel objet 3. une table bleu clair 4. un clavier noir 5. un nouveau jeu.",
+          "a": "1. des journaux locaux. 2. de beaux objets. 3. des tables bleu clair. 4. des claviers noirs. 5. de nouveaux jeux."
+        },
+        {
+          "q": "اربط: 1. Le clavier est neuf. Tu regardes le clavier. 2. Je connais la vendeuse. La vendeuse travaille au marché. 3. C’est un objet … on utilise en classe.",
+          "a": "1. Le clavier que tu regardes est neuf. 2. Je connais la vendeuse qui travaille au marché. 3. qu’on utilise en classe."
+        },
+        {
+          "q": "1. Quand j’étais enfant, je (mettre) mes jouets ici. 2. Le marché (être) près du pont. 3. Vous (vendre) des livres chaque été. 4. Les élèves (écrire) des annonces.",
+          "a": "1. mettais. 2. était. 3. vendiez. 4. écrivaient."
+        },
+        {
+          "q": "1. Nous (mettre) la lampe sur la table. 2. Elle (connaître) ce vendeur. 3. Vous (écrire) un message. 4. Tu (vendre) ton vélo ?",
+          "a": "1. mettons. 2. connaît. 3. écrivez. 4. vends."
+        },
+        {
+          "q": "اشرح لزائر القواعد: مسموح أن يجرّب الفأرة، ممنوع توصيل الأجهزة، ويجب أن يدفع عند الصندوق. ثم اقرأ été, porte, fleur وصنّف كل كلمة.",
+          "a": "On peut essayer la souris. Il est interdit de brancher les appareils. Il faut payer à la caisse. été → [E]، porte → [O]، fleur → [Œ]."
+        }
+      ]
+    },
+    {
+      "title": "مراجعة ختامية للوحدتين 1 و2",
+      "paragraphs": [
+        "استماع بقراءة زميل أو معلم: إعلان ومسار: يقرأ شريك النص مرتين دون أن ينظر الطالب إليه. في الأولى التقط الوجهة، وفي الثانية حدّد الخطوات والقاعدة.",
+        "مثال: Pour trouver le marché, sortez de la gare et prenez la rue à gauche. Traversez le pont. Le marché est en face du parc. On peut apporter des livres, mais il faut écrire le prix sur chaque objet.",
+        "مهمة كتابة: دليل زائر وسوق صغير: في النص نفسه اذكر معلمًا ومسارًا ووسيلة نقل ووصف غرض للبيع وتعليمات واضحة. فرّق بين صيغ التوجيه والقاعدة.",
+        "مثال: Du collège, allez tout droit jusqu’au pont et tournez à gauche. Vous pouvez aussi venir en bus. Le marché est derrière la bibliothèque. Je vends une petite boîte ronde en bois. Elle mesure 15 cm de diamètre. Il faut payer à la caisse."
+      ],
+      "exercises": [
+        {
+          "q": "1. Où est le marché ? 2. Que faut-il traverser ? 3. Que peut-on apporter ? 4. Quelle consigne s’applique à chaque objet ?",
+          "a": "1. En face du parc. 2. Le pont. 3. Des livres. 4. Il faut écrire le prix sur chaque objet."
+        },
+        {
+          "q": "اكتب 55-70 كلمة عن سوق مدرسي خيالي. أدرج ثلاث خطوات للوصول، وغرضًا بمادتِه ولونِه، وسعرًا، وقاعدة واحدة.",
+          "a": "نموذج: Sortez de la gare, traversez la place puis prenez la deuxième rue à droite. Le marché est à côté du café. J’y vends une lampe ronde en métal. Elle est grise et coûte huit euros. Vous pouvez la regarder, mais il est interdit de la brancher. À la fin, il faut payer à la caisse près de l’entrée."
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "اشرح قراءة: جولة من المكتبة إلى المتحف",
+      "a": "اقرأ أولًا لمعرفة مسار سلمى، ثم حدّد الكلمات التي تثبت الإجابة. مثال: Samedi, Salma retrouve sa cousine Leïla devant la gare. Elles prennent le tram jusqu’à la bibliothèque. Ensuite, elles traversent la place et longent le parc. Le musée se trouve à droite, en face de la mairie. Salma demande à l’accueil si l’entrée est gratuite. L’agent lui répond que les élèves ne paient pas le samedi. Les deux cousines y restent une heure.",
+      "keywords": [
+        "قراءة",
+        "جولة",
+        "المكتبة",
+        "إلى",
+        "المتحف"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "1. Où se retrouvent-elles ? 2. Quel moyen de transport utilisent-elles ? 3. Où est le musée ? 4. Pourquoi ne paient-elles pas ? 5. Que remplace y dans la dernière phrase ?",
+      "a": "1. Devant la gare. 2. Le tram. 3. À droite, en face de la mairie. 4. Parce que l’entrée est gratuite pour les élèves le samedi. 5. Au musée.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح مفردات وأماكن ومسار",
+      "a": "وسائل النقل: à pied, à vélo, en bus, en tram, en métro. الاتجاهات: le nord, le sud, l’est, l’ouest. للتحديد: au nord de, au bout de, au coin de, à côté de, entre, en face de. مثال: La station est entre le parc et la mairie. Le quai est au bout de la rue. Le centre-ville est à l’ouest du pont.",
+      "keywords": [
+        "مفردات",
+        "وأماكن",
+        "ومسار"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "اكتب بالفرنسية: 1. المحطة مقابل المكتبة. 2. نذهب بالحافلة إلى وسط المدينة. 3. الحديقة شمال الجسر.",
+      "a": "1. La station est en face de la bibliothèque. 2. Nous allons en bus au centre-ville. 3. Le parc est au nord du pont.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح المقارنة",
+      "a": "مع الصفة أو الظرف: plus/aussi/moins … que. مع الاسم: plus/autant/moins de … que. مع الفعل: verbe + plus/autant/moins que. الصفة bon تُقارن بـ meilleur، والظرف bien بـ mieux. مثال: Ce trajet est plus court que l’autre. Il y a autant de bus ici que près de la gare. Ce tram roule mieux que l’ancien.",
+      "keywords": [
+        "المقارنة"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "1. Le bus est … rapide … le tram (=). 2. Il y a … stations ici … au centre (+). 3. صحح: Le trajet est plus bon.",
+      "a": "1. aussi rapide que. 2. plus de stations ici qu’au centre. 3. Le trajet est meilleur.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح أسماء الأماكن الجغرافية",
+      "a": "للوجهة أو الموقع: à لمدينة، en لبلد مؤنث أو مذكر يبدأ بصائت، au لمذكر يبدأ بصامت، aux للجمع. للأصل: de/d’ للمدينة ولبلد مؤنث أو مذكر يبدأ بصائت، du للمذكر الذي يبدأ بصامت، des للجمع. مثال: J’habite à Bagdad, en Irak. Il part au Canada puis aux Pays-Bas. Elle revient d’Irak, du Canada et des Pays-Bas.",
+      "keywords": [
+        "أسماء",
+        "الأماكن",
+        "الجغرافية"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "أكمل: 1. Nous allons … France. 2. Il revient … Japon. 3. Lina est … Mossoul. 4. Ils viennent … États-Unis.",
+      "a": "1. en. 2. du. 3. à. 4. des.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح ضمير المفعول غير المباشر وضمير المكان",
+      "a": "ضمائر COI: me, te, lui, nous, vous, leur مع أفعال مثل parler à وrépondre à. يحل y محل مكان مذكور. قبل الفعل المصرف عادة: me/te/nous/vous ثم le/la/les ثم lui/leur ثم y؛ وإذا كان الضمير متعلقًا بالمصدر يأتي قبله. مثال: J’écris à mes amis → Je leur écris. Je montre le plan à Sara → Je le lui montre. Je vais visiter le musée → Je vais le visiter. Je vais au musée → J’y vais.",
+      "keywords": [
+        "ضمير",
+        "المفعول",
+        "غير",
+        "المباشر",
+        "وضمير",
+        "المكان"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "1. Je réponds à Lina. 2. Nous allons à la mairie. 3. Il donne les billets aux élèves. 4. Elles veulent entrer au musée. استبدل الجزء المناسب بضمير.",
+      "a": "1. Je lui réponds. 2. Nous y allons. 3. Il les leur donne. 4. Elles veulent y entrer.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح تصريف الحاضر والتنبيه الإملائي",
+      "a": "أفعال -ger تحافظ على صوت g بإضافة e في nous: nous mangeons. أفعال -cer تأخذ ç في nous: nous commençons. ouvrir وaccueillir يتصرفان في الحاضر بنهايات شبيهة بـ -er: -e, -es, -e, -ons, -ez, -ent. مثال: j’ouvre, tu ouvres, ils ouvrent; j’accueille, nous accueillons; nous rangeons, nous avançons.",
+      "keywords": [
+        "تصريف",
+        "الحاضر",
+        "والتنبيه",
+        "الإملائي"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "1. Nous (changer) de bus. 2. Nous (placer) les panneaux. 3. Vous (ouvrir) la porte. 4. Elles (accueillir) les visiteurs.",
+      "a": "1. changeons. 2. plaçons. 3. ouvrez. 4. accueillent.",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح توجيه واستعلام ونطق",
+      "a": "ابدأ بـ Excusez-moi، ثم اسأل عن المكان أو الساعة أو السعر. ميّز في القراءة بين [ɛ̃] في pain و[ɛn] في reine و[in] في mine؛ مع حركة بعد n غالبًا لا يكون الصوت أنفيًا. مثال: Excusez-moi, comment aller à la gare ? Prenez la première rue à gauche. À quelle heure le musée ferme-t-il ? Il ferme à dix-sept heures.",
+      "keywords": [
+        "توجيه",
+        "واستعلام",
+        "ونطق"
+      ],
+      "unit": 1
+    },
+    {
+      "q": "1. اسأل عن سعر بطاقة واحدة. 2. أعطِ توجيهًا فيه «اعبر الساحة ثم انعطف يمينًا». 3. طابق pain, mine, reine مع [ɛ̃], [in], [ɛn].",
+      "a": "1. Combien coûte un billet ? 2. Traversez la place, puis tournez à droite. 3. pain [ɛ̃]، mine [in]، reine [ɛn].",
+      "keywords": [],
+      "unit": 1
+    },
+    {
+      "q": "اشرح قراءة: سوق لإعادة استعمال الأشياء",
+      "a": "اقرأ إعلان السوق، ثم اربط كل إجابة بتفصيل واضح. مثال: Avant, Nour gardait ses vieux appareils dans un tiroir. Samedi, elle apporte une petite lampe en métal et un clavier gris au marché de l’école. La lampe mesure vingt centimètres. Le règlement permet de vendre des objets en bon état, mais il interdit de brancher les appareils dans la cour. Un élève achète le clavier pour cinq euros. Nour garde la lampe, car sa sœur veut l’utiliser.",
+      "keywords": [
+        "قراءة",
+        "سوق",
+        "لإعادة",
+        "استعمال",
+        "الأشياء"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "1. Où rangeait-elle ses appareils avant ? 2. De quelle matière est la lampe ? 3. Quelle taille a-t-elle ? 4. Que défend le règlement ? 5. Pourquoi Nour garde-t-elle la lampe ?",
+      "a": "1. Dans un tiroir. 2. Elle est en métal. 3. Elle mesure vingt centimètres. 4. Il interdit de brancher les appareils dans la cour. 5. Parce que sa sœur veut l’utiliser.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح وصف الغرض: اللون والشكل والمادة والقياس",
+      "a": "صف اسم الشيء، ثم شكله ولونه ومادته وأبعاده. أشكال: rond, carré, rectangulaire, ovale. مواد: en bois, en verre, en métal, en plastique. حاسوب: un écran, une souris, un clavier, une clé USB. مثال: C’est une boîte rectangulaire en bois. Elle mesure 30 cm de long et pèse 500 g. Il y a un port USB sur le côté.",
+      "keywords": [
+        "وصف",
+        "الغرض",
+        "اللون",
+        "والشكل",
+        "والمادة",
+        "والقياس"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "حوّل إلى وصف: (une table / rond / bois / diamètre 80 cm) و(un écran / noir / largeur 45 cm).",
+      "a": "C’est une table ronde en bois. Elle mesure 80 cm de diamètre. C’est un écran noir. Il mesure 45 cm de large.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الجمع وتوافق الألوان والصفات",
+      "a": "عادة نضيف s؛ -eau و-au و-eu غالبًا x مع استثناءات مثل pneus وbleus. كثير من -al تصبح -aux مثل journaux؛ festivals استثناء. الألوان البسيطة تتوافق؛ marron وorange غالبًا ثابتتان، وكذلك اللون المركب مثل bleu clair. قبل اسم مذكر يبدأ بصائت: bel, nouvel, vieil؛ المؤنث belle, nouvelle, vieille. مثال: un beau bureau → de beaux bureaux; un vieil ordinateur → de vieux ordinateurs; une nouvelle souris → de nouvelles souris; des portes vertes, des lampes orange.",
+      "keywords": [
+        "الجمع",
+        "وتوافق",
+        "الألوان",
+        "والصفات"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اجمع: 1. un journal local 2. un bel objet 3. une table bleu clair 4. un clavier noir 5. un nouveau jeu.",
+      "a": "1. des journaux locaux. 2. de beaux objets. 3. des tables bleu clair. 4. des claviers noirs. 5. de nouveaux jeux.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح ضميرا الوصل qui وque",
+      "a": "يحل qui محل الفاعل، ويحل que / qu’ محل المفعول به المباشر. بعد qui يأتي غالبًا الفعل، وبعد que يأتي الفاعل عادة. مثال: Voici un vendeur qui répare ces lampes. Voici la lampe que je préfère. La table qu’il vend est ancienne.",
+      "keywords": [
+        "ضميرا",
+        "الوصل",
+        "qui",
+        "وque"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اربط: 1. Le clavier est neuf. Tu regardes le clavier. 2. Je connais la vendeuse. La vendeuse travaille au marché. 3. C’est un objet … on utilise en classe.",
+      "a": "1. Le clavier que tu regardes est neuf. 2. Je connais la vendeuse qui travaille au marché. 3. qu’on utilise en classe.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الماضي الناقص L’imparfait",
+      "a": "للعادة أو الوصف في الماضي. خذ جذر nous في الحاضر دون -ons وأضف -ais, -ais, -ait, -ions, -iez, -aient. الاستثناء être بجذر ét-. مثال: Nous vendons → je vendais. Avant, la boutique était petite. Tous les vendredis, nous écrivions une annonce.",
+      "keywords": [
+        "الماضي",
+        "الناقص",
+        "imparfait"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "1. Quand j’étais enfant, je (mettre) mes jouets ici. 2. Le marché (être) près du pont. 3. Vous (vendre) des livres chaque été. 4. Les élèves (écrire) des annonces.",
+      "a": "1. mettais. 2. était. 3. vendiez. 4. écrivaient.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح الحاضر: connaître, écrire, mettre, vendre",
+      "a": "قارن صور المفرد والجمع: je connais / nous connaissons / ils connaissent؛ j’écris / nous écrivons / ils écrivent؛ je mets / nous mettons / ils mettent؛ je vends / nous vendons / ils vendent. نكتب il connaît وil écrit وil met وil vend. مثال: Vous connaissez le marché ? Tu écris le prix, puis tu mets l’étiquette sur la boîte. Ils vendent des livres.",
+      "keywords": [
+        "الحاضر",
+        "conna",
+        "tre",
+        "crire",
+        "mettre",
+        "vendre"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "1. Nous (mettre) la lampe sur la table. 2. Elle (connaître) ce vendeur. 3. Vous (écrire) un message. 4. Tu (vendre) ton vélo ?",
+      "a": "1. mettons. 2. connaît. 3. écrivez. 4. vends.",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح السماح والمنع والإلزام والنطق",
+      "a": "السماح: on peut + مصدر / il est permis de. المنع: il est interdit de / il ne faut pas. الإلزام: il faut / on doit. ميّز عائلات الأصوات الكتابية [E], [O], [Œ] في تدريبات القراءة: été / mère، dos / porte، deux / fleur؛ لا تنطق نهايات الكلمات الصامتة لمجرد رؤيتها. مثال: On peut toucher les objets. Il est interdit de manger ici. Il faut écrire le prix.",
+      "keywords": [
+        "السماح",
+        "والمنع",
+        "والإلزام",
+        "والنطق"
+      ],
+      "unit": 2
+    },
+    {
+      "q": "اشرح لزائر القواعد: مسموح أن يجرّب الفأرة، ممنوع توصيل الأجهزة، ويجب أن يدفع عند الصندوق. ثم اقرأ été, porte, fleur وصنّف كل كلمة.",
+      "a": "On peut essayer la souris. Il est interdit de brancher les appareils. Il faut payer à la caisse. été → [E]، porte → [O]، fleur → [Œ].",
+      "keywords": [],
+      "unit": 2
+    },
+    {
+      "q": "اشرح استماع بقراءة زميل أو معلم: إعلان ومسار",
+      "a": "يقرأ شريك النص مرتين دون أن ينظر الطالب إليه. في الأولى التقط الوجهة، وفي الثانية حدّد الخطوات والقاعدة. مثال: Pour trouver le marché, sortez de la gare et prenez la rue à gauche. Traversez le pont. Le marché est en face du parc. On peut apporter des livres, mais il faut écrire le prix sur chaque objet.",
+      "keywords": [
+        "استماع",
+        "بقراءة",
+        "زميل",
+        "معلم",
+        "إعلان",
+        "ومسار"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "1. Où est le marché ? 2. Que faut-il traverser ? 3. Que peut-on apporter ? 4. Quelle consigne s’applique à chaque objet ?",
+      "a": "1. En face du parc. 2. Le pont. 3. Des livres. 4. Il faut écrire le prix sur chaque objet.",
+      "keywords": [],
+      "unit": 3
+    },
+    {
+      "q": "اشرح مهمة كتابة: دليل زائر وسوق صغير",
+      "a": "في النص نفسه اذكر معلمًا ومسارًا ووسيلة نقل ووصف غرض للبيع وتعليمات واضحة. فرّق بين صيغ التوجيه والقاعدة. مثال: Du collège, allez tout droit jusqu’au pont et tournez à gauche. Vous pouvez aussi venir en bus. Le marché est derrière la bibliothèque. Je vends une petite boîte ronde en bois. Elle mesure 15 cm de diamètre. Il faut payer à la caisse.",
+      "keywords": [
+        "مهمة",
+        "كتابة",
+        "دليل",
+        "زائر",
+        "وسوق",
+        "صغير"
+      ],
+      "unit": 3
+    },
+    {
+      "q": "اكتب 55-70 كلمة عن سوق مدرسي خيالي. أدرج ثلاث خطوات للوصول، وغرضًا بمادتِه ولونِه، وسعرًا، وقاعدة واحدة.",
+      "a": "نموذج: Sortez de la gare, traversez la place puis prenez la deuxième rue à droite. Le marché est à côté du café. J’y vends une lampe ronde en métal. Elle est grise et coûte huit euros. Vous pouvez la regarder, mais il est interdit de la brancher. À la fin, il faut payer à la caisse près de l’entrée.",
+      "keywords": [],
+      "unit": 3
+    }
+  ],
+  "sources": []
+}
