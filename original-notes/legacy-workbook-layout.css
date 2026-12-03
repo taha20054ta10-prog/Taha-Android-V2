@@ -1,0 +1,6 @@
+.taha-legacy-top,.taha-legacy-tail{max-width:62rem;margin:0 auto 1rem;padding:1rem;color:#142f43;font:1rem/1.65 system-ui,sans-serif}
+.taha-legacy-top nav{padding:.5rem 0;text-align:start}.taha-legacy-top .taha-detail{margin:0 auto}.taha-legacy-top .taha-detail a,.taha-legacy-top .taha-detail button{margin:0}
+.taha-legacy-top .taha-detail-art img{max-height:none}.taha-legacy-top .taha-detail-description{padding:.8rem 0}.taha-legacy-tail p{margin:.3rem 0}
+@media print{.taha-legacy-top,.taha-legacy-tail{display:none!important}section:is(#p75,#p50){break-after:auto!important}}
+.taha-legacy-options{max-width:62rem;margin:0 auto .8rem;padding:.15rem 1rem;color:#1e554a}.taha-legacy-options summary{cursor:pointer}
+@media print{.taha-legacy-options{display:none!important}}

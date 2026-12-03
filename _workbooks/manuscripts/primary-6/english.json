@@ -1,0 +1,381 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "grade": "السادس الابتدائي",
+  "subject": "اللغة الإنكليزية",
+  "author": "طه علي الزرجاوي",
+  "publisher": "طه أندرويد",
+  "description": "ملزمة مراجعة مركّزة تغطي محاور الوحدات الثماني من كتاب الطالب English for Iraq. جرت معاينة صفحة النشر وفهرس الوحدات في نسخة Garnet ووزارة التربية العراقية، الطبعة الأولى 2018، من ملف متداول بعنوان 2027؛ لم تُثبت مطابقة طبعة جديدة مستقلة 2026-2027. فيها قراءات أصلية جديدة وأسئلة استيعاب وحلول وقواعد ومفردات، ولا تستبدل كتاب الطالب أو تسجيلاته أو النشاط.",
+  "units": [
+    {
+      "title": "الوحدة ١  /  العائلة والمِهن",
+      "topics": [
+        {
+          "title": "العائلة والسؤال عن العمر والعدد",
+          "explain": "mother/mum أمّ، father/dad أب، grandparents الجدّان، cousin ابن أو بنت العمّ أو الخال أو العمّة أو الخالة، aunt عمّة أو خالة، uncle عمّ أو خال، twins توأمان. How old يسأل عن العمر، أما How many فيسأل عن العدد ويتبعه اسم جمع.",
+          "example": "How old is your brother?  -  He's eleven. How many cousins do you have?  -  I have three cousins.",
+          "practice": "لشخصية خيالية أخت عمرها عشر سنوات وقريبان. اكتب سؤالاً عن عمر الأخت وسؤالاً عن عدد الأقارب، وأجب عنهما.",
+          "answer": "How old is your sister?  -  She's ten. How many cousins do you have?  -  I have two cousins."
+        },
+        {
+          "title": "المِهن ومكان العمل",
+          "explain": "engineer مهندس، IT programmer مبرمج، farmer مزارع، nurse ممرّضة، shop assistant موظف متجر، waiter نادل، bus driver سائق حافلة، doctor طبيب. حرف الجر جزء من التعبير: in an office / in a hospital، on a farm / on a building site، at home.",
+          "example": "Where does a nurse work?  -  A nurse works in a hospital. Her grandpa works on a farm.",
+          "practice": "أكمل in/on/at: Salim works ___ a farm. Ruba works ___ an office. Their mum works ___ home. ثم اسأل عن مكان عمل المهندس.",
+          "answer": "on, in, at. Where does an engineer work?"
+        },
+        {
+          "title": "الروتين اليومي والمضارع البسيط",
+          "explain": "نستعمل المضارع البسيط للعادات. مع he/she نضيف s أو es غالباً: work → works؛ go → goes. سؤال الغائب يبدأ بـ Does أو بكلمة السؤال ثم does، وبعد الفاعل يرجع الفعل لأصله. He doesn't work مثال نفي.",
+          "example": "He leaves home at seven. What time does he leave home? He doesn't leave at six.",
+          "practice": "حوّل She works three days a week إلى سؤال بـ How many days. صحح: Does he drives a bus? واكتب نفي He works on Friday.",
+          "answer": "How many days a week does she work? Does he drive a bus? He doesn't work on Friday."
+        },
+        {
+          "title": "ماذا تريد أن تصبح؟",
+          "explain": "نستعمل want to قبل الفعل، وwant to be a/an قبل المهنة. نستعمل a قبل الصوت الساكن وan قبل الصوت المتحرك. because تعطي السبب. hard صعب، interesting شيّق، boring مملّ، dangerous خطير، safe آمن.",
+          "example": "When I grow up, I want to be an engineer because I want to design bridges.",
+          "practice": "اكتب ما تريد أن تصبحه مهنياً في دور خيالي، واذكر سبباً. اختر a أو an قبل teacher وengineer.",
+          "answer": "مثال: I want to be a teacher because I like helping children learn. | a teacher؛ an engineer."
+        },
+        {
+          "title": "قطعة أصلية: صباح العائلة",
+          "explain": "قبل الحل حدّد الكلمات التي تدل على الوقت days / at، ثم فرّق بين مهنة الوالدة وطموح لينا. ليست الفقرة إعادة كتابة لقطعة الكتاب.",
+          "example": "Lina is eleven and has two brothers. Her mum is a nurse in a small hospital. She leaves home at seven o'clock and works four days a week. Lina's uncle is a farmer. Lina visits him on Fridays. She wants to be an engineer because she likes solving problems.",
+          "practice": "1. How many brothers does Lina have? 2. Where does her mum work? 3. When does her mum leave? 4. Why does Lina want to be an engineer?",
+          "answer": "1. She has two brothers. 2. In a small hospital. 3. At seven o'clock. 4. Because she likes solving problems."
+        },
+        {
+          "title": "كتابة بطاقة تعريف وخطأ شائع",
+          "explain": "في وصف الأسرة لا تخلط بين His job «مهنته» وHe's a ... «إنه يعمل ...». استعمل She works في جملة خبر؛ وفي سؤال Where does she work? لا تكتب works.",
+          "example": "His job is interesting. He's a bus driver. He works on the roads.",
+          "practice": "اكتب ثلاث جمل: مريم مبرمجة، تعمل في مكتب، وتذهب للعمل الساعة الثامنة. اكتب سؤالاً عن وقت ذهابها.",
+          "answer": "Maryam is an IT programmer. She works in an office. She goes to work at eight. What time does she go to work?"
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  المواد والتسوّق",
+      "topics": [
+        {
+          "title": "ممّ صُنع الشيء؟",
+          "explain": "glass زجاج، wood خشب (wooden خشبيّ)، leather جلد، metal معدن، rubber مطاط، wool صوف (woollen صوفيّ)، cotton قطن، denim قماش الجينز. made of عند وصف مادة نعرفها في المنتج، وmade from ممكن عند التركيز على مادة تحوّلت؛ لا تجعلهما اختباراً واحداً إذا صَحَّ التعبيران.",
+          "example": "What is the spoon made of?  -  It's made of metal. Paper is made from wood.",
+          "practice": "اربط jug بزجاج وgloves بصوف. صِغ سؤال مادة القفازات وأجب. ثم صِف طبقاً معدنياً.",
+          "answer": "What are the gloves made of?  -  They're made of wool. The jug is made of glass. It's a metal plate."
+        },
+        {
+          "title": "صفات المادة والأشياء",
+          "explain": "jug إبريق، saucepan قدر بمقبض، fork شوكة، spoon ملعقة، bottle زجاجة أو قنينة، pencil case مقلمة. soft/hard ليّن/صلب، thin/thick رقيق/سميك، light/heavy خفيف/ثقيل، plain/colourful سادة/ملوّن. فقرة الوصف تبدأ بالشكل أو الحجم، ثم المادة والوظيفة.",
+          "example": "It's a small, light bag. It's made of cotton. It has a thick handle.",
+          "practice": "اكتب ضد thin وضد heavy وضد plain. صِف ملعقة صغيرة من خشب بجملة.",
+          "answer": "thick؛ light؛ colourful. It's a small wooden spoon."
+        },
+        {
+          "title": "المقارنة وأفضل سعر",
+          "explain": "نستعمل cheaper than وlonger than مع صفات قصيرة. expensive صفة أطول فنقول more expensive than. عند اختيار شيء من مجموعة نستعمل the cheapest أو the most expensive. too small تعني أصغر مما يلزم؛ ليست بمعنى very small دائماً.",
+          "example": "These boots are cheaper than those boots. The blue coat is the most expensive.",
+          "practice": "أسعار متخيّلة: وشاح 3000، قفّازات 4000، معطف 8000 دينار. قارن القفازات بالوشاح وحدّد الأرخص والأغلى.",
+          "answer": "The gloves are more expensive than the scarf. The scarf is the cheapest. The coat is the most expensive."
+        },
+        {
+          "title": "قريب وبعيد، مفرد وجمع",
+          "explain": "this للمفرد القريب، that للمفرد البعيد، these للجمع القريب، those للجمع البعيد. shirt قميص، jacket سترَة، scarf وشاح، boots أحذية طويلة، gloves قفازات. and للإضافة وbut لربط فكرتين متقابلتين.",
+          "example": "This scarf is soft, but that scarf is thick. These gloves are small; those gloves are larger.",
+          "practice": "اختر this/that/these/those: أحذية قريبة، وشاح بعيد، قميص قريب، قفازات بعيدة. اكتب جملتين متقابلتين عن لونين.",
+          "answer": "these boots, that scarf, this shirt, those gloves. مثال: I like green, but I don't like dark blue."
+        },
+        {
+          "title": "في المركز التجاري",
+          "explain": "ground floor الطابق الأرضي، first floor الأول فوق الأرضي، second floor الثاني. toy shop متجر ألعاب، café مقهى، home cooking قسم أدوات المطبخ، computing قسم الحاسوب. Can I help you? عبارة خدمة. I'm looking for ... تُستعمل للبحث عن سلعة.",
+          "example": "Can I help you?  -  Yes, I'm looking for a cotton T-shirt. The clothes shop is on the first floor.",
+          "practice": "اسأل عن قسم الأحذية، ثم مثّل شراء قفازات: هذه ضيقة عليك وتطلب الأوسع بأدب.",
+          "answer": "Where's the shoe shop? These gloves are too small for me. Can I see the larger ones, please?"
+        },
+        {
+          "title": "قطعة أصلية: اختيار مقلمة",
+          "explain": "استخرج المادة والطابق والسعر. في السؤال الرابع احسب الفرق، ولا تعتمد على التشابه بين كلمة cotton وكلمة wool.",
+          "example": "Dima went to a mall for a pencil case. The toy shop was on the ground floor. On the first floor, she found two pencil cases. The green one was made of cotton and cost 4,000 dinars. The yellow one was made of leather and cost 7,000 dinars. Dima chose the green one because it was light and cheaper.",
+          "practice": "1. Where was the toy shop? 2. What was the green case made of? 3. Why did Dima choose it? 4. How much more did the yellow one cost?",
+          "answer": "1. On the ground floor. 2. Cotton. 3. Because it was light and cheaper. 4. 3,000 dinars more."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  الصحّة والإنترنت",
+      "topics": [
+        {
+          "title": "الجسم والأعراض",
+          "explain": "shoulder كتف، thumb إبهام، knee ركبة، stomach معدة، back ظهر، throat حَلق، tooth سنّ (teeth جمع)، foot قدم (feet جمع). headache صداع، toothache ألم أسنان، cough سعال، sore throat ألم حلق، rash طفح. نقول have a headache أو feel sick؛ لا نجمع الصيغتين في فعل واحد.",
+          "example": "What's the matter?  -  I have a sore throat. How are you feeling?  -  I don't feel well.",
+          "practice": "صِغ سؤالاً عن الحال وأجب بأن عندك صداعاً. ترجم a cough وa temperature وa broken arm.",
+          "answer": "How are you feeling?  -  I have a headache. | سعال، ارتفاع في الحرارة، ذراع مكسورة."
+        },
+        {
+          "title": "النصيحة، الإلزام والمنع",
+          "explain": "should للنصيحة، shouldn't لنصيحة بعدم الفعل. must للإلزام، mustn't للمنع. بعد كلٍّ منها فعل بلا to ولا s. تدرب على جمل عامة، وأخبر بالغاً موثوقاً إذا كنت متوعكاً أو أصبت.",
+          "example": "You should tell an adult if you feel ill. You mustn't share your password.",
+          "practice": "حوّل لنصيحة: Tell your teacher. اكتب منعاً لمشاركة كلمة المرور. صحّح: You should to rest.",
+          "answer": "You should tell your teacher. You mustn't share your password. You should rest."
+        },
+        {
+          "title": "ضمائر الانعكاس",
+          "explain": "myself مع I، yourself مع you المفرد، himself مع he، herself مع she، ourselves مع we، themselves مع they. نستخدمها إذا عاد الفعل إلى فاعله.",
+          "example": "I made the card myself. She hurt herself when she fell. They organised it themselves.",
+          "practice": "اختر: Adam dressed (himself / itself). Ruba made this (herself / yourself). We did the work (myself / ourselves).",
+          "answer": "himself؛ herself؛ ourselves."
+        },
+        {
+          "title": "مفردات الحاسوب والبحث",
+          "explain": "website موقع، webpage صفحة ويب، address عنوان، screen شاشة، touch screen شاشة لمس، mouse فأرة، keyboard لوحة مفاتيح، icon أيقونة، log in تسجيل الدخول (فعل)، search ابحث، press اضغط، scroll down مرّر للأسفل. click on عند النقر على عنصر.",
+          "example": "Type the address, press Enter, then scroll down to read the next section.",
+          "practice": "رتّب: scroll down، type the address، press Enter. اكتب الجملة باستعمال First، Then، Finally.",
+          "answer": "First, type the address. Then press Enter. Finally, scroll down."
+        },
+        {
+          "title": "سلامة الإنترنت",
+          "explain": "password كلمة مرور، personal information معلومات شخصية، trusted adult بالغ موثوق. رسائل الغرباء التي تطلب عنوانك أو صورتك أو الرمز ليست مناسبة للمشاركة. الإجراء الآمن: لا ترد بالمعلومات وأخبر بالغاً موثوقاً. تعلّم الكلمات دون استعمال كلمات مرور حقيقية.",
+          "example": "You must keep your password private. If a stranger asks for your address, you should tell a trusted adult.",
+          "practice": "اكتب قاعدة تعلّم طالباً ألا يقابل شخصاً يعرفه فقط عبر الإنترنت. وماذا تقول له إن وصله طلب مشبوه؟",
+          "answer": "You mustn't meet a person you only know online. You should tell a trusted adult."
+        },
+        {
+          "title": "قطعة أصلية: رسالة غير متوقَّعة",
+          "explain": "اقرأ واكتب أمرين عن الجهاز وقراراً عن السلامة. استخرج الضمير الذي يدل على أن مريم أكملت العمل بنفسها.",
+          "example": "Maryam was reading a school webpage on her tablet. She scrolled down to find a diagram. A stranger sent a message asking for her address. Maryam did not reply. She showed the message to her dad. Later she finished the school task herself.",
+          "practice": "1. What device did she use? 2. Why did she scroll down? 3. Did she reply? 4. Whom did she show the message to?",
+          "answer": "1. Her tablet. 2. To find a diagram. 3. No, she didn't. 4. Her dad."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  المراجعة الأولى",
+      "topics": [
+        {
+          "title": "مراجعة صيغ الوحدات ١-٣",
+          "explain": "دقّق أولاً في الفعل بعد does، والتطابق بين is/are، واستعمال this/these، وغياب to بعد should/must. راجع الاستخدام بتصحيح خطأ واحد في كل جملة.",
+          "example": "These bags are made of cotton. Where does he work? You should ask your teacher.",
+          "practice": "صحّح: Where does she works? Those shoes is expensive. You must to keep it safe. This gloves are woollen.",
+          "answer": "Where does she work? Those shoes are expensive. You must keep it safe. These gloves are woollen."
+        },
+        {
+          "title": "قراءة وظيفية: دليل الأجهزة",
+          "explain": "في نص التعليمات ابحث عن الفعل: press وclick وscroll. دوّن المادة وصفة الحجم وطريقة الاستعمال. النص جديد، ليس فقرة الفأرة في الكتاب.",
+          "example": "This small computer mouse is made of plastic. It has two buttons and a wheel. Put it on a flat surface. Use the wheel to move down a page. Do not pull the cable. If it stops working, ask a teacher for help.",
+          "practice": "1. What is it made of? 2. How many buttons does it have? 3. What is the wheel for? 4. What mustn't you pull?",
+          "answer": "1. Plastic. 2. Two. 3. To move down a page. 4. The cable."
+        },
+        {
+          "title": "مراجعة المقارنة والاختيار",
+          "explain": "قارِن سلعتين بـ than. وإذا طلب السؤال أيّ سلعة هي الأرخص أو الأثقل بين الثلاث، استعمل the ثم صيغة التفضيل.",
+          "example": "This bottle is lighter than that one. The plastic bottle is the cheapest of the three.",
+          "practice": "أسعار: A = ٣٠٠٠، B = ٤٠٠٠، C = ٦٠٠٠. اكتب مقارنة بين B وC وجملة عن أغلى سلعة.",
+          "answer": "B is cheaper than C. C is the most expensive."
+        },
+        {
+          "title": "إنشاء: حياتي والعائلة",
+          "explain": "اكتب فقرة من أربع جمل: من أنت في الشخصية الخيالية، أين يعيش فرد، أين يعمل آخر، وما طموحك مع because. لا تضع بيانات شخصية في الأمثلة المشاركة.",
+          "example": "I'm Amal. My grandmother lives near our school. My aunt works in a restaurant. I want to be a doctor because I like helping people.",
+          "practice": "كوّن فقرة عن فتى اسمه سامي، جدّه يعيش في قرية، أمّه تعمل في مكتب، وهو يريد أن يصبح مبرمجاً لأنه يحب الحاسوب.",
+          "answer": "I'm Sami. My grandpa lives in a village. My mum works in an office. I want to be an IT programmer because I like using computers."
+        },
+        {
+          "title": "اختبار قصير للتحقق",
+          "explain": "اقرأ السؤال ثم اختر نوع الجواب: How many عدد، What is ... made of مادة، Where مكان، Why سبب. في الكتابة تذكّر علامة الاستفهام.",
+          "example": "What is the jug made of?  -  Glass. Why do you like it?  -  Because it's light.",
+          "practice": "اكتب سؤالاً لمكان العمل، وسؤالاً عن عدد الأزرار، وسؤالاً عن مادة حقيبة، ثم نصيحة لمن يشعر بتوعّك.",
+          "answer": "Where do you work? How many buttons does it have? What is the bag made of? You should tell an adult if you feel ill."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥  /  الماضي والحاضر والمستقبل والفضاء",
+      "topics": [
+        {
+          "title": "ماضٍ وحاضر ومستقبل في فقرة واحدة",
+          "explain": "ميّز بين when I was younger للماضي، now للحاضر وin the future للمستقبل. أفعال المـاضي النموذجية: made صنع، used استعمل، travelled سافر. للعادة الآن نستخدم المضارع البسيط، وللتنبؤ نستعمل will + فعل بلا إضافات.",
+          "example": "When I was younger, I used a paper map. Now I use a phone. In the future, I think I will use a smarter map.",
+          "practice": "حوّل الفكرة إلى ثلاث جمل: أبي كان يقرأ الجرائد الورقية، الآن يقرأ الأخبار على الهاتف، مستقبلاً سيقرأ على شاشة أكبر.",
+          "answer": "My dad read paper newspapers in the past. Now he reads the news on his phone. In the future, he will read it on a bigger screen."
+        },
+        {
+          "title": "الاختراع والتغيّر",
+          "explain": "invention اختراع، century قرن، technology تكنولوجيا، robot روبوت، driverless car سيارة ذاتية القيادة. getting + صفة مقارنة وصف لتغيّر جاري الآن: safer أكثر أماناً، lighter أخف، more intelligent أذكى. جمع device هو devices.",
+          "example": "Computers are getting lighter. Some devices are getting more efficient.",
+          "practice": "قل إن أدوات الدراسة تزداد خفة وإن بعض أنظمة النقل تزداد أماناً. ما معنى invention؟",
+          "answer": "School tools are getting lighter. Some transport systems are getting safer. | اختراع."
+        },
+        {
+          "title": "التنبؤ: will وwon’t",
+          "explain": "will تتبعها صيغة الفعل الأصلي، وwon't نفي للمستقبل. بعد I think يمكن استعمال الجملة المثبتة، وبعد I don't think نستعمل غالباً will دون نفي مزدوج. There will be / There won't be للوجود في المستقبل.",
+          "example": "I think robots will help in libraries. I don't think they will replace every worker. There will be new jobs.",
+          "practice": "اختر الصيغة الصحيحة: We will (uses / use) new tools. انْفِ There will be a bus stop using won't. اكتب توقّعاً باستعمال I think.",
+          "answer": "use. There won't be a bus stop. مثال: I think robots will help people at home."
+        },
+        {
+          "title": "الفضاء والكواكب",
+          "explain": "solar system النظام الشمسي، astronaut رائد فضاء، spacecraft مركبة فضائية، planet كوكب، star نجم. ترتيب الكواكب ابتداءً من الأقرب إلى الشمس: Mercury، Venus، Earth، Mars، Jupiter، Saturn، Uranus، Neptune. الشمس نجم والقمر الطبيعي للأرض ليس كوكباً.",
+          "example": "Mercury is closest to the Sun. Jupiter is the largest planet. Neptune is the farthest planet from the Sun.",
+          "practice": "ما اسم ثالث كوكب من الشمس؟ ما الأكبر؟ اكتب بالإنكليزية أن الشمس ليست كوكباً.",
+          "answer": "Earth. Jupiter. The Sun is not a planet; it's a star."
+        },
+        {
+          "title": "الأيام والتواريخ",
+          "explain": "نستعمل in قبل الشهر، on قبل يوم الأسبوع أو تاريخ معيّن. في البريطانية نقول مثلاً on the twelfth of May، ويمكن كتابتها on 12 May. 1st first، 2nd second، 3rd third، 12th twelfth.",
+          "example": "My cousin's birthday is in May. It's on 12 May. Our science club meets on Monday.",
+          "practice": "أكمل in/on: ___ July؛ ___ Sunday؛ ___ 3 April. اكتب تاريخ ٢ أيلول بالإنكليزية.",
+          "answer": "in؛ on؛ on؛ 2 September / the second of September."
+        },
+        {
+          "title": "قطعة أصلية: لوحة إلى المرّيخ",
+          "explain": "اقرأ وحدّد ما يُعرض الآن، وما كان في الماضي، وما يتصوّره التلميذ للمستقبل. لا تُعامل جملة I think كحقيقة علمية مؤكّدة.",
+          "example": "Our class is making a space poster. Last week, we read about the first journeys to the Moon. Today, Hani is drawing Mars and Earth. He thinks astronauts will visit Mars one day. Rima doesn't think families will live there soon. Their poster show is on 3 May.",
+          "practice": "1. What did they read last week? 2. Which planets is Hani drawing? 3. What does Rima think? 4. When is the poster show?",
+          "answer": "1. The first journeys to the Moon. 2. Mars and Earth. 3. She doesn't think families will live on Mars soon. 4. On 3 May."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦  /  إعداد الطعام وقواعد الأمان",
+      "topics": [
+        {
+          "title": "مفردات طريقة إعداد الطعام",
+          "explain": "ingredients مكوّنات، flatbread خبز مسطّح، slice يقطّع شرائح، peel يقشّر، grate يبشر، mix يخلط، spread يمدّ طبقة، add يضيف، wash يغسل، bake يخبز. صيغ مثل grated cheese جبن مبشور وsliced tomatoes طماطم مقطّعة.",
+          "example": "First, wash the vegetables. Then add the grated cheese. Finally, mix everything.",
+          "practice": "رتّب لصنع وجبة باردة: add the cucumber، wash the cucumber، mix the salad. اكتبها بالتسلسل.",
+          "answer": "First, wash the cucumber. Then add the cucumber. Finally, mix the salad."
+        },
+        {
+          "title": "ما الذي نحتاج؟ وما الخطة؟",
+          "explain": "Can we ...? سؤال عن إمكان فعل شيء؛ We need some ... لطلب المكوّنات؛ going to + فعل لخطة. فرّق بين baked بالماضي وis going to bake لخطة مستقبلية.",
+          "example": "Can we make a sandwich?  -  Yes. We need some bread. Yesterday, my aunt baked bread. Today, she's going to make a sandwich.",
+          "practice": "اكتب أنكم تحتاجون بعض الطماطم، وأنك ستغسلها، وأن أخاك طبخ أمس.",
+          "answer": "We need some tomatoes. I'm going to wash them. My brother cooked yesterday."
+        },
+        {
+          "title": "عبور الطريق بأمان",
+          "explain": "zebra crossing معبر المشاة، seat belt حزام أمان، road signal إشارة مرورية. فعل الأمر يبدأ بالفعل، ونفيه Don't + فعل. must للإلزام، وmustn't للتحذير من أمر ممنوع.",
+          "example": "Put on your seat belt. Cross at a safe crossing. Don't run into the road.",
+          "practice": "حوّل إلى الإنكليزية: ارتدِ حزام الأمان؛ لا تركض إلى الطريق؛ انتظر إشارة المشاة.",
+          "answer": "Put on your seat belt. Don't run into the road. Wait for the pedestrian signal."
+        },
+        {
+          "title": "السلامة في البيت",
+          "explain": "accident حادث، electrical device جهاز كهربائي، cleaning materials مواد تنظيف، matches أعواد ثقاب، knives سكاكين. away from تعني بعيداً عن. عند رؤية شيء خطر، ابتعد ولا تلمسه وأخبر شخصاً بالغاً.",
+          "example": "Keep cleaning products away from young children. Don't play with matches. Tell an adult if you see a damaged wire.",
+          "practice": "اكتب قاعدتين: لا تلعب بأعواد الثقاب، وأبقِ الأدوية بعيداً عن الأطفال.",
+          "answer": "Don't play with matches. Keep medicines away from children."
+        },
+        {
+          "title": "سلامة الدراجة",
+          "explain": "helmet خوذة، brakes مكابح، handlebars مقود، tyres إطارات، pedals دوّاسات، seat مقعد. before قبل، when عندما. نص إنكليزي قصير لسلامة التلميذ، لا يطلب تجربة أي عمل خطر.",
+          "example": "Wear a helmet when you ride a bike. Check the brakes before you ride.",
+          "practice": "أكمل before أو when: Check the tyres ___ you ride. Wear a helmet ___ you ride. ترجِم handlebars.",
+          "answer": "before؛ when؛ مقود الدراجة."
+        },
+        {
+          "title": "قطعة أصلية: يوم للتوعية",
+          "explain": "استخرج قاعدة للطريق وأخرى للدراجة، ثم اذكر ترتيب الأفعال التي جرت داخل الصف.",
+          "example": "On Thursday, our class made safety cards. First, we drew a zebra crossing. Then we wrote: ‘Wait, look and cross safely.’ One card showed a cyclist with a helmet. Our teacher asked us to check our bikes with an adult before riding. We washed fruit for a snack and put it on the table.",
+          "practice": "1. What did the pupils draw first? 2. What was the cyclist wearing? 3. Who could help check the bikes? 4. What did the class do with the fruit before setting it out?",
+          "answer": "1. A zebra crossing. 2. A helmet. 3. An adult. 4. They washed it."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧  /  الاحتفالات والتحضيرات",
+      "topics": [
+        {
+          "title": "المناسبات والمفردات",
+          "explain": "Mother's Day عيد الأمّ، Teachers' Day عيد المعلّمين وتستعمل بعض المواد Teacher's Day اسماً للمناسبة، birthday عيد ميلاد، New Year السنة الجديدة، congratulations تهانينا. balloon بالون، decorations زينة، wrapping paper ورق تغليف، card بطاقة، present هدية، to-do list قائمة مهام.",
+          "example": "We're making a card for our teacher. Congratulations on your new school project!",
+          "practice": "املأ: We need ___ paper to wrap the present. أي كلمة تعني «زينة»؟ اكتب عبارة تهنئة بعيد الميلاد.",
+          "answer": "wrapping؛ decorations؛ Happy birthday!"
+        },
+        {
+          "title": "أوامر التحضير والاقتراح بـ Let’s",
+          "explain": "صيغ المهمة: do the shopping التسوّق، clean the house تنظيف البيت، do the cooking إعداد الطعام، buy/wrap presents شراء/تغليف الهدايا، put up decorations تعليق الزينة، make a card صنع بطاقة. بعد Let's يأتي فعل أصلي من دون to.",
+          "example": "Let's do the shopping before lunch. Let's make a card this afternoon.",
+          "practice": "صحح: Let's to make a card. اكتب اقتراحاً لتعليق الزينة اليوم. اكتب أمراً بتغليف الهدية.",
+          "answer": "Let's make a card. Let's put up the decorations today. Wrap the present, please."
+        },
+        {
+          "title": "العمل الذي يحدث الآن",
+          "explain": "الحاضر المستمر: am/is/are + verb-ing. مع he/she نستعمل is، ومع they نستعمل are. بعض الأفعال تتغيّر كتابتها: make → making؛ wrap → wrapping؛ put → putting.",
+          "example": "I'm making a card. She's wrapping a present. They're putting up decorations.",
+          "practice": "أكمل: They ___ (blow up) balloons now. Sami ___ (make) a card. وأعد جملة سامي بالنفي.",
+          "answer": "They are blowing up balloons now. Sami is making a card. Sami isn't making a card."
+        },
+        {
+          "title": "الهديّة والمواد مرة ثانية",
+          "explain": "leather bag حقيبة جلد، wooden picture frame إطار صور خشبي، metal watch ساعة معدنية، woollen scarf وشاح صوفي. صِل المادّة بالهدية بصفة قبل الاسم أو بعبارة made of بعده. في المتجر استعمل I'd like ... للطلب بأدب.",
+          "example": "I'd like a wooden picture frame, please. This scarf is made of wool.",
+          "practice": "صف ساعة من معدن وحقيبة جلد في جملتين. اطلب بأدب إطاراً خشبياً.",
+          "answer": "It's a metal watch. It's a leather bag. I'd like a wooden picture frame, please."
+        },
+        {
+          "title": "قطعة أصلية: مفاجأة للمعلمة",
+          "explain": "اقرأ عن المهام وقارن ما يجري الآن بما سيفعلونه لاحقاً. في السؤال الرابع اذكر دليلاً من النص.",
+          "example": "The class is getting ready for a small thank-you party. Maha is putting up decorations. Hadi and Amir are making a blue card. A wooden picture frame is on the desk. After lunch, the pupils will give the card and the frame to their teacher. They want to thank her for helping them read.",
+          "practice": "1. What is Maha doing? 2. Who is making the card? 3. What is the frame made of? 4. Why is the class having the party?",
+          "answer": "1. She's putting up decorations. 2. Hadi and Amir. 3. Wood. 4. They want to thank their teacher for helping them read."
+        },
+        {
+          "title": "اكتب بطاقتك الأصلية",
+          "explain": "اكتب افتتاحية Dear ...، جملة شكر أو تهنئة، وخاتمة قصيرة. عند وصف خطوات صنع البطاقة استخدم first / then / finally. لا تنقل عبارات الفقرة حرفياً؛ اختر سبب شكر خاصاً بقصتك.",
+          "example": "Dear Aunt Layla, thank you for showing me how to draw. I hope you have a lovely day. With love, Nora.",
+          "practice": "اكتب بطاقة لمعلّم ساعد الصف في العلوم. ثم اكتب ثلاث خطوات لصنعها: طي الورقة، رسم زهرة، كتابة التحية.",
+          "answer": "Dear Teacher, thank you for helping us with science. Best wishes, Rami. First, fold the paper. Then draw a flower. Finally, write your greeting."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨  /  المراجعة الختامية",
+      "topics": [
+        {
+          "title": "خريطة القواعد: زمن ومادّة وتعليمات",
+          "explain": "قسّم السؤال إلى مجموعات: هل يطلب عادة، عملاً يحدث الآن، ماضياً، تنبؤاً، مادة، أم نصيحة؟ أمثلة المفاتيح: every day للمعتاد، now للحاضر المستمر، yesterday للماضي، probably للمستقبل، made of للمادة، should للنصيحة.",
+          "example": "She works in an office. She is wrapping a gift now. She bought a card yesterday. I think she will send it tomorrow.",
+          "practice": "اختر: He (wears / is wearing) a helmet now. We will (check / checks) the bikes. Yesterday she (makes / made) a card. The spoon is (make / made) of wood.",
+          "answer": "is wearing؛ check؛ made؛ made."
+        },
+        {
+          "title": "مراجعة المهام الجملية",
+          "explain": "حوّل إثباتاً إلى سؤال أو نفي مع إبقاء الفعل صحيحاً. في طلب التعليمات استعمل فعل أمر، وفي النهي استعمل Don't. القاعدة المرورية مثال: You must stop at a red light.",
+          "example": "Nora works at home. → Does Nora work at home? | You mustn't cross against the signal.",
+          "practice": "صحح: Does Nadia works in an office? Don't to run. They'll goes to the shop. ثم ترجم: هذه القفازات أرخص من تلك.",
+          "answer": "Does Nadia work in an office? Don't run. They'll go to the shop. These gloves are cheaper than those."
+        },
+        {
+          "title": "قطعة أصلية: بعد الاحتفال",
+          "explain": "هذا بريد إلكتروني خيالي. استخرج المناسبة والوقت والمكان والأسباب. السؤال الخامس يطلب فعلاً دالاً على المستقبل؛ انتبه إلى قرينة next week.",
+          "example": "Dear Grandma and Grandpa, Yesterday our school held a thank-you event for the teachers. I helped make the cards. They were simple and bright. My friend Omar gave his teacher a small wooden frame. We crossed the road at the zebra crossing on the way home. Next week, I will show you the photos. With love, Zainab.",
+          "practice": "1. When was the event? 2. Who made cards? 3. What was Omar's present? 4. Where did they cross? 5. What will Zainab do next week?",
+          "answer": "1. Yesterday. 2. Zainab helped make them. 3. A small wooden frame. 4. At the zebra crossing. 5. She will show her grandparents the photos."
+        },
+        {
+          "title": "إنشاء: بريد إلى الجدّين",
+          "explain": "أجزاء البريد: تحية، خبر ماضٍ، تفصيل عن هدية أو مكان، خطة مقبلة، خاتمة. اجعل كل جملة قصيرة واستعمل علامات الترقيم. لا تضع عنوان بريد حقيقياً إذا شاركت واجبك.",
+          "example": "Dear Grandpa, On Monday we had a school party. I gave my teacher a paper card. I will visit you on Friday. Love, Mariam.",
+          "practice": "اكتب رسالة قصيرة عن احتفال الخميس، وعن هديتك (وشاح صوفي) وعن أنك ستعرض الصور يوم السبت.",
+          "answer": "Dear Grandma and Grandpa, We had a party on Thursday. I gave Mum a woollen scarf. I will show you the photos on Saturday. With love, Noor."
+        },
+        {
+          "title": "اختبار ختامي بنمط مراجعة تدريبي",
+          "explain": "الأنشطة التالية تدريب أصلي، وليست أسئلة وزارية. جرّبها قبل الحل. استعمل How many للعدد، Where للمكان، Why للسبب وWhose للملكيّة. إذا قرأت صفة مقارنة فابحث عن الطرفين.",
+          "example": "A metal fork costs more than a wooden spoon. What is the fork made of?  -  It's made of metal.",
+          "practice": "1. Ask about Rana's job. 2. Compare 4,000 and 6,000 dinars for a scarf and a bag. 3. Give advice about an unsafe online message. 4. Write an invitation beginning with Let's. 5. Predict one future change with will.",
+          "answer": "1. What's Rana's job? 2. The scarf is cheaper than the bag. 3. You should tell a trusted adult. 4. Let's make a card together. 5. I think computers will get lighter."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "English for Iraq 6th Primary Pupil’s Book، تأليف Sarah MacBurnie، وزارة التربية العراقية وGarnet، الطبعة الأولى 2018؛ صفحة النشر وفهرس الوحدات في أوراق PDF 3-6",
+      "url": "https://drive.google.com/file/d/1Q5STI-8XJVg_0de2iFVoHi1vEN6ghn3S/view"
+    }
+  ],
+  "year": "سلسلة ملازم طه برو",
+  "public_sources": false,
+  "edition_note": "مراجعة أصلية مطابقة للموضوعات في الفهرس الذي أمكن تدقيقه."
+}
