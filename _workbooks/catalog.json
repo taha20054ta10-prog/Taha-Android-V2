@@ -471,6 +471,73 @@
       "ratingRegistered": true,
       "verifiedVersion": "الإصدار الأول",
       "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-3",
+      "slug": "arabic",
+      "pages": 31,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-3",
+      "slug": "english",
+      "pages": 24,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-3",
+      "slug": "math",
+      "pages": 17,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-3",
+      "slug": "biology",
+      "pages": 17,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-3",
+      "slug": "chemistry",
+      "pages": 23,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-3",
+      "slug": "physics",
+      "pages": 25,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-3",
+      "slug": "social",
+      "pages": 33,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "grade": "middle-3",
+      "slug": "islamic",
+      "pages": 15,
+      "ratingRegistered": true,
+      "verifiedVersion": "الإصدار الأول",
+      "verifiedDate": "2026-12-03"
     }
-  ]
+  ],
+  "gradeNotes": {
+    "middle-3": "الفرنسية للمدارس التي تدرّسها: لم ننشر ملزمتها بعد، لأن فهرس الطبعة الجديدة كاملة لم يُتحقق منه. ولم نتحقق من كتاب عام مستقل للحاسوب أو للأخلاق لهذا الصف."
+  }
 }
