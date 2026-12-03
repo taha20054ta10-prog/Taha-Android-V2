@@ -1,0 +1,188 @@
+{
+  "title": "اللغة الفرنسية: Le Nouveau Sans Frontières 6",
+  "grade": "السادس الإعدادي (العلمي والأدبي)",
+  "year": "سلسلة ملازم طه برو",
+  "edition_note": "ملزمة أصلية للمدارس التي تدرس الفرنسية وفق المنهج العام، باستثناء مدارس التجربة. عممت المديرية العامة لتربية ذي قار للعام 2026-2027، استنادًا إلى توجيه المديرية العامة للمناهج، اسم Le Nouveau Sans Frontières للسادس. طابقت النسخة الوزارية المتاحة فعليًا: الطبعة التاسعة المنقحة 1445 هـ / 2023 م، 80 صفحة، تضم مراجعة افتتاحية ثم الوحدة الرابعة Les fantômes du métro بدروسها الخمسة، فالمراجعة وجداول التصريف. لا تشمل هذه الملزمة Génération A2 لمسار التجربة، ولا تفترض حذوفات امتحانية غير متحققة.",
+  "units": [
+    {
+      "title": "مراجعة البداية: قواعد الصفحات 6-16",
+      "topics": [
+        {
+          "title": "المكان وأفعال الإدراك + المصدر",
+          "explain": "للمكان: devant أمام، à côté de بجانب، au bout de عند نهاية، le long de بمحاذاة. بعد أفعال الإدراك مثل voir وentendre قد نستعمل مصدرًا لبيان ما رأينا أو سمعنا: J’entends quelqu’un chanter. ومع laisser: Laissez les élèves entrer.",
+          "example": "Le car s’arrête devant la bibliothèque. De la cour, je vois Lina traverser la rue.",
+          "practice": "١. Traduisez : الحديقة بجانب المتحف. ٢. Complétez : J’entends les enfants ___ (jouer). ٣. Dites où se trouve un kiosque au bout de la rue.",
+          "answer": "١. Le jardin est à côté du musée. ٢. jouer. ٣. Le kiosque est au bout de la rue."
+        },
+        {
+          "title": "قبل وأثناء وبعد، والزمن السابق",
+          "explain": "قبل عمل الشخص نفسه: avant de + infinitif. بعد فعل مكتمل للشخص نفسه: après avoir/être + participe passé، مثل après avoir fermé أو après être sortie. ولحدث أقدم من حدث ماضٍ يمكن استعمال plus-que-parfait: imparfait de l’auxiliaire + participe passé. Pendant اسم مدة، وpendant que يصل جملة بجملة.",
+          "example": "Avant de partir, Nora range sa table. Quand je suis arrivé(e), elle avait déjà fini. Après avoir mangé, elle est revenue.",
+          "practice": "١. Complétez : Après ___ (lire) le message, Sami a répondu. ٢. Elle ___ (partir) avant notre arrivée، باستعمال plus-que-parfait. ٣. اربط جملتين متزامنتين بـ pendant que.",
+          "answer": "١. avoir lu. ٢. Elle était partie avant notre arrivée. ٣. Je préparais le repas pendant que Samir mettait la table."
+        },
+        {
+          "title": "الإمكان والنتيجة وصيغ الفعل الضميري",
+          "explain": "Il est possible que + subjonctif للاحتمال. donc وpar conséquent يصِلان النتيجة بما قبلها. الفعل الضميري قد يدل على فعل يعود على الفاعل (se laver) أو فعل متبادل (se parler). Faire + infinitif يدل على التسبب بعمل أو طلب تنفيذه، مثل faire réparer une lampe.",
+          "example": "Il est possible qu’il arrive tôt. Le bus est en retard, donc nous allons attendre. Nous nous écrivons chaque semaine.",
+          "practice": "١. Complétez : Il est possible qu’elle ___ (être) disponible. ٢. Transformez : Un technicien répare mon vélo à ma demande → Je ___. ٣. هل Ils se parlent انعكاس أم تبادل؟",
+          "answer": "١. soit. ٢. Je fais réparer mon vélo. ٣. تبادل."
+        },
+        {
+          "title": "مراجعة قصيرة: الضمائر والزمن المقبل السابق",
+          "explain": "الضمير المفعولي يحل محل الاسم حسب بناء الفعل: attendre quelqu’un → l’attendre، parler à quelqu’un → lui parler. Futur antérieur يصف عملًا سيكتمل قبل نقطة مستقبلية: futur de l’auxiliaire + participe passé.",
+          "example": "Quand tu arriveras, j’aurai rangé la salle. Je vois Mariam et je lui parle : je la vois, puis je lui parle.",
+          "practice": "١. Remplacez Paul : J’attends Paul. ٢. Remplacez à mes amis : J’écris à mes amis. ٣. Complétez : Dès qu’il ___ (terminer, futur antérieur), il sortira.",
+          "answer": "١. Je l’attends. ٢. Je leur écris. ٣. aura terminé."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة الرابعة: Les fantômes du métro | الدرس 1",
+      "topics": [
+        {
+          "title": "Jean Dugommier: فهم سرد ومفردات المترو والكتب",
+          "explain": "تدرب في ص 18-25 على ترتيب حكاية المترو، وتعيين المكان والشخصيات وتفريق المعلومة عن تفسيرها. من معجم الوحدة محطة وخط وتذكرة وممر، والكتاب والمكتبة ورواية؛ وفي الموضوع التاريخي يكتفى بقراءة المفردات ومناقشة السلام والذاكرة العامة.",
+          "example": "نص تدريبي: À vingt heures, Lila a changé de ligne. Sur le quai, elle a trouvé un carnet. Au lieu de l’ouvrir, elle l’a remis au guichet.",
+          "practice": "١. À quelle heure a-t-elle changé de ligne ? ٢. Où a-t-elle trouvé le carnet ? ٣. L’a-t-elle ouvert ?",
+          "answer": "١. À vingt heures. ٢. Sur le quai. ٣. Non, elle l’a remis au guichet."
+        },
+        {
+          "title": "التبادل وتحديد الوقت والعادة",
+          "explain": "se rencontrer قد يدل على التبادل، وl’un l’autre يوضح أن الفعل متبادل. في السرد نستعمل d’abord، puis، enfin للتسلسل، وce jour-là وla veille نسبةً إلى يوم ماضٍ. للدلالة على العادة: chaque، d’habitude، souvent.",
+          "example": "Nous nous écrivons chaque vendredi. Ce jour-là, nous avons d’abord attendu le métro, puis nous sommes rentrés.",
+          "practice": "١. Rendez l’action réciproque : Lila parle à Nour et Nour parle à Lila. ٢. ضع ظرفًا يدل على «اليوم السابق» في حكاية بالماضي. ٣. اكتب عادة أسبوعية.",
+          "answer": "١. Lila et Nour se parlent. ٢. la veille. ٣. Chaque dimanche, je lis à la bibliothèque."
+        },
+        {
+          "title": "حوار ونشاط قراءة",
+          "explain": "درّب طلب المعلومات من موظف المترو والتأكد من الوجهة. عند قراءة نص، ضع خطًا تحت السؤال المطلوب، ثم استشهد بمعناه في إجابة قصيرة من صياغتك بدل نقل النص كله.",
+          "example": " -  À quelle station dois-je changer ?  -  Changez à République, puis prenez la ligne 2.",
+          "practice": "١. Demandez poliment où acheter un billet. ٢. Répondez : la caisse est à gauche. ٣. لخص الحوار في جملة.",
+          "answer": "١. Excusez-moi, où puis-je acheter un billet ? ٢. La caisse se trouve à gauche. ٣. Le voyageur demande où acheter un billet et on lui indique la caisse."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة الرابعة | الدرس 2: Rêves de gloire",
+      "topics": [
+        {
+          "title": "الشرط الحاضر والماضي",
+          "explain": "في الفرض غير المحقق الآن: si + imparfait ثم conditionnel présent. وفي الشرط الماضي غير المتحقق: si + plus-que-parfait ثم conditionnel passé. لا تضع conditionnel بعد si الشرطية في هاتين الصيغتين.",
+          "example": "Si j’avais le temps, je lirais ce roman. Si j’avais pris le bus, je serais arrivé(e) avant midi.",
+          "practice": "١. Si tu ___ (étudier) davantage, tu réussirais. ٢. Si vous aviez réservé, vous ___ (trouver) une place. ٣. صحح Si j’aurais le temps, je viendrais.",
+          "answer": "١. étudiais. ٢. auriez trouvé. ٣. Si j’avais le temps, je viendrais."
+        },
+        {
+          "title": "اللوم والاعتذار والمحاولة والنجاح",
+          "explain": "نميز essayer de (يحاول)، réussir à (ينجح في)، échouer à (يخفق في)، renoncer à (يتخلى عن). يعبر reprocher à quelqu’un de عن عتاب، وs’excuser de عن اعتذار. في القصة التاريخية فرّق بين ما جرى وما يتخيله الراوي.",
+          "example": "Il essaie de finir son devoir. Elle lui reproche d’être arrivé en retard. Il s’excuse de son retard.",
+          "practice": "١. Complétez : Nous avons réussi ___ terminer. ٢. Elle a renoncé ___ ce projet. ٣. اعتذر بالفرنسية عن تأخر بسيط.",
+          "answer": "١. à. ٢. à. ٣. Je m’excuse pour mon retard."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة الرابعة | الدرس 3: Rêves d’enfance",
+      "topics": [
+        {
+          "title": "المعجم المدرسي والشرح ووصف الأشخاص",
+          "explain": "تدرب على les matières، un professeur، un élève، un cahier، un emploi du temps؛ وللشرح: c’est-à-dire، par exemple. في الوصف اختر فعلًا مناسبًا مثل sembler أو avoir l’air وصفة توافق الموصوف، دون تعميم على الناس.",
+          "example": "Maya semble patiente. Elle explique la consigne, c’est-à-dire ce que les élèves doivent faire.",
+          "practice": "١. Donnez deux matières scolaires. ٢. Complétez : Les élèves ont l’air ___ (heureux). ٣. كيف تطلب شرح التعليمات؟",
+          "answer": "١. L’histoire et les mathématiques، مثلًا. ٢. heureux. ٣. Pourriez-vous expliquer la consigne, s’il vous plaît ?"
+        },
+        {
+          "title": "الشرطي والمنقول والتعارض",
+          "explain": "يستخدم conditionnel للطلب المؤدب أو المستقبل في الماضي. مع فعل ناقل في الماضي قد ينتقل présent إلى imparfait وfutur إلى conditionnel. للتعارض: pourtant أو tandis que؛ وbien que مع subjonctif.",
+          "example": "Il a dit : « Je viendrai demain. » → Il a dit qu’il viendrait le lendemain. Bien qu’il soit fatigué, il étudie.",
+          "practice": "١. Rapportez : Elle a dit « Je finis mon exercice. » ٢. Complétez : Bien qu’il ___ (avoir) peu de temps, il arrive à l’heure. ٣. اطلب مساعدة بصيغة مهذبة.",
+          "answer": "١. Elle a dit qu’elle finissait son exercice. ٢. ait. ٣. Pourriez-vous m’aider ?"
+        }
+      ]
+    },
+    {
+      "title": "الوحدة الرابعة | الدرس 4: Rêves de révolte",
+      "topics": [
+        {
+          "title": "ميزانية الأسرة والالتزام",
+          "explain": "مفردات الدرس: un salaire، le loyer، les dépenses، faire des économies. il faut + infinitif لضرورة عامة، وil faut que + subjonctif إذا ذُكر فاعل الجملة التابعة. devoir + infinitif يفيد التزامًا على فاعله.",
+          "example": "Notre loyer augmente. Il faut réduire les dépenses. Il faut que nous choisissions nos priorités.",
+          "practice": "١. Complétez : Il faut que vous ___ (faire) un budget. ٢. حوّل Il faut payer قبل الاثنين إلى التزام بضمير tu. ٣. اذكر مصروفًا شهريًا.",
+          "answer": "١. fassiez. ٢. Tu dois payer avant lundi. ٣. Le loyer، مثلًا."
+        },
+        {
+          "title": "التدرج واشتقاق الأسماء والتغير التاريخي",
+          "explain": "للتدرج: peu à peu، progressivement، de plus en plus، de moins en moins. قد يتشكل الاسم من فعل أو صفة؛ تعلّم المشتق في سياقه (choisir → un choix، égal → l’égalité). تلخص نصوص التغير الاجتماعي عبر المطلب والسبب والنتيجة دون تمجيد العنف.",
+          "example": "Peu à peu, le quartier change. L’égalité d’accès à la bibliothèque est une priorité.",
+          "practice": "١. Complétez : Les billets deviennent ___ chers (أغلى فأغلى). ٢. Donnez le nom de transformer. ٣. صغ جملة محايدة عن تغير اجتماعي.",
+          "answer": "١. de plus en plus. ٢. une transformation. ٣. Le conseil a proposé d’ouvrir la bibliothèque le samedi."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة الرابعة | الدرس 5: Rêves de sagesse",
+      "topics": [
+        {
+          "title": "جمل الوصل: dont وoù",
+          "explain": "dont يعوض متممًا مسبوقًا بـ de في مثل parler de، وقد يربط الملكية. où يدل على مكان أو زمان. اختر الضمير بتحليل البناء، لا بمعنى اسم سابقه وحده.",
+          "example": "Voici le livre dont je parle. C’est la salle où nous travaillons. Je me souviens du jour où il est arrivé.",
+          "practice": "١. Reliez : Voici la personne. Je parle de cette personne. ٢. Reliez : Je connais un café. Nous nous retrouvons dans ce café.",
+          "answer": "١. Voici la personne dont je parle. ٢. Je connais un café où nous nous retrouvons."
+        },
+        {
+          "title": "الاحتمال والرأي واختيار الصيغة",
+          "explain": "بعد il est possible que وil est peu probable que نستعمل subjonctif في هذه التمارين. عند رأي مثبت مثل je pense que نستعمل غالبًا indicatif؛ وعند النفي الذي يعبر عن الشك نستعمل غالبًا subjonctif. قارن بين دليل مثبت وتقدير محتمل.",
+          "example": "Je pense qu’elle a raison. Je ne pense pas qu’elle ait raison. Il est possible qu’elle vienne ce soir.",
+          "practice": "١. Complétez : Il est peu probable qu’il ___ (venir). ٢. Je crois qu’il ___ (être) prêt، رأي مثبت. ٣. Je ne crois pas qu’il ___ (être) prêt، للتعبير عن الشك.",
+          "answer": "١. vienne. ٢. est. ٣. soit."
+        },
+        {
+          "title": "قراءة فكرية ومعجم الفلسفة والدين والعلم",
+          "explain": "ضع الفكرة في عبارة مختصرة ثم فرّق بين ملاحظة (observation) وفرضية (hypothèse) واستنتاج (conclusion). استخدم مفردات مثل une idée، une croyance، une découverte مع احترام المعتقدات والتمييز بين الرأي والدليل.",
+          "example": "نص أصلي: Lina observe que les plantes près de la fenêtre grandissent plus vite. Elle suppose qu’elles reçoivent plus de lumière. Elle veut comparer deux pots semblables.",
+          "practice": "١. Quelle est son observation ? ٢. Quelle est son hypothèse ? ٣. Pourquoi comparer deux pots semblables ?",
+          "answer": "١. Les plantes près de la fenêtre grandissent plus vite. ٢. Elles reçoivent peut-être plus de lumière. ٣. Pour rendre la comparaison plus juste."
+        }
+      ]
+    },
+    {
+      "title": "Bilan | المراجعة العامة والتصريف",
+      "topics": [
+        {
+          "title": "الأسماء والضمائر والتوكيد والاستفهام والنفي",
+          "explain": "ص 64-68 تنظم أدوات الاسم والكمية والضمائر والاستفهام والنفي والوصف. للمفعول المباشر le/la/les، ولغير المباشر الدال غالبًا على شخص معه à: lui/leur. en يعوض غالبًا تركيبًا مع de أو كمية وy مكانًا أو متممًا مناسبًا مع à. للتوكيد c’est… qui/que؛ وللنفي ne… pas، ne… jamais، ne… plus.",
+          "example": "Je lis ces notes → Je les lis. Il va au musée → Il y va. C’est Lina qui prépare le dossier. Je ne mange jamais ici.",
+          "practice": "١. Remplacez de sucre : J’ai besoin de sucre. ٢. Mettez à la forme négative : Il vient toujours. ٣. Posez une question sur l’heure de départ.",
+          "answer": "١. J’en ai besoin. ٢. Il ne vient jamais. ٣. À quelle heure partez-vous ?"
+        },
+        {
+          "title": "الوصف والكمية والزمن والروابط",
+          "explain": "اتبع تطابق الصفة، وميز مقارنة plus… que والتفضيل le/la plus، والكمية beaucoup de وassez de. في سرد ماضٍ قد يعطي imparfait الخلفية وpassé composé الحدث، وplus-que-parfait حدثًا أسبق. راجع المكان والروابط: parce que للسبب، donc للنتيجة، pour que + subjonctif للغرض.",
+          "example": "Il pleuvait quand le bus est arrivé. Nous sommes partis tôt pour que chacun puisse être à l’heure.",
+          "practice": "١. Complétez : Hier, il ___ (faire) froid quand le train ___ (arriver). ٢. Plus أو beaucoup؟ Ce livre est ___ intéressant que l’autre. ٣. Complétez : Je répète pour que vous ___ (comprendre).",
+          "answer": "١. faisait, est arrivé. ٢. plus. ٣. compreniez."
+        },
+        {
+          "title": "التصريف والمراجعة التحريرية",
+          "explain": "راجع جداول ص 72-79، ولا سيما être وavoir وaller والأفعال المنتظمة والشائعة الشاذة. في الزمن المركب اختر المساعد ثم اسم المفعول. يطابق اسم المفعول الفاعل عادةً مع être في أمثلة الحركة هنا. اقرأ ص 58-63 للتدريب على تلخيص نص ثقافي وخط زمني بلا نقل.",
+          "example": "Elles sont parties tôt. Nous avons choisi un autre train. Si elle avait téléphoné, je serais venu(e).",
+          "practice": "١. Conjuguez au futur : nous (venir). ٢. Conjuguez au passé composé : elles (partir). ٣. حرر جملتين عن تنقّل ونتيجته باستخدام donc.",
+          "answer": "١. nous viendrons. ٢. elles sont parties. ٣. Le métro était fermé. Nous avons donc pris le bus."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "تعميم المديرية العامة لتربية ذي قار بشأن مناهج الفرنسية 2026-2027",
+      "url": "https://t.me/educdhiqar/14805"
+    },
+    {
+      "title": "Le Nouveau Sans Frontières 6، الطبعة الوزارية التاسعة المنقحة (2023)، نسخة الكتاب",
+      "url": "https://drive.usercontent.google.com/download?id=1VTF5zrF_vhqnLmlVO0ThtIirGSjy1k9v&export=download"
+    }
+  ],
+  "public_sources": false,
+  "compact_answers": true
+}

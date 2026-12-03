@@ -1,0 +1,410 @@
+{
+  "title": "ملزمة اللغة الإنكليزية | English for Iraq",
+  "grade": "السادس الإعدادي (العلمي والأدبي)",
+  "subject": "اللغة الإنكليزية",
+  "author": "طه علي الزرجاوي",
+  "publisher": "طه أندرويد",
+  "description": "ملزمة أصلية للوحدات الثماني من كتاب الطالب المتحقق منه وملحقي الرواية والمسرحية، مع شروح وتمارين محلولة وقطع جديدة. لا تدّعي هذه الملزمة أن كل نشاط داخلٌ في الامتحان الوزاري؛ اعتمد تعميم سنتك لتحديد المشمول.",
+  "units": [
+    {
+      "title": "Unit 1 | The health service",
+      "topics": [
+        {
+          "title": "قراءة: موعد بعد زيارة العيادة",
+          "explain": "قطعة أصلية. حدّد المشكلة، ثم فرّق بين قرار الممرضة وما فعله الطالب بالفعل.",
+          "example": "Ali used to walk to school, but last year he began taking the bus. One afternoon, while he was playing basketball, he fell and hurt his ankle. His teacher helped him get to the school office, where a nurse asked what had happened. She arranged for his family to take him to a clinic. Ali missed the next match, but he kept score for his teammates. He has returned to practice now.",
+          "practice": "1. How did Ali usually travel before last year? 2. What was he doing when he fell? 3. Who arranged the clinic visit? 4. How did he help at the next match?",
+          "answer": "1. He used to walk. 2. He was playing basketball. 3. The nurse. 4. He kept score."
+        },
+        {
+          "title": "Past simple, past continuous and used to",
+          "explain": "الماضي البسيط لحدث مكتمل؛ المستمر was/were + -ing لخلفية جارية عند وقوع حدث. used to + base verb لعادة أو حالة ماضية لم تعد قائمة عادة. مع did في الصيغة التعليمية: did you use to وdidn’t use to.",
+          "example": "While I was waiting, the nurse called my name. We used to cycle together. Did you use to play every weekend?",
+          "practice": "1. I (fill) in the form when the phone (ring). 2. Rewrite with used to: She often walked to school, but not now. 3. Make negative: He used to take the bus.",
+          "answer": "1. was filling / rang. 2. She used to walk to school. 3. He didn’t use to take the bus."
+        },
+        {
+          "title": "الصحة: مفردات وتكوين كلمات",
+          "explain": "take up = يبدأ هواية أو عادة؛ give up = يقلع؛ get over = يتعافى. في كميات الطعام: many/few مع المعدود، much/little مع غير المعدود، a few/a little تعني بعضًا لا انعدام المقدار. تتغير صيغة الكلمة بإضافة -y أو -ful أو -less، أو نفيها بـ un-/in-/im- وفق الكلمة.",
+          "example": "He gave up fizzy drinks and took up swimming. A few pupils asked about unhealthy snacks. A little water was left.",
+          "practice": "1. Choose much/many patients. 2. Form the negative of healthy. 3. Complete with a phrasal verb: She started swimming as a hobby. 4. Give the adjective from care meaning without care.",
+          "answer": "1. many. 2. unhealthy. 3. She took up swimming. 4. careless."
+        },
+        {
+          "title": "الاستماع: أعداد ومواعيد",
+          "explain": "يقرأ زميل الإعلان مرتين بينما لا تنظر للنص. التقط وقت الوصول والغرفة والرقم.",
+          "example": "Your appointment is on Tuesday at 10:40. Please arrive ten minutes early and wait outside Room 12. Bring your school card. If you need to change the appointment, call extension 36.",
+          "practice": "1. At what time should the student arrive? 2. Which room? 3. What is the extension?",
+          "answer": "1. 10:30. 2. Room 12. 3. 36."
+        },
+        {
+          "title": "مهارات الكتابة: تلخيص وحجة قصيرة",
+          "explain": "في التلخيص احذف التفاصيل غير الضرورية دون اختلاق نتيجة. في النقاش استخدم first, however, therefore أو on the other hand. فرّق بين القرار والمبرر والرأي.",
+          "example": "A school notice says the sports hall now opens at lunch twice a week. Summary: Pupils can use the sports hall during two lunch breaks each week.",
+          "practice": "Write three sentences arguing for a healthier school canteen. Include one contrast.",
+          "answer": "Fresh choices can give pupils more options at lunch. However, prices should stay affordable. Therefore, the school could offer a low-cost fruit and sandwich option."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 | The police and armed forces",
+      "topics": [
+        {
+          "title": "قراءة: العثور على حقيبة قرب المحطة",
+          "explain": "اقرأ للاستدلال من غير النصيحة الأمنية التفصيلية؛ القطعة تدور حول الاتصال بالخدمة العامة وتحديد المعلومات.",
+          "example": "While Lina was waiting for a bus, she noticed that another passenger had left a bag beside a bench. She told a station employee, who asked for a brief description and the time she had seen it. Lina said it was blue and had a yellow label. The employee recorded the report. Later that afternoon, an officer called Lina to confirm the location. A visitor was able to collect the bag after describing it accurately.",
+          "practice": "1. Where was the bag? 2. What colour was its label? 3. Why did the officer call Lina? 4. What did the visitor do before collecting it?",
+          "answer": "1. Beside a bench at the station. 2. Yellow. 3. To confirm the location. 4. Described it accurately."
+        },
+        {
+          "title": "should/shouldn’t, must and have to",
+          "explain": "should للنصيحة أو التوقع بحسب السياق. must/have to للإلزام. للتعبير عن ضرورة في الماضي: had to. mustn’t = ممنوع، don’t have to = ليس إلزاميًا. need to لصياغة الحاجة.",
+          "example": "You should write down the time. The report should be ready by noon. Staff have to wear their badges. You mustn’t enter this area. You don’t have to sign a second form.",
+          "practice": "1. It isn’t necessary to print the form. 2. Yesterday we were required to attend. 3. Give advice about checking a date. 4. It is against the rules to park here.",
+          "answer": "1. You don’t have to print it. 2. We had to attend. 3. You should check the date. 4. You mustn’t park here."
+        },
+        {
+          "title": "الطلبات والاقتراحات والعروض",
+          "explain": "Could you + base verb? وWould you mind + -ing? لطلب مؤدب. Shall I + base verb? للعرض. How about + -ing? وWhy don’t we + base verb? للاقتراح. في رد Would you mind? يفيد No, not at all قبول الطلب.",
+          "example": "Could you show me the form? Would you mind waiting here? Shall I call the office? How about filling it in together?",
+          "practice": "1. Make a polite request to spell a surname. 2. Offer to bring a form. 3. Suggest checking the address together.",
+          "answer": "1. Could you spell your surname, please? 2. Shall I bring a form? 3. How about checking the address together?"
+        },
+        {
+          "title": "المبني للمجهول غير الرسمي والمفردات",
+          "explain": "نستخدم get + past participle أحيانًا في الكلام غير الرسمي، خصوصًا للأحداث التي تقع للفاعل؛ be + past participle أعم. اختصارات: ID هو identity document/identification بحسب السياق، وID card بطاقة هوية. أمثلة تراكيب اسمية: police officer، traffic lights، station entrance.",
+          "example": "His bicycle got damaged. The forms were checked at reception. The police officer asked for an ID card.",
+          "practice": "1. Rewrite informally: Her window was broken. 2. Join traffic + lights. 3. Use a neutral passive: Someone checks IDs at reception.",
+          "answer": "1. Her window got broken. 2. traffic lights. 3. IDs are checked at reception."
+        },
+        {
+          "title": "تحويل ملاحظات إلى تقرير قصير",
+          "explain": "رتّب المكان والوقت والوصف والإجراء بدل حشد العبارات. لا تنسب رأيًا إلى شخص دون دليل؛ لا تخلط بين صاحب التقرير والشاهد.",
+          "example": "Notes: 3:15, station gate, visitor left a red folder, employee wrote a report. Report: At 3:15, a visitor left a red folder near the station gate. An employee recorded the incident.",
+          "practice": "Write a two-sentence report: 11:20, library entrance, lost key, caretaker received it.",
+          "answer": "At 11:20, a key was found near the library entrance. It was handed to the caretaker."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 | Vocational training",
+      "topics": [
+        {
+          "title": "قراءة: تجربة تدريب صيفية",
+          "explain": "استخرج السبب والنتيجة، وحدد المعلومة التي تتعلق بموقف ماضٍ لم يحدث.",
+          "example": "Mariam wanted to study design, but she had never used the workshop tools. Her careers adviser suggested a short vocational course. At first she felt nervous. By the end of the month, she had drawn a plan and made a model. Her trainer said that she could apply for a longer placement. Mariam regretted missing the first session because it covered the registration process.",
+          "practice": "1. What did she want to study? 2. Who suggested the course? 3. What had she made by the end? 4. Why did she regret missing the first session?",
+          "answer": "1. Design. 2. Her careers adviser. 3. A model; she had also drawn a plan. 4. It covered registration."
+        },
+        {
+          "title": "الشروط الصفري والأول والثاني",
+          "explain": "صفري If + present, present للنتيجة العامة. أول If + present, will + base للنتيجة المحتملة. ثانٍ If + past, would + base للتخيل. نحافظ عادة على فعل الشرط دون will في هذه الصيغ.",
+          "example": "If you heat ice, it melts. If she finishes early, she will apply today. If I had a workshop, I would practise at weekends.",
+          "practice": "1. If water (freeze), it (turn) into ice. 2. If she (meet) the deadline, they (consider) her. 3. If I (have) the skill, I (volunteer) now.",
+          "answer": "1. freezes / turns. 2. meets / will consider. 3. had / would volunteer."
+        },
+        {
+          "title": "الشرط الثالث والندم",
+          "explain": "If + past perfect, would have + V3 للتصور البديل لماضٍ انتهى. I wish + past perfect للتعبير عن ندم ماضٍ. راجع أي حدث وقع وأيهما لم يقع بدل حفظ الصيغة وحدها.",
+          "example": "If I had read the notice, I would have registered. I wish I had attended the first lesson.",
+          "practice": "1. He didn’t bring the form, so he missed the course. Express third conditional. 2. I forgot to ask. Express regret.",
+          "answer": "1. If he had brought the form, he wouldn’t have missed the course. 2. I wish I hadn’t forgotten to ask."
+        },
+        {
+          "title": "الكلام المنقول والأسئلة",
+          "explain": "مع said أو told في الماضي يحدث غالبًا رجوع زمني حسب السياق. told يحتاج شخصًا. السؤال المسموع Yes/No ينقل بـ if/whether مع ترتيب خبر؛ يبقى Wh في السؤال المنقول من دون ترتيب استفهام مباشر.",
+          "example": "‘I will start on Monday,’ Salim said. Salim said that he would start on Monday. ‘Where do you train?’ She asked where I trained.",
+          "practice": "1. Report: ‘Can you draw plans?’ he asked me. 2. Report: ‘I work in the workshop,’ Amina said. 3. Report: ‘Where are the forms?’ she asked.",
+          "answer": "1. He asked me if I could draw plans. 2. Amina said that she worked in the workshop. 3. She asked where the forms were."
+        },
+        {
+          "title": "لغة التدريب والمهنة وتدوين المعلومات",
+          "explain": "trainee = متدرب، tutor = مدرّس أو موجّه، qualification = مؤهل، vacancy = شاغر، apprenticeship = تدريب مهني مرتبط بالعمل. عند التحضير لمقابلة حدد المهارة ثم قدّم دليلًا واحدًا عليها.",
+          "example": "I have basic design skills. I drew a plan during my placement and presented it to the team.",
+          "practice": "Write a short response to ‘Why do you want to join our course?’ Include a skill and a reason.",
+          "answer": "I want to improve my workshop skills. I enjoy drawing simple plans, and this course would help me turn them into models."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 | The world of business: Review 1-3",
+      "topics": [
+        {
+          "title": "قراءة: خدمة إصلاح صغيرة",
+          "explain": "اقرأ لتمييز وصف العمل والمشكلة وخطوات التحسين. أجب من القطعة قبل رأيك.",
+          "example": "Nada and Omar started a bicycle repair stand at the school fair. At first, visitors had to wait because both volunteers were repairing bikes. While Omar was fixing a wheel, Nada wrote a sign with prices and opened a short waiting list. She told the teacher that written instructions had made the service easier. If they run the stand next year, they will invite a third volunteer.",
+          "practice": "1. What service did they run? 2. Why did visitors wait? 3. How did Nada organise demand? 4. What will they do if they run it again?",
+          "answer": "1. A bicycle repair stand. 2. Both volunteers were busy repairing bicycles. 3. She put up a price sign and opened a waiting list. 4. Invite a third volunteer."
+        },
+        {
+          "title": "مراجعة التحويلات الأساسية",
+          "explain": "تتعقب المراجعة الحدث والزمن والهدف. حدد من يتكلم، وهل الشرط حقيقي أو ماضٍ مخالف، وما إذا كانت الجملة تعبر عن نصيحة أو واجب.",
+          "example": "The shop used to close early. If we had checked the price, we would have ordered less. He said that the cost was clear.",
+          "practice": "1. Use past continuous: They (count) the orders when I arrived. 2. Use first conditional: If we (open) earlier, more people (come). 3. Report: ‘I can help,’ she said. 4. Give a polite request to see the price list.",
+          "answer": "1. were counting. 2. open / will come. 3. She said that she could help. 4. Could I see the price list, please?"
+        },
+        {
+          "title": "الكتابة: قيّم قرارًا تجاريًا في فقرة",
+          "explain": "اكتب ماذا حدث، ثم ماذا ستغير، وسببًا يمكن التحقق منه. الأرقام تعليمية خيالية وليست بيانات أعمال حقيقية.",
+          "example": "On Saturday, ten customers waited after noon. Next time, we should take bookings so customers know when to return.",
+          "practice": "Use these notes for a short paragraph: late sign; five customers asked the price; suggest an earlier poster.",
+          "answer": "The sign was put up late, and five customers asked about the price. Next time, we should put up a price poster before opening. It would make the order process clearer."
+        }
+      ]
+    },
+    {
+      "title": "Unit 5 | Holidays",
+      "topics": [
+        {
+          "title": "قراءة: رحلة لم تنتهِ بعد",
+          "explain": "انتبِه إلى التواريخ والمدة وتصرفات وقت الكتابة. القطعة نموذج أصلي لوصف رحلة.",
+          "example": "I’ve been staying with my cousin in Basra since Sunday. We have already visited a museum, and today we are taking a boat trip. Yesterday, we reached the ticket office after our guide had bought the tickets. The boatman showed us a quiet area where fishing boats were tied up. I’ve never travelled by river before, so I am looking forward to the trip.",
+          "practice": "1. Since when has the writer stayed with the cousin? 2. What have they already done? 3. Which happened first: reaching the office or buying the tickets? 4. Why is the writer looking forward to the trip?",
+          "answer": "1. Since Sunday. 2. Visited a museum. 3. Buying the tickets. 4. The writer has never travelled by river before."
+        },
+        {
+          "title": "المضارع التام والتام المستمر: ever/never وfor/since",
+          "explain": "have/has + V3 يبرز تجربة أو نتيجة، وhave/has been + -ing نشاطًا ممتدًا. What matters is the context: How long have you lived here? وHow long have you been living here? قد تصحان. for مدة، since نقطة بدء، ever/never شائعان في أسئلة التجربة وأجوبتها.",
+          "example": "Have you ever stayed at a campsite? I’ve never stayed at one. They’ve been travelling for four hours.",
+          "practice": "1. Complete: I (wait) since nine and I am still here. 2. Ask about experience using ever and visit. 3. Choose for/since 2021.",
+          "answer": "1. have been waiting. 2. Have you ever visited …? 3. since 2021."
+        },
+        {
+          "title": "Past perfect ومقارنة الأزمنة",
+          "explain": "had + V3 لما وقع قبل نقطة ماضية أخرى. مع وقت ماضٍ منتهٍ واضح مثل yesterday استخدم simple past للحدث، لا present perfect إلا إذا تغيّر سياق الزمن. زمن now يختلف عن so far وعن before they arrived.",
+          "example": "By the time we got there, the shop had closed. I lost my ticket yesterday. I’ve already found a replacement.",
+          "practice": "1. When we arrived, the bus already (leave). 2. Correct: I have visited the fort yesterday. 3. Choose: She (has finished/finished) two chapters so far today.",
+          "answer": "1. had already left. 2. I visited the fort yesterday. 3. has finished."
+        },
+        {
+          "title": "الجمل الموصولة ومفردات السفر",
+          "explain": "who/that للأشخاص في الجمل اللازمة؛ which/that للأشياء؛ where للمكان. المعلومات الزائدة تأتي بين فواصل ولا نستخدم that بدل who/which فيها. عبارات: travel guide، ticket office، guest house، book a room، catch a train.",
+          "example": "That is the lodge where we stayed. My guide, who grew up nearby, knew the route well.",
+          "practice": "1. Join: This is the museum. I saw the painting there. 2. Join: We met an artist. The artist makes travel posters. 3. Pair catch with a flight or a hotel.",
+          "answer": "1. This is the museum where I saw the painting. 2. We met an artist who makes travel posters. 3. a flight."
+        },
+        {
+          "title": "كتابة وصف متماسك وتقويم موقف الكاتب",
+          "explain": "ابدأ بالموقع والسبب، ثم النشاط والانطباع. استخدم first, later, however, finally وفق العلاقة. استخرج موقف الكاتب من صفة أو تفضيل لا من تخمينك.",
+          "example": "First, we explored the market. However, the streets were crowded. Later, we found a quiet café by the river. The boat trip was the highlight.",
+          "practice": "Write a three-sentence holiday description that uses later and includes a personal judgement.",
+          "answer": "We visited a riverside town on Friday. Later, we took a small boat to a nearby village. The village market was the best part because the people were welcoming."
+        }
+      ]
+    },
+    {
+      "title": "Unit 6 | Banking and finance",
+      "topics": [
+        {
+          "title": "قراءة: تصحيح قيد مصرفي",
+          "explain": "استخرج الوقائع من الرسالة ثم حدّد الطلب بوضوح. المثال تعليمي ولغوي، لا نصيحة مصرفية.",
+          "example": "Dear Customer Service, I checked my account on Monday and noticed that one payment of 25 dinars had been listed twice. The shop issued just one receipt. I visited the branch on Tuesday and was asked to keep a copy of my statement. Could you please review the two entries and confirm whether one should be removed? I would appreciate a written response. Yours faithfully, Rami N.",
+          "practice": "1. What amount appeared twice? 2. What did the shop issue? 3. What was Rami asked to keep? 4. What form of reply does he ask for?",
+          "answer": "1. 25 dinars. 2. One receipt. 3. A copy of his statement. 4. A written response."
+        },
+        {
+          "title": "المبني للمعلوم والمجهول",
+          "explain": "ضع المفعول أولًا ثم be بالزمن المناسب + V3. present simple: is/are; past: was/were; present perfect: has/have been؛ future: will be؛ modal: can/must be. اختر المعلوم عندما يكون الفاعل هو المهم.",
+          "example": "The bank sent the notice → The notice was sent. They have checked the entries → The entries have been checked.",
+          "practice": "Transform: 1. They check each form. 2. Someone has corrected the total. 3. They will send the reply. 4. Staff must record the reference.",
+          "answer": "1. Each form is checked. 2. The total has been corrected. 3. The reply will be sent. 4. The reference must be recorded."
+        },
+        {
+          "title": "مراجعة الشروط واستنتاج الماضي",
+          "explain": "اختيار الشرط يعتمد المعنى (حقيقي أو افتراضي أو ماضٍ مخالف). الاستنتاج عن الماضي: must/might/can’t have + V3؛ must قرينة قوية، might احتمال، can’t استبعاد قوي. لا تجعل مجرد الشك دليلًا كافيًا.",
+          "example": "One payment has the same reference as the other. It might have been recorded twice; we need to check. If the bank finds an error, it will send a correction.",
+          "practice": "1. It’s possible the clerk entered it twice. 2. The branch was closed and nobody had access; he couldn’t have visited it that day. Rewrite using can’t. 3. If she (save) the file yesterday, she (have) a copy now. Use a past alternative and present result.",
+          "answer": "1. The clerk might have entered it twice. 2. He can’t have visited it that day. 3. If she had saved the file yesterday, she would have a copy now."
+        },
+        {
+          "title": "مصطلحات ورسالة شكوى",
+          "explain": "balance رصيد؛ deposit إيداع؛ withdrawal سحب؛ statement كشف؛ receipt إيصال؛ interest فائدة أو اهتمام وفق السياق؛ account حساب. الرسالة الرسمية تذكر المشكلة والدليل والطلب، وتحذف بيانات شخصية غير لازمة.",
+          "example": "I am writing about a payment shown twice. Could you please investigate the entries and inform me of the result?",
+          "practice": "1. Choose statement/receipt for a periodic list of account transactions. 2. Rewrite formally: Fix this and tell me now. 3. Summarise: One payment, two entries, review requested.",
+          "answer": "1. statement. 2. Could you please review this issue and let me know the result? 3. The customer asked the bank to check a payment that was listed twice."
+        }
+      ]
+    },
+    {
+      "title": "Unit 7 | Further education",
+      "topics": [
+        {
+          "title": "قراءة: اختيار برنامج بعد المدرسة",
+          "explain": "قارن خطط الطالبين، ثم استخرج دليلًا على أن الخطة قابلة للتغيير.",
+          "example": "Hadi was going to study full-time, but his timetable changed after he found a part-time job. He is now applying for an evening course in computer design. His sister Noor has arranged to visit a college on Thursday. The open day starts at ten. If she likes the course, she will apply before the deadline. Neither student has made a final decision yet.",
+          "practice": "1. What changed Hadi’s first plan? 2. Which course is he applying for? 3. When does the open day start? 4. What shows the plans are not final?",
+          "answer": "1. He found a part-time job and his timetable changed. 2. An evening course in computer design. 3. At ten. 4. Neither student has made a final decision."
+        },
+        {
+          "title": "اختيار صيغة المستقبل",
+          "explain": "will لتوقع أو قرار لحظي؛ be going to لنية موجودة أو توقع له قرينة؛ present continuous لترتيب شخصي منسق؛ simple present للجداول. السياق هو المرجع، وقد تتداخل بعض الصيغ دون تناقض.",
+          "example": "I’ll answer the phone. I’m going to apply next year. We’re meeting the adviser on Monday. The class begins at nine.",
+          "practice": "1. Ringing phone: I (answer) it. 2. Fixed appointment: We (meet) the tutor at 3 on Monday. 3. Timetable: The train (leave) at 8. 4. Ticket and plans already in place: We (travel) this Friday.",
+          "answer": "1. will answer. 2. are meeting. 3. leaves. 4. are travelling (or are going to travel if presented as an intention)."
+        },
+        {
+          "title": "المستقبل من منظور ماضٍ",
+          "explain": "was/were going to لخطة ماضية، لا يشترط أن تنفذ. would يمثل حدثًا كان مستقبليًا من منظور ماضٍ، فهو شائع في النقل. اذكر إن تغيرت الخطة فعليًا عند الحاجة.",
+          "example": "I was going to enrol in July, but the course moved to August. She said that classes would start in September.",
+          "practice": "1. Rewrite from past viewpoint: I am going to study in Basra, but I changed my mind. 2. Report: ‘The exam will finish at two,’ the tutor said.",
+          "answer": "1. I was going to study in Basra, but I changed my mind. 2. The tutor said that the exam would finish at two."
+        },
+        {
+          "title": "مفردات التعليم وعائلات الكلمات",
+          "explain": "admit/admission؛ apply/application/applicant؛ educate/education/educational؛ qualify/qualification/qualified. حدّد الجزء المطلوب من الكلام بحسب موضع الفراغ، ثم راجع تغيير الإملاء.",
+          "example": "The applicant completed the application. The college offers educational support. A qualification is useful for some jobs.",
+          "practice": "1. The … (apply) signed the form. 2. This course leads to a … (qualify). 3. Give the adjective in the education family.",
+          "answer": "1. applicant. 2. qualification. 3. educational."
+        },
+        {
+          "title": "الإنشاء: الإيجابيات والسلبيات وعرض الرأي",
+          "explain": "المقال المتوازن مقدمة، فائدة مع مثال، كلفة أو عيب مع مثال، ثم خلاصة مرتبطة بالحالة. في العرض الشفهي يمكن أن تبدأ بـ In my view واستعمال for example وhowever وas a result.",
+          "example": "An evening course can fit a working student’s schedule. However, late classes can make travel harder. The best option depends on transport and work hours.",
+          "practice": "Write three lines comparing full-time and part-time study.",
+          "answer": "Full-time study can help students finish sooner. Part-time study gives working students more flexibility, but the course may take longer. The best choice depends on the student’s schedule and goals."
+        }
+      ]
+    },
+    {
+      "title": "Unit 8 | The environment and recycling: Review 5-7",
+      "topics": [
+        {
+          "title": "قراءة: مشروع إعادة التدوير المدرسي",
+          "explain": "محتوى الوحدة موجود في الكتاب. تتبع عملية الفرز ثم التغيير المستقبلي، وانتبه إلى الفعل الزمني والمبني للمجهول.",
+          "example": "The school has collected recyclable paper for three months. Every Thursday, the bins are emptied and the paper is sorted by a team of volunteers. Last week, some wet pieces had been put in the wrong bin before the team arrived. As a result, the school is putting clearer labels on each container. If the new labels work well, the project will be introduced in two more schools.",
+          "practice": "1. How long has the school collected paper? 2. When are the bins emptied? 3. What happened before the team arrived? 4. What will happen if the new labels work?",
+          "answer": "1. For three months. 2. Every Thursday. 3. Some wet pieces had been put in the wrong bin. 4. Two more schools will introduce the project."
+        },
+        {
+          "title": "المراجعة: المبني للمجهول، المستقبل والأزمنة",
+          "explain": "اكتب العملية على شكل خطوات؛ اختر الصيغة بحسب المراد. فرّق بين will be + V3 والمضارع المجهول is/are + V3. طابق for مع المدة، وsince مع بدايتها.",
+          "example": "First, paper is sorted. Next, it is weighed. If the trial succeeds, the scheme will be expanded.",
+          "practice": "1. Rewrite passively: Staff weigh each box. 2. Complete: We have used these bins … March. 3. Rewrite: The school will launch the project next week. 4. Choose had prepared/has prepared: We arrived after she … the labels.",
+          "answer": "1. Each box is weighed. 2. since. 3. The project will be launched next week. 4. had prepared."
+        },
+        {
+          "title": "استماع مقروء ومخطط عملية",
+          "explain": "اقرأ لصديق مرتين ثم خذ منه آخرَ معلومة حفظها. اكتب عمليتين في صناديق تتصل بأسهم.",
+          "example": "First, glass bottles are separated from metal cans. Then the containers are checked. Anything dirty is set aside. Finally, the clean material is weighed and taken away.",
+          "practice": "1. What is separated from metal cans? 2. What is set aside? 3. What happens immediately before the material is taken away?",
+          "answer": "1. Glass bottles. 2. Anything dirty. 3. The clean material is weighed."
+        }
+      ]
+    },
+    {
+      "title": "Literature Focus A | Pride and Prejudice (ص 98-111)",
+      "topics": [
+        {
+          "title": "Section 1 | عائلة بينيت ووصول بينغلي",
+          "explain": "تقدم الرواية لجين أوستن عائلة بينيت وحديثها عن استئجار بينغلي الضيعة المجاورة Netherfield. ترى السيدة بينيت في وصوله فرصة لزواج إحدى بناتها؛ يثير اختلاف أسلوب الزوجين مفارقة اجتماعية.",
+          "example": "Analytical model: Mrs Bennet treats the new arrival as a family opportunity rather than simply a change in the neighbourhood.",
+          "practice": "1. Why does Mrs Bennet want her husband to visit Bingley? 2. What does her interest suggest about marriage in the setting?",
+          "answer": "1. She hopes he may marry one of her daughters. 2. Marriage is viewed as a matter of family prospects and social security as well as affection."
+        },
+        {
+          "title": "Section 2 | الحفل والانطباع الأول",
+          "explain": "يلتقي بينغلي ودارسي بعائلة بينيت في الحفل. بينغلي اجتماعي ويشجع دارسي على الرقص؛ يتحفظ دارسي ويستخف بإليزابيث، فتتشكل لديها صورة أولية سلبية. الانطباع هنا جزء من الصراع لا حكم نهائي.",
+          "example": "Bingley’s sociability makes Darcy’s reserve stand out. The contrast shapes what others expect from each man.",
+          "practice": "1. Which man encourages the other to dance? 2. How does Darcy’s conduct affect Elizabeth’s first impression?",
+          "answer": "1. Bingley. 2. His dismissive attitude makes her judge him unfavourably."
+        },
+        {
+          "title": "Section 3 | مرض جين وزيارة إليزابيث",
+          "explain": "تزور جين ضيعة Netherfield وتمرض هناك، فتذهب إليزابيث للاطمئنان عليها. تلاحظ عناية بينغلي الصادقة بجين، وتظهر فروق التصرف بينه وبين بقية أهل المنزل. قارن الفعل الظاهر بالدافع الذي تستنتجه.",
+          "example": "Evidence-based model: Elizabeth distinguishes Bingley’s concern for Jane from the social behaviour of the other guests.",
+          "practice": "1. Why does Elizabeth go to Netherfield? 2. What does Bingley’s treatment of Jane suggest?",
+          "answer": "1. To look after Jane when she is ill. 2. He is genuinely concerned about her."
+        },
+        {
+          "title": "Section 4 | رواية ويكهام عن دارسي",
+          "explain": "يشرح ويكهام لإليزابيث خصومته مع دارسي، مركزًا على ما اعتقد أنه وُعد به بعد وفاة والد دارسي. جاذبية الراوي لا تثبت صدق كلامه. لا تُرقِّ رواية شخصية واحدة إلى حقيقة يحكم بها القارئ.",
+          "example": "Evidence check: Wickham’s account makes Elizabeth’s earlier view of Darcy seem plausible, but at this point she has heard only one side.",
+          "practice": "1. Who gives Elizabeth this account? 2. Why might she accept it quickly? 3. What should a careful reader wait for?",
+          "answer": "1. Wickham. 2. It fits her previous dislike of Darcy. 3. Independent evidence or another account."
+        },
+        {
+          "title": "Section 5 | العرض الأول ورفض إليزابيث",
+          "explain": "يعرض دارسي الزواج ويجعل الفروق الاجتماعية جزءًا من كلامه. ترفض إليزابيث وتواجهه بموقفه من علاقة جين وبينغلي وبما سمعته عن ويكهام. حلل أثر طريقة العرض بدل قول «رفضته» فقط.",
+          "example": "A proposal can intensify conflict when apparent affection is mixed with a judgement about social rank.",
+          "practice": "1. Name two reasons Elizabeth gives for her negative judgement. 2. Why does the manner of the proposal matter?",
+          "answer": "1. His interference with Jane and Bingley, and Wickham’s account. 2. His emphasis on social differences makes the proposal sound condescending."
+        },
+        {
+          "title": "Section 6 | الرسالة ومراجعة الحكم",
+          "explain": "يشرح دارسي قراراته في رسالة، فتواجه إليزابيث معلومات تناقض انطباعها الأول. يختلف اللقاء اللاحق بعد تغير فهمها وأسلوب دارسي، فتقبل العلاقة في نهاية تطور المشاعر. راقب دور المعطيات الجديدة في المراجعة.",
+          "example": "The letter functions as a turning point because Elizabeth must reassess explanations she once treated as certain.",
+          "practice": "1. What helps Elizabeth reconsider her opinion? 2. Compare her response to the first and later proposals. 3. State one theme without retelling the plot.",
+          "answer": "1. Darcy’s letter and later evidence. 2. She first refuses; her judgement and feelings change, and she later accepts. 3. First impressions should be tested against evidence."
+        }
+      ]
+    },
+    {
+      "title": "Literature Focus B | As You Like It (ص 112-125)",
+      "topics": [
+        {
+          "title": "Section 1 | أورلاندو وأوليفر",
+          "explain": "يبدأ المقطع من خلاف أورلاندو وأخيه الأكبر أوليفر على المعاملة وما كان ينبغي أن يحصل عليه أورلاندو من تعليم وتربية بحسب رغبة أبيهما. يثير اللقاء بين الأخوين مسألة المسؤولية أكثر مما يثير المال وحده.",
+          "example": "The opening conflict exposes the unequal power of the brothers inside their own household.",
+          "practice": "1. Why does Orlando resent Oliver? 2. What idea is raised by Orlando’s demand for an education?",
+          "answer": "1. Oliver does not provide the upbringing and education Orlando believes their father intended. 2. Family status can distribute prospects and power unequally."
+        },
+        {
+          "title": "Section 2 | مغادرة البلاط والبحث",
+          "explain": "بعد المصارعة وتقارب أورلاندو وروزالند، يضطر أكثر من شخص إلى مغادرة عالم البلاط. يصدر البحث في مشهد البلاط عن تخمينات قائمة على الغياب وما سمعه الخدم. تذهب روزالند وسيليا إلى الغابة وتخفيان هويتهما.",
+          "example": "The report about the missing people gives the court clues, not complete knowledge. The audience is invited to notice that gap.",
+          "practice": "1. Which two women leave together? 2. Why are the court’s conclusions incomplete?",
+          "answer": "1. Rosalind and Celia. 2. The search depends on reports and assumptions; they do not know all the travellers’ plans."
+        },
+        {
+          "title": "Section 3 | شعر أورلاندو وتنكر روزالند",
+          "explain": "في الغابة يعلق أورلاندو أبياتًا لروزلاند، بينما تتكلم معه روزالند متنكرةً باسم Ganymede. يتيح التنكر لها اختبار طريقة تعبيره، ويعرف الجمهور حقيقة لا يعرفها أورلاندو.",
+          "example": "Dramatic irony arises because the audience recognises the person whom Orlando treats as someone else.",
+          "practice": "1. Whom does Orlando praise in his poems? 2. Who is Ganymede? 3. Why is this situation dramatically ironic?",
+          "answer": "1. Rosalind. 2. Rosalind in disguise. 3. The audience knows her identity, but Orlando does not."
+        },
+        {
+          "title": "Section 4 | فيبي وسلفيوس",
+          "explain": "يحب سلفيوس فيبي، وهي لا تبادله الحب. تستنكر فيبي المبالغة في تصوير نظرتها كأنها سلاح، وتتدخل روزالند المتنكرة. يصنع اتجاه العاطفة نحو أشخاص مختلفين تعقيدًا كوميديًا.",
+          "example": "Comic pattern: the person being pursued turns her attention elsewhere, so each character’s wish obstructs another’s.",
+          "practice": "1. Whom does Silvius love? 2. Why is Phoebe’s reaction to his language important?",
+          "answer": "1. Phoebe. 2. She challenges his exaggerated description of her rejection as if her gaze could physically harm him."
+        },
+        {
+          "title": "Section 5 | إنقاذ أوليفر والتحول",
+          "explain": "يروي أوليفر أن أورلاندو أنقذه في الغابة بدل أن يتركه لمصيره، رغم خصومتهما. تبرز المفارقة: من عومل بقسوة يختار الرحمة. يعمل التقرير المسرحي على نقل فعل حدث خارج المشهد الذي نسمع فيه الحكاية.",
+          "example": "Orlando’s choice contrasts with Oliver’s earlier behaviour and prepares the way for reconciliation.",
+          "practice": "1. Who rescues Oliver? 2. Why is the rescue significant beyond the immediate danger?",
+          "answer": "1. Orlando. 2. He chooses compassion rather than revenge, which helps transform the relationship."
+        },
+        {
+          "title": "Section 6 | كشف الهويات والخاتمة",
+          "explain": "في الخاتمة تعود روزالند من دون التنكر، ويُمكن حل الوعود العاطفية المربكة. تجمع النهاية أزواجًا منهم روزالند وأورلاندو، وسيليا وأوليفر. يصالح الختام بين هويات عرفها الجمهور وخفيت عن بعض الشخصيات.",
+          "example": "The revelation turns the earlier confusion into an intelligible set of relationships; that is a familiar comic resolution.",
+          "practice": "1. Whose disguise ends? 2. Name two couples in the conclusion. 3. Contrast the ending with Section 1.",
+          "answer": "1. Rosalind’s disguise as Ganymede. 2. Rosalind and Orlando; Celia and Oliver. 3. Disputes about rank and treatment give way to recognition and reconciliation."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "كتاب الطالب English for Iraq - 6th Preparatory، وزارة التربية/Garnet، إصدار مطبوع ©2025",
+      "url": "https://drive.google.com/file/d/1tkZ6vNzskd8QT9kQvjQ6ghEI-X0oulwV/view"
+    },
+    {
+      "title": "خريطة الوحدات في كتاب الطالب",
+      "url": "https://drive.google.com/file/d/1tkZ6vNzskd8QT9kQvjQ6ghEI-X0oulwV/view#page=5"
+    },
+    {
+      "title": "بداية قسم Literature Focus في كتاب الطالب",
+      "url": "https://drive.google.com/file/d/1tkZ6vNzskd8QT9kQvjQ6ghEI-X0oulwV/view#page=99"
+    },
+    {
+      "title": "فهرسة النسخة نفسها للعلمي والأدبي",
+      "url": "https://eduiiq.com/book/a64/"
+    }
+  ],
+  "year": "سلسلة ملازم طه برو",
+  "public_sources": false,
+  "edition_note": "ملزمة أصلية للوحدات الثماني من كتاب الطالب المتحقق منه وملحقي الرواية والمسرحية، مع شروح وتمارين محلولة وقطع جديدة. لا تدّعي هذه الملزمة أن كل نشاط داخلٌ في الامتحان الوزاري؛ اعتمد تعميم سنتك لتحديد المشمول."
+}
