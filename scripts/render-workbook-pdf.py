@@ -32,6 +32,11 @@ for start in range(0,len(answers),3):
  for ut,ans in answers[start:start+3]:
   body+=f'<div class=answers><h3>{e(ut)}</h3><ol>'+''.join(f'<li>{e(x)}</li>' for x in ans)+'</ol></div>'
  body+='</section>'
+figures=d.get("figures",[])
+figure_sections={}
+for figure in figures:
+ figure_sections[body.count("<section")]=figure["kind"]
+ body+='<section><header><small>المراجعة البصرية</small><h2>'+e(figure['title'])+'</h2></header><p>'+e(figure['intro'])+'</p>'+"".join("<p>"+e(prompt)+"</p>" for prompt in figure['prompts'])+"</section>"
 out.parent.mkdir(parents=True,exist_ok=True)
 preview=out.with_suffix('.print.html');preview.write_text(body+'</body></html>')
 sections=re.findall(r"<section[^>]*>.*?</section>",body,re.S)
@@ -49,6 +54,7 @@ for idx,sec in enumerate(sections):
   visual[page_count]='shapes'
  if 'أجزاء النبات' in sec and 'جسم الإنسان' in sec:
   visual[page_count]='plant'
+ if idx in figure_sections: visual[page_count]=figure_sections[idx]
  more=1
  while more:
   dev=writer.begin_page(size)
@@ -61,6 +67,47 @@ for idx,sec in enumerate(sections):
   writer.end_page()
   page_count+=1
 writer.close()
+def draw_review_diagram(pg,box,label):
+ teal=(.08,.37,.40);navy=(.10,.16,.28);gold=(.73,.45,.12);muted=(.52,.61,.68)
+ pg.draw_rect(box,color=(.77,.85,.85),width=1,fill=(.96,.98,.97))
+ def pt(x,y): return fitz.Point(box.x0+x,box.y0+y)
+ def line(x,y,u,v,col=navy,w=2,dashes=None):
+  pg.draw_line(pt(x,y),pt(u,v),color=col,width=w,dashes=dashes)
+ def arrow(x,y,u,v,col=teal):
+  import math
+  line(x,y,u,v,col,3)
+  angle=math.atan2(v-y,u-x)
+  for a in (-.55,.55):
+   line(u,v,u-13*math.cos(angle+a),v-13*math.sin(angle+a),col,3)
+ def mark(x,y,label):
+  pg.draw_circle(pt(x,y),12,color=teal,width=1.6,fill=(1,1,1))
+  pg.insert_text(pt(x-3,y+4),str(label),fontsize=12,color=navy)
+ if label=='coordinate':
+  cx,cy,step=220,185,38
+  for i in range(-3,4):
+   line(cx+i*step,52,cx+i*step,314,(.80,.88,.89),.6)
+   line(106,cy+i*step,334,cy+i*step,(.80,.88,.89),.6)
+  arrow(85,cy,354,cy,navy);arrow(cx,316,cx,40,navy)
+  line(cx-2*step,cy+3*step,cx+1.2*step,cy-3.4*step,teal,3)
+  for x,y in [(-1,-1),(0,1),(1,3)]:
+   xpos,ypos=cx+x*step,cy-y*step
+   pg.draw_circle(pt(xpos,ypos),4,color=gold,fill=gold,width=1)
+   pg.insert_text(pt(xpos+8,ypos+14),f'({x}, {y})',fontsize=11,color=navy)
+  pg.insert_text(pt(358,cy+4),'x',fontsize=13,color=navy)
+  pg.insert_text(pt(cx+10,43),'y',fontsize=13,color=navy)
+ elif label=='reflection':
+  line(46,250,395,250,navy,4)
+  for x in range(55,390,19): line(x,251,x+9,261,muted,1)
+  line(220,52,220,250,muted,1.6,'[6 5] 0')
+  arrow(93,122,220,250);arrow(220,250,347,122)
+  line(220,233,237,233,navy,1);line(237,233,237,250,navy,1)
+  mark(184,181,1);mark(257,181,2)
+  pg.insert_text(pt(165,302),'i = r',fontsize=25,color=navy)
+ else:
+  arrow(91,63,220,177);arrow(347,62,220,177)
+  arrow(220,177,282,290);arrow(282,290,321,318)
+  for x,y,n in [(93,110,1),(344,110,2),(188,179,3),(284,252,4)]: mark(x,y,n)
+
 with fitz.open(tmp) as doc:
  cover=doc[0]
  cover.draw_rect(fitz.Rect(25,25,size.width-25,size.height-25),color=(.65,.49,.22),width=2,fill=(.98,.96,.90),overlay=False)
@@ -75,6 +122,10 @@ with fitz.open(tmp) as doc:
  for ix,label in visual.items():
   pg=doc[ix]
   last=max((b[3] for b in pg.get_text('blocks')),default=0)
+  if label in ('coordinate','reflection','rivers'):
+   box=fitz.Rect(77,max(last+34,285),518,max(last+34,285)+355)
+   draw_review_diagram(pg,box,label)
+   continue
   if last>655: continue
   y=max(605,last+27); teal=(.09,.36,.38); navy=(.13,.23,.34); gold=(.89,.60,.25)
   pg.draw_rect(fitz.Rect(70,y-20,525,y+105),color=(.77,.85,.85),width=1,fill=(.96,.98,.97))

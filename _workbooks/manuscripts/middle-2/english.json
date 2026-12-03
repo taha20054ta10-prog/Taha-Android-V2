@@ -1,0 +1,367 @@
+{
+  "title": "ملزمة اللغة الإنكليزية",
+  "grade": "الثاني المتوسط",
+  "subject": "اللغة الإنكليزية",
+  "author": "طه علي الزرجاوي",
+  "publisher": "طه أندرويد",
+  "description": "ملزمة مراجعة أصلية لكل الوحدات الثماني في English for Iraq 2nd Intermediate Student’s Book. تحقّقنا من غلاف وزارة التربية، فهرس الوحدات وصفحة النشر: Garnet طبعة منقحة 2021 (أول إصدار 2015)، كما تظهر في ملف متداول بعنوان 2027. لا يدّعي هذا العمل طبعة مستقلة 2026-2027، وليس نسخة من نصوص الكتاب أو التسجيلات أو حلّ كتاب النشاط.",
+  "units": [
+    {
+      "title": "الوحدة ١  /  A school magazine",
+      "topics": [
+        {
+          "title": "المجلة المدرسية والاقتراح",
+          "explain": "magazine مجلة، interview مقابلة، article مقال، editor محرّر، report تقرير، survey استبيان، advice نصيحة. للاقتراح: Let's + أصل الفعل؛ Why don't we + أصل الفعل؟؛ What about + اسم أو فعل ينتهي بـ ing؟ لإبداء الرأي: I think ...، I prefer ... .",
+          "example": "Why don't we interview the school librarian? What about writing a sports report?  -  That's a good idea.",
+          "practice": "اقترح كتابة تقرير للمجلة بصيغتين مختلفتين. ثم اكتب رأياً يبدأ بـ I prefer.",
+          "answer": "Let's write a report. Why don't we write a report? I prefer writing interviews."
+        },
+        {
+          "title": "ما أحب عمله، ومن يفعل ماذا؟",
+          "explain": "بعد enjoy وdislike نستعمل الفعل بصيغة ing، وتصح مع like وlove في هذا المعنى: I like reading. في وصف الأشخاص تأتي who قبل جملة تميّز من نقصد: a student who writes reports. نكتب اسم المالك متبوعاً بـ ’s قبل الشيء: Mariam's article.",
+          "example": "Noor enjoys drawing. Sami is the pupil who interviews teachers. This is Noor's picture.",
+          "practice": "أكمل: She enjoys (write / writing). صِل: Hadi is the pupil. He edits the magazine. اكتب «دفتر سُهى».",
+          "answer": "writing. Hadi is the pupil who edits the magazine. Suha's notebook."
+        },
+        {
+          "title": "مدّة وزمن وقصة قصيرة",
+          "explain": "for يتبعه مقدار مدة: for three days؛ since نقطة بداية: since Monday. إذا استمرت الحالة إلى الحاضر نقول مثلاً I've been a member since May. الماضي المستمر was/were + ing يصف الخلفية، والماضي البسيط الحدث الذي وقع خلالها. very تقوّي الصفة، ويمكن تكرارها لغرض التأكيد في الأسلوب الكلامي.",
+          "example": "We've worked on the magazine for two weeks. I was taking notes when the bell rang. It was very exciting.",
+          "practice": "اختر for/since: ___ July، ___ six months. أكمل: We ___ (talk) when the coach ___ (arrive).",
+          "answer": "since July؛ for six months. We were talking when the coach arrived."
+        },
+        {
+          "title": "وصف الشخصية والكتابة المقصودة",
+          "explain": "helpful متعاون، honest صادق، careless مهمل، cheerful مرح، patient صبور، lazy كسول. استخدم صفة مع دليل بدل إصدار حكم بلا سبب، وانتبه إلى النبر عند قراءة interview وmagazine في سياقهما. كتابة التقرير القصير: عنوان، وقت ومكان، الحدث، رأي أو نتيجة.",
+          "example": "Salma is patient. She listened to all our questions.",
+          "practice": "اكتب عنواناً لمقابلة عامل المكتبة وصفة له مع دليل من عندك. استعمل who في جملة إضافية.",
+          "answer": "A Morning with the Librarian. He is helpful because he shows us where the books are. He is the person who helps us find books."
+        },
+        {
+          "title": "قطعة أصلية: صفحة المدرسة الأولى",
+          "explain": "اقرأ للفكرة العامة ثم استخرج التفصيل والزمن. اسأل زميلاً أن يقرأها بصوت مسموع وتميّز بين الحدث والخلفية.",
+          "example": "Mina and Omar are making their first school magazine. They've been on the team since October. Last Tuesday Mina was writing an article when Omar brought in three photos. He enjoys taking pictures. Mina suggested an interview with the librarian. The team chose that idea because many new pupils needed help finding books.",
+          "practice": "1. What are they making? 2. Since when have they been on the team? 3. What was Mina doing when Omar arrived? 4. Why did the team choose the interview?",
+          "answer": "1. Their first school magazine. 2. Since October. 3. Writing an article. 4. Because many new pupils needed help finding books."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٢  /  Healthy lifestyle",
+      "topics": [
+        {
+          "title": "الحال والشكوى والتعبير عن الوقت",
+          "explain": "headache صداع، cough سعال، sore throat ألم حلق، stomach ache ألم معدة، cold رشح، toothache ألم أسنان، feel dizzy يشعر بدُوار. للتعبير: I have a cough / I've got a cough؛ How do you feel?، What's the matter? . كلمات الوقت: every evening كل مساء، before breakfast قبل الفطور، after school بعد المدرسة.",
+          "example": "I've got a sore throat. I don't feel well this morning. I usually walk after school.",
+          "practice": "قل إن لديك صداعاً هذا الصباح. ثم اسأل عن حالة زميلك واكتب جواباً محتملاً.",
+          "answer": "I've got a headache this morning. How do you feel?  -  I feel tired."
+        },
+        {
+          "title": "النصيحة وطلب فعل شيء",
+          "explain": "should / shouldn't + أصل الفعل للنصيحة. want + شخص + to + أصل الفعل لما تريد من شخص. نصيحة عامة آمنة عند التوعّك: tell an adult أو speak to a trusted adult، وليس تشخيص الحالة من التمرين.",
+          "example": "You should tell an adult if you feel ill. I want you to read the label. Don't skip the warm-up.",
+          "practice": "صحح You should to rest. اكتب أن المعلّم يريدنا أن نكتب بطاقة تمنّي الشفاء. وحوّل إلى نهي: Run on the wet floor.",
+          "answer": "You should rest. The teacher wants us to write a get-well card. Don't run on the wet floor."
+        },
+        {
+          "title": "القليل والكثير والمعدود",
+          "explain": "a little مع غير المعدود (water)، a few مع جمع معدود (apples)، a lot of لكليهما، much شائع مع غير المعدود في السؤال والنفي، many مع جمع معدود. إذا وصفت كمية مفرطة قل too much sugar أو too many sweets.",
+          "example": "There are a few apples. There is a little water. Do you eat many vegetables?",
+          "practice": "اختر much/many: How ___ cups? How ___ milk? ثم أكمل a few/a little: ___ rice؛ ___ carrots.",
+          "answer": "many cups؛ much milk؛ a little rice؛ a few carrots."
+        },
+        {
+          "title": "عادة صحية وطلب مهذّب",
+          "explain": "اكتب بطاقة تمنّي الشفاء قصيرة: Dear ...؛ I hope you feel better soon؛ توقيع. في مطعم أو مقصف: I'd like ... / Could I have ... please? لطلب الطعام بأدب. لا تجعل تمرين اللغة وصفة طبية، واكتب على نحو مهذّب.",
+          "example": "I'd like a bowl of soup, please. Dear Ali, I hope you feel better soon. Best wishes, Rana.",
+          "practice": "اطلب ماءً وسلطة بأدب، ثم اكتب بطاقة قصيرة لصديقة خيالية غير مرتاحة.",
+          "answer": "Could I have some water and a salad, please? Dear Sara, I hope you feel better soon. Best wishes, Amal."
+        },
+        {
+          "title": "قطعة أصلية: استراحة صحية",
+          "explain": "أجب اعتماداً على النص، ثم أعد صياغة نصيحة واحدة. الموصوف برنامج دعم عام في المدرسة، لا شهادة طبيّة.",
+          "example": "On Monday, Sara felt tired after class. She told her teacher. The teacher asked Sara to tell a trusted adult at home and not to play if she still felt unwell. On Tuesday, the class made a poster about sleep, water and exercise. They put a few simple tips on the poster and shared a lot of ideas.",
+          "practice": "1. When did Sara feel tired? 2. Who did she tell at school? 3. What was the poster about? 4. How many tips did they put on the poster?",
+          "answer": "1. After class on Monday. 2. Her teacher. 3. Sleep, water and exercise. 4. A few simple tips."
+        },
+        {
+          "title": "نطق وإيقاع: خمسة أسطر خفيفة",
+          "explain": "في limerick عادةً خمسة أسطر، يقفو الأول والثاني والخامس معاً، والثالث والرابع معاً: AABBA. اقرأ كل سطر بالنبر الطبيعي. المثال بالأشرطة لتمييز الأسطر؛ لا يلزم نسخ أي قصيدة من الكتاب.",
+          "example": "A runner who lived by the bay / Enjoyed a short jog every day / When rain hit the street / She dried both her feet / Then smiled as she put her shoes away.",
+          "practice": "ما الكلمات المتقافية في المجموعة الأولى؟ وما كلمات القافية الثانية؟ اختر كلمة جديدة يمكن أن تقفّي مع day.",
+          "answer": "bay, day, away؛ street, feet. مثال: play."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٣  /  Sports",
+      "topics": [
+        {
+          "title": "الرياضة مع play وgo وdo",
+          "explain": "play لألعاب مثل football, tennis, basketball؛ go غالباً لأنشطة تنتهي بـ ing مثل swimming, cycling؛ do لأنشطة مثل karate, gymnastics. coach مدرّب، tournament بطولة، team فريق، score نتيجة أو يسجّل، court ملعب مخصّص لبعض الرياضات.",
+          "example": "We play basketball on Fridays. I go swimming on Sundays. Aya does karate after school.",
+          "practice": "صِل بالفعل المناسب: ___ cycling، ___ tennis، ___ gymnastics. ترجم coach.",
+          "answer": "go cycling؛ play tennis؛ do gymnastics. | مدرّب."
+        },
+        {
+          "title": "الأمنية والقدرة",
+          "explain": "What would you like to ...? سؤال عن الرغبة؛ I'd like to + أصل الفعل؛ be good at + اسم أو فعل بصيغة ing. How good are you at ...? للسؤال عن مستوى الإتقان.",
+          "example": "I'd like to try rowing. I'm quite good at swimming. How good are you at playing tennis?",
+          "practice": "صحح I'm good at play football. اسأل ماذا يرغب صديقك أن يجرب وأجب بالرغبة في التنس.",
+          "answer": "I'm good at playing football. What would you like to try?  -  I'd like to try tennis."
+        },
+        {
+          "title": "أتعلّم كيف أفعل شيئاً وعادة سابقة",
+          "explain": "want to learn how to + أصل الفعل يبيّن مهارة تريد تعلمها. ويمكن أن تقول I'd like to learn how to swim. used to + أصل الفعل لعادات ماضية تغيّرت، وDid ... use to ...? للسؤال. تذكير: have to تعني ضرورة وdon't have to تعني عدم الضرورة.",
+          "example": "I'd like to learn how to dive safely with a coach. I used to play football, but now I play tennis.",
+          "practice": "قل إنك تريد أن تتعلم كيف تلعب التنس. اكتب أن فادي كان يسبح سابقاً ولكنه الآن يجري. حوّل الجملة الثانية إلى سؤال عن عادته السابقة.",
+          "answer": "I want to learn how to play tennis. Fadi used to swim, but now he runs. Did Fadi use to swim?"
+        },
+        {
+          "title": "مقارنة الأداء وقراءة نتائج",
+          "explain": "صفة المقارنة تصف شخصاً أو شيئاً: Ali is faster than Karim. ظرف المقارنة يصف فعلاً: Ali runs faster than Karim. عند مقارنة طريقة مع adverb طويل نستعمل more carefully. تدريبات القياس: 100 metres مئة متر؛ 12 seconds اثنتا عشرة ثانية.",
+          "example": "Nour finished in 14 seconds. Sara finished in 16 seconds. Nour ran faster than Sara.",
+          "practice": "أي عدّاء أسرع؟ أ = ١٣ ثانية؛ ب = ١٥ ثانية. قارن أسلوب المتدرّبين باستعمال more carefully.",
+          "answer": "A ran faster than B. مثال: Team B practised more carefully than Team A."
+        },
+        {
+          "title": "قطعة أصلية: تجربة بطولة",
+          "explain": "فرّق بين عادة الماضي والرياضة الحالية، وانتبه إلى ما يجب على المتدرّبة عمله. خذ الأرقام من النص لا من توقّعك.",
+          "example": "Rana used to play tennis, but now she plays basketball. She would like to join a school team. The coach says she has to attend two training sessions every week. Her friend Hadi is good at cycling. In a school race, he finished 100 metres in 15 seconds; Ali finished in 17 seconds.",
+          "practice": "1. What did Rana use to play? 2. How many training sessions does she have to attend each week? 3. What is Hadi good at? 4. Who finished the race faster?",
+          "answer": "1. Tennis. 2. Two. 3. Cycling. 4. Hadi."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٤  /  Review 1",
+      "topics": [
+        {
+          "title": "أختار صيغة مناسبة من الوحدات ١-٣",
+          "explain": "مع enjoy اكتب ing، ومع would like اكتب to + فعل، ومع should اكتب أصل الفعل بلا to. مع for مدة، ومع since بداية. لا تستعمل have to بمعنى «ممنوع».",
+          "example": "I enjoy drawing. I'd like to play tennis. You should practise slowly. We've been on the team since June.",
+          "practice": "صحح: I enjoy to swim. You should to wait. I've been here since two hours. She is good at run.",
+          "answer": "I enjoy swimming. You should wait. I've been here for two hours. She is good at running."
+        },
+        {
+          "title": "استماع عملي: فكرة عامة ثم تفاصيل",
+          "explain": "دع زميلاً يقرأ النص أدناه مرتين من دون أن تراه. المرة الأولى: حدّد الموضوع. المرة الثانية: اكتب رقمين ونصيحة واحدة. هذا تمرين أصلي دون التسجيل الوزاري.",
+          "example": "The school club opens at four on Thursday. Bring two pencils for the magazine activity. There is a basketball session after the break. You should bring water.",
+          "practice": "ما الفكرة؟ الساعة؟ كم قلماً؟ ما النصيحة؟",
+          "answer": "A school club programme. Four o'clock. Two pencils. You should bring water."
+        },
+        {
+          "title": "القراءة السريعة والاستنتاج",
+          "explain": "استعمل التصفّح لمعرفة موضوع الفقرة، والمسح السريع لتحديد رقم أو اسم. في الاستنتاج ابحث عن دليل واضح؛ إذا قصُر زمن أحد المتسابقين في السباق نفسه، كان أسرع.",
+          "example": "Nour wrote the report quickly because the magazine was due at noon. الدليل على الاستعجال: موعد تسليم المجلة عند الظهر.",
+          "practice": "في جملة Amir brought a notebook and a camera to the interview، أي غرض يساعده في أخذ معلومات مكتوبة؟ وأي غرض للتصوير؟",
+          "answer": "The notebook for written notes; the camera for photos."
+        },
+        {
+          "title": "قطعة أصلية: أسبوع للنادي المدرسي",
+          "explain": "استخرج من النص مهمة كل طالب وخبر السباحة. في سؤال السبب ابحث عن because.",
+          "example": "The school is planning a club week. Hala enjoys writing, so she will interview the coach. Mariam would like to try swimming, but she has to finish her magazine report first. Sami used to do karate. He now plays basketball because his friends have a team.",
+          "practice": "1. What will Hala do? 2. What would Mariam like to try? 3. What does she have to do first? 4. Why does Sami play basketball now?",
+          "answer": "1. Interview the coach. 2. Try swimming. 3. Finish her magazine report. 4. Because his friends have a team."
+        },
+        {
+          "title": "كتابة وعرض شفهي",
+          "explain": "اكتب فقرة من أربع جمل: اقتراح نشاط، سبب، نصيحة، وزمن موعد النشاط. راجع التهجئة وحروف الأيام الكبيرة والأزمنة. اقرأ الفقرة لزميلك واطلب أن يذكر الفكرة الرئيسة.",
+          "example": "Let's write a sports report. It will help new pupils. We should interview the coach. The first meeting is on Monday.",
+          "practice": "اكتب أربع جمل عن نشاط رسم للمجلة يوم الثلاثاء، واذكر سبباً مناسباً ونصيحةً عن الأدوات.",
+          "answer": "Let's draw pictures for the magazine. New readers will enjoy them. We should bring pencils and paper. The activity is on Tuesday."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٥  /  Getting and sending information",
+      "topics": [
+        {
+          "title": "مفردات الاتصال وأنواع الكلمات",
+          "explain": "message رسالة، caller مُتّصل، receiver مستقبل، signal إشارة، device جهاز، print يطبع، receive يتلقّى، send يرسل، explain يوضّح. في القاموس: n اسم؛ v فعل؛ adj صفة؛ adv ظرف. كلمة مثل call قد تكون اسماً أو فعلاً بحسب الجملة.",
+          "example": "We received a call. هنا call اسم. Please call the library. هنا call فعل.",
+          "practice": "حدّد نوع كل كلمة في: The new phone rings loudly. new؛ phone؛ rings؛ loudly.",
+          "answer": "new صفة، phone اسم، rings فعل، loudly ظرف."
+        },
+        {
+          "title": "المضارع البسيط للمجهول",
+          "explain": "إذا ركّزنا على ما يُفعل بدلاً من الفاعل نستعمل am/is/are + past participle. المعلوم: People send emails. المجهول: Emails are sent. لا تضع التصريف الماضي لأول الفعل بدلاً من الثالث: write-wrote-written.",
+          "example": "Teachers check the messages. → The messages are checked. People write short notes. → Short notes are written.",
+          "practice": "حوّل إلى المجهول: Schools print notices. Someone collects the forms every Friday.",
+          "answer": "Notices are printed. The forms are collected every Friday."
+        },
+        {
+          "title": "الماضي البسيط للمجهول ومع can",
+          "explain": "للماضي المجهول was/were + التصريف الثالث. مع can نقول can be + التصريف الثالث. يمكن ذكر الفاعل بعد by عندما يهمّ، أو حذفه إذا لم نعرفه أو لم يكن مهماً.",
+          "example": "The note was written yesterday. These questions can be answered online.",
+          "practice": "حوّل: They built the station in 1990. وحوّل: You can print the form. ثم انْفِ The messages were sent yesterday.",
+          "answer": "The station was built in 1990. The form can be printed. The messages weren't sent yesterday."
+        },
+        {
+          "title": "مكالمة قصيرة، أمر وماضٍ مستمر",
+          "explain": "في مكالمة مهذَّبة: Could I speak to ...? / Can I take a message? وللتأكيد في الأمر يمكنك قول Do check the date. عند رواية الحدث: كنت أفعل شيئاً was/were + ing ثم قطعته مكالمة بالماضي البسيط.",
+          "example": "Could I speak to the librarian, please? I was sending an email when the phone rang. Do check the contact details.",
+          "practice": "اطلب التحدث للمدرّب بطريقة مهذبة. ثم أكمل: We ___ (read) the notice when the manager ___ (call).",
+          "answer": "Could I speak to the coach, please? We were reading the notice when the manager called."
+        },
+        {
+          "title": "قطعة أصلية: رسالة وصلت متأخرة",
+          "explain": "ميّز بين حدث وقع قبل الآخر وجملة مجهولة الفاعل. ابحث عن عبارة يمكن فعلها الآن. لا تستعمل بيانات اتصال حقيقية في النشاط.",
+          "example": "The story club's notice was written on Tuesday. It was sent by email, but three pupils missed it. Ahmed was checking the club page when the school phone rang. The librarian told him the new meeting time. Now the notice can be read on the school board, and printed copies are given to pupils who need them.",
+          "practice": "1. When was the notice written? 2. How was it first sent? 3. What was Ahmed doing when the phone rang? 4. Where can the notice be read now?",
+          "answer": "1. On Tuesday. 2. By email. 3. He was checking the club page. 4. On the school board."
+        },
+        {
+          "title": "مقال قصير: مع وضد",
+          "explain": "اكتب عنواناً ثم رأياً مؤيّداً وآخر متحفّظاً وخلاصة. استخدم On the one hand وOn the other hand للفصل بين الطرفين، وbecause للسبب. اذكر فائدتين واضحتين لا عبارات عامة.",
+          "example": "Messages can be sent quickly, so email is useful. On the other hand, not everyone checks email every day. I think the school should use a printed notice as well.",
+          "practice": "اكتب ثلاث جمل تقارن إشعاراً ورقياً ورسالة رقمية للمدرسة، ثم اختر طريقاً جامعاً.",
+          "answer": "A printed notice is easy to see at school. On the other hand, digital messages can reach pupils at home. I think the school should use both."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٦  /  Jobs",
+      "topics": [
+        {
+          "title": "المِهن ووصف القدرة",
+          "explain": "architect معماري، mechanic ميكانيكي، journalist صحفي، engineer مهندس، receptionist موظف استقبال، farmer مزارع. اختر a/an حسب الصوت اللاحق: an architect؛ a journalist؛ a university student لأن صوت البداية /y/. مع القدرة: be good at + اسم أو ing.",
+          "example": "She's an architect. She's good at drawing buildings. He isn't good at fixing bikes.",
+          "practice": "اختر a/an: ___ engineer، ___ journalist، ___ artist. اكتب أن سامي يجيد حل المشكلات.",
+          "answer": "an engineer؛ a journalist؛ an artist. Sami is good at solving problems."
+        },
+        {
+          "title": "ترتيب السؤال ومراجعة الزمن",
+          "explain": "عادة: What does ... do?؛ حدث ماضٍ محدّد: What did ... do?؛ خطة: What is ... going to do? الفعل بعد do/does/did بصيغة الأصل. راقب حرف الجر: What subjects are you good at?",
+          "example": "What does your aunt do?  -  She's a doctor. What did she do yesterday?  -  She visited a school.",
+          "practice": "حوّل Rami works in a garage إلى سؤال عن المكان. واسأل ماذا فعل أمس، ثم ماذا ينوي فعله غداً.",
+          "answer": "Where does Rami work? What did Rami do yesterday? What is Rami going to do tomorrow?"
+        },
+        {
+          "title": "خطط مع be going to وwhen",
+          "explain": "am/is/are going to + أصل الفعل للخطة. في جملة الزمن بعد when نستخدم غالباً المضارع البسيط ولو كان المقصود وقتاً مستقبلياً. النفي: am not / isn't / aren't going to.",
+          "example": "I'm going to study science when I finish school. She isn't going to take the train.",
+          "practice": "أكمل: When Hasan ___ (finish) school, he ___ (going to/study) art. صحّح: When she will arrive, we are going to start.",
+          "answer": "When Hasan finishes school, he is going to study art. When she arrives, we are going to start."
+        },
+        {
+          "title": "الجدول ونظام ٢٤ ساعة",
+          "explain": "08:05 = eight oh five، 13:20 = one twenty p.m. أو thirteen twenty في قراءة الجداول. depart يغادر، arrive يصل، platform رصيف قطار، timetable جدول المواعيد. احسب الفرق بالدقائق، وحدّد المطلوب مغادرة أم وصولاً.",
+          "example": "The train leaves at 09:15 and arrives at 10:05. The journey takes fifty minutes.",
+          "practice": "جدول خيالي: تغادر الحافلة ١٤:٣٥ وتصل ١٥:١٠. اقرأ وقت المغادرة بصيغة ١٢ ساعة. كم دقيقة تستغرق الرحلة؟",
+          "answer": "It leaves at 2:35 p.m. The journey takes thirty-five minutes."
+        },
+        {
+          "title": "قطعة أصلية: موعد التعرّف إلى العمل",
+          "explain": "تتبع المهنة والسبب والوقت. حدّد في الجملة الأخيرة متى ستبدأ الخطة، ولا تخلط المغادرة مع الوصول.",
+          "example": "Omar is good at fixing things. His uncle is a mechanic and works in a garage. On Wednesday, Omar is going to meet him after school. His bus leaves at 14:20 and arrives at 14:45. When Omar finishes school next year, he is going to learn more about cars because he enjoys practical work.",
+          "practice": "1. What job does Omar's uncle do? 2. What is Omar good at? 3. When does his bus arrive? 4. Why is he going to learn about cars?",
+          "answer": "1. He's a mechanic. 2. Fixing things. 3. At 14:45. 4. Because he enjoys practical work."
+        },
+        {
+          "title": "مهمّة إنشاء: خطة مهنية خيالية",
+          "explain": "في أربع جمل اكتب العمل الذي يهمّك، قدرة عندك، مادة تحتاجها، وخطتك بعد إنهاء الدراسة. لا تفترض أن كل مهنة لها طريق دراسي واحد. اقرأ خطتك بصوت واضح وتأكد من a/an وgoing to وwhen.",
+          "example": "I want to be an architect. I'm good at drawing. I enjoy maths. I'm going to ask about architecture courses when I finish school.",
+          "practice": "اكتب عن صحفي خيالي يحب القراءة ويجيد كتابة الأخبار ويريد متابعة دروس للصحافة بعد المدرسة.",
+          "answer": "I want to be a journalist. I enjoy reading. I'm good at writing news reports. I'm going to ask about journalism courses when I finish school."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٧  /  The world around us",
+      "topics": [
+        {
+          "title": "البيئة والمفردات",
+          "explain": "habitat موطن طبيعي، endangered مهدّد بالانقراض، pollution تلوّث، global warming احترار عالمي، litter نفايات مرميّة، waste مخلفات أو هدر، recycle يعيد التدوير، reuse يعيد الاستعمال. فرّق بين وصف مشكلة واقتراح حل صغير قابل للتطبيق.",
+          "example": "Some animals lose their habitat when rivers are polluted. We can reuse a clean box instead of throwing it away.",
+          "practice": "ترجم habitat وlitter وreuse. اقترح جملة تمنع رمي النفايات في الحديقة.",
+          "answer": "موطن طبيعي؛ نفايات مرمية؛ يعيد الاستعمال. We mustn't drop litter in the park."
+        },
+        {
+          "title": "الإلزام والنصيحة والعرض",
+          "explain": "must للإلزام، mustn't للمنع، should للنصيحة، will عند عرض المساعدة في الموقف: I'll ... . لا تضع to قبل الفعل. I agree للاتفاق، I'm not sure I agree لرفض مهذّب، ثم اذكر السبب.",
+          "example": "We should put paper in the correct bin. I'll help you label the boxes. I agree because the labels are clear.",
+          "practice": "اكتب قاعدة تمنع رمي النفايات، ونصيحةً لتنظيف الساحة، واعرض أن تحضر صندوقاً.",
+          "answer": "We mustn't drop litter. We should keep the playground clean. I'll bring a box."
+        },
+        {
+          "title": "احتمال لا يقين: may وmight",
+          "explain": "بعد may أو might يأتي أصل الفعل. كلاهما يعبّر عن احتمال، لا عن نتيجة مؤكدة. It’s possible that ... طريقة أخرى. اكتب خطة أو توقعاً مع دليل، ولا تكتب «يؤدي قطعاً» إذا لم تعرف.",
+          "example": "The class might collect more paper next week. It's possible that more pupils will join the project.",
+          "practice": "اختر: It might (rains / rain) tomorrow. عبّر عن احتمال وصول فريق آخر. اكتب جملة It’s possible that عن نتيجة صغيرة.",
+          "answer": "rain. Another team may join us. It's possible that we'll fill two boxes."
+        },
+        {
+          "title": "عناوين الأخبار وطريقة مصوَّرة",
+          "explain": "قد تحذف عناوين الأخبار القصيرة be أو أداة الاسم؛ في فقرتك العادية أعد العناصر. في طريقة مصوَّرة، اكتب خطوات قصيرة تبدأ بأفعال أمر، واجعل كل صورة توضّح خطوة واحدة.",
+          "example": "Headline: New bins at school. Full sentence: There are new bins at the school. First, collect clean paper. Then put it in a labelled box.",
+          "practice": "حوّل عنوان Playground clean again إلى جملة كاملة. اكتب خطوتين بسيطتين لإعادة استعمال ورق نظيف.",
+          "answer": "The playground is clean again. First, collect clean used paper. Then use the blank side for notes."
+        },
+        {
+          "title": "قطعة أصلية: تنظيف الملعب",
+          "explain": "حدّد السبب والاتفاق والاحتمال. في سؤال الاحتمال لا تُحوِّل might إلى will، لأن النتيجة لم تحصل بعد.",
+          "example": "The school playground was full of litter after a match. Salma said the class should help. Hadi agreed to bring paper boxes, but he said they mustn't touch broken glass. The teacher asked an adult to remove it. Next month, another class might join the clean-up.",
+          "practice": "1. What problem did the school have? 2. What did Hadi agree to bring? 3. What was forbidden? 4. Which future action was only possible?",
+          "answer": "1. There was litter in the playground. 2. Paper boxes. 3. Touching broken glass. 4. Another class might join the clean-up."
+        },
+        {
+          "title": "مهمّة رسالة واقتراح",
+          "explain": "اكتب رسالة قصيرة إلى إدارة مدرسية خيالية: المشكلة، اقتراح بصيغة should، عرض مساعدة بـ will، وفائدة محتملة بـ may أو might. لا تجمع معلومات خاصة من الآخرين ضمن التمرين.",
+          "example": "Dear School Council, there is a lot of litter near the gate. We should add a paper bin. I'll help make a sign. More pupils might recycle their paper. Best wishes, Sami.",
+          "practice": "اكتب رسالة مشابهة لتقليل الورق في الصف واطلب استعمال الوجه الفارغ من أوراق قديمة.",
+          "answer": "Dear School Council, we use a lot of paper. We should write on the blank side of used pages. I'll help set up a paper tray. We might waste less paper. Best wishes, Noor."
+        }
+      ]
+    },
+    {
+      "title": "الوحدة ٨  /  Review 2",
+      "topics": [
+        {
+          "title": "مراجعة المجهول والزمن والخطة",
+          "explain": "is/are + past participle للمضارع المجهول، was/were + past participle للماضي المجهول، can be + past participle للإمكان، be going to + أصل الفعل للخطة. بعد when في جملة زمن الخطة استعمل المضارع البسيط.",
+          "example": "The poster is printed here. The old poster was printed yesterday. The new poster can be printed tomorrow.",
+          "practice": "أكمل: These notices ___ (send, past passive) yesterday. The cards ___ (can/print). When she finishes school, she ___ (plan: study maths).",
+          "answer": "were sent؛ can be printed؛ is going to study maths."
+        },
+        {
+          "title": "استماع وجواب: الوقت والتفاصيل",
+          "explain": "دع زميلاً يقرأ المقطع مرتين. المرة الأولى لتحديد الغرض؛ في المرة الثانية اكتب وقتاً وغرضاً مطلوباً وفعل مساعدة واحداً. هذا نشاط قراءة مسموعة، لا تسجيل للكتاب.",
+          "example": "The environment club meets at 4:30 on Monday. Bring one clean box for used paper. Rami will help make the labels. The group may need another box next week.",
+          "practice": "متى النادي؟ ماذا يحضر الطالب؟ بماذا سيساعد رامي؟ ماذا قد تحتاج المجموعة؟",
+          "answer": "On Monday at 4:30. One clean box for used paper. He'll help make labels. Another box."
+        },
+        {
+          "title": "قطعة أصلية: خبرٌ لصفحة المدرسة",
+          "explain": "اقرأ ليظهر لك هدف المقال، ثم استخرج جملة في المبني للمجهول، ونشاطاً مع will، وتوقعاً مع may. لا تخلط بين وعد مجهّز واحتمال لاحق.",
+          "example": "A short article was sent to the school magazine on Tuesday. It explains how old paper can be reused. The club is going to visit a recycling centre on Friday. Amal will ask the staff about plastic. If the centre is busy, the interview may take place online instead.",
+          "practice": "1. When was the article sent? 2. What does it explain? 3. What will Amal ask about? 4. Where might the interview take place if the centre is busy?",
+          "answer": "1. On Tuesday. 2. How old paper can be reused. 3. Plastic. 4. Online."
+        },
+        {
+          "title": "التعبير عن الرأي في حوار",
+          "explain": "ابدأ بعبارة I think، أضف سبباً بـ because، اعترف برأي الطرف الآخر بـ I see your point، واعرض حلّاً بـ I'll أو We could. إذا لزم الرفض، ارفض الفكرة باحترام لا الشخص.",
+          "example": "I see your point, but a notice at the door is easier to read. I'll make one. We could send an email as well.",
+          "practice": "صديق يرى أن الورق أفضل من الرسائل. اكتب جملة موافقة جزئية وعرضاً عملياً يساعد كلا الرأيين.",
+          "answer": "I see your point, but both kinds of notice can help. I'll put up a paper notice and send a short email."
+        },
+        {
+          "title": "مراجعة ختامية وتدقيق",
+          "explain": "تدريب أصلي، لا أسئلة امتحان رسمية. اختبر نوع الفعل بدلاً من حفظ شكل واحد: بعد might فعل أصل، مع الماضي المجهول was/were، ومع مهارة good at فعل ing. اختتم بمقولة نافعة لا عامة.",
+          "example": "I might join the team. The report was written yesterday. She's good at speaking English.",
+          "practice": "1. صحح: The notice was wrote yesterday. 2. صحح: He might joins us. 3. اكتب سؤال موعد قطار. 4. اكتب اقتراحاً بيئياً بـ should. 5. اذكر ما تريد أن تتعلّمه: تدوير الورق.",
+          "answer": "1. The notice was written yesterday. 2. He might join us. 3. What time does the train leave? 4. We should reuse clean paper. 5. I want to learn how to recycle paper."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "English for Iraq 2nd Intermediate Student’s Book؛ Terry O’Neill, Peter Snow, Jake Hughes and Paul Drury؛ وزارة التربية العراقية وGarnet؛ الطبعة المنقحة 2021، فهرس ص 2-3 وصفحة النشر ص 120.",
+      "url": "https://drive.google.com/file/d/1u7GkcCK39fuPQTXE44XJyxC_e26BjWCl/view"
+    }
+  ],
+  "year": "سلسلة ملازم طه برو",
+  "public_sources": false,
+  "edition_note": "ملزمة مراجعة أصلية لكل الوحدات الثماني في English for Iraq 2nd Intermediate Student’s Book. تحقّقنا من غلاف وزارة التربية، فهرس الوحدات وصفحة النشر: Garnet طبعة منقحة 2021 (أول إصدار 2015)، كما تظهر في ملف متداول بعنوان 2027. لا يدّعي هذا العمل طبعة مستقلة 2026-2027، وليس نسخة من نصوص الكتاب أو التسجيلات أو حلّ كتاب النشاط."
+}
