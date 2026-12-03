@@ -1,0 +1,10 @@
+@media screen{
+body .pdfbar{box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:9px;direction:rtl;background:#f1f7f6;color:#143747;border:1px solid #ccdedb;border-top:4px solid #bb8a3b;border-radius:14px;padding:16px;margin:16px auto;max-width:760px;width:100%;font:16px/1.6 system-ui;text-align:center}
+body .pdfbar strong,body .pdfbar output,body .pdfbar details,body .pdfbar textarea,body .pdfbar .hint{grid-column:1/-1;min-width:0;max-width:100%}
+body .pdfbar strong{font-size:18px}body .pdfbar .hint{font-size:13px;color:#405861}
+body .pdfbar a,body .pdfbar button{box-sizing:border-box;font:inherit!important;display:flex;align-items:center;justify-content:center;padding:9px 5px;min-height:46px;border:1px solid #9ebbb9;border-radius:9px;background:white;color:#134a48;text-decoration:none;cursor:pointer;margin:0;white-space:normal;overflow-wrap:anywhere}
+body .pdfbar a[download]{background:#09685e;color:white}body .pdfbar a.readpdf{background:#193b52;color:white}
+body .pdfbar :focus-visible{outline:3px solid #b66b0c;outline-offset:2px}body .pdfbar output:empty{display:none}body .pdfbar textarea{width:100%;height:9rem}
+body.catalog{background:#f4f7f6}body.catalog header{padding:22px;background:#13394a;color:white;border-radius:14px;border-bottom:4px solid #bd903d}body.catalog header a{color:#d7f6ed}body.catalog article{border-radius:12px;padding:clamp(12px,3vw,24px)}body.catalog h3{font-size:1.3rem}
+@media(min-width:680px){body .pdfbar{grid-template-columns:repeat(3,minmax(0,1fr))}}
+}@media print{.pdfbar{display:none!important}}
