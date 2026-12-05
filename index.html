@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-taha-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -184,7 +184,7 @@ body.home-study-first{--home-sky:#8cdef6;--home-bright:#75d3f7;--home-text:#ecf8
 @media(max-width:480px){.home-hero-art{width:108px;top:34px;opacity:.6}.home-study-first .portal-intro{padding-inline-end:0;max-width:38ch}.home-study-first .portal-stage-grid{gap:8px}.home-study-first .portal-stage{padding:9px;border-radius:12px}.home-study-first .portal-stage-header{gap:6px}.home-study-first .portal-stage-header h3{font-size:.89rem}.home-study-first .portal-stage-header p{font-size:.74rem}.portal-stage-header .home-icon{width:32px;height:32px}.portal-stage-header .home-icon>svg{width:18px;height:18px}.home-study-first .portal-grade-grid a{padding-inline:7px;font-size:.83rem}.home-study-first .portal-grade-grid a svg{width:13px;height:13px}.home-library-grid{grid-template-columns:1fr}.home-study-first .portal-study-shortcuts a{font-size:.81rem}}
 @media(max-width:360px){.home-hero-art{display:none}.home-study-first .portal-stage-header h3{font-size:.82rem}.home-study-first .portal-grade-grid a{font-size:.78rem}}
 </style>
-</head>
+<link rel="stylesheet" href="taha-reading-theme.css?v=1"><script>(()=>{const root=document.documentElement,key='taha.reading-theme.v1';let mode='light';try{if(localStorage.getItem(key)==='dark')mode='dark'}catch{}root.dataset.tahaTheme=mode;document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('taha-theme-switch');if(!b)return;const label=b.querySelector('span');function show(){const dark=mode==='dark';root.dataset.tahaTheme=mode;b.setAttribute('aria-pressed',String(dark));label.textContent=dark?'فاتح':'داكن'}show();b.hidden=false;b.addEventListener('click',()=>{mode=mode==='dark'?'light':'dark';show();try{localStorage.setItem(key,mode)}catch{}});window.addEventListener('storage',e=>{if(e.key===key){mode=e.newValue==='dark'?'dark':'light';show()}})},{once:true})})();</script></head>
 <body class="home-study-first">
 
   <a class="skip" href="#main">انتقل للمحتوى</a>
@@ -196,6 +196,7 @@ body.home-study-first{--home-sky:#8cdef6;--home-bright:#75d3f7;--home-text:#ecf8
       </a>
       <nav aria-label="القائمة الرئيسية"><a href="#home">الرئيسية</a><a href="#school">الصفوف والدروس</a><a href="#library">المكتبة الدراسية</a><a href="#apps">التطبيقات</a><a href="site-services.html#bots">البوتات</a><a href="site-services.html#videos">الفيديوهات</a><a href="site-services.html#articles">الدليل</a></nav>
       <a class="button ghost nav-contact" href="#contact">تابعنا <span aria-hidden="true">↗</span></a>
+      <button type="button" id="taha-theme-switch" class="taha-theme-switch" aria-label="الوضع الداكن" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5 8.6 8.6 0 1 0 20.5 14.4Z"/></svg><span>داكن</span></button>
     </div>
   </header>
   <main id="main">
