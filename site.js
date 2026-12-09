@@ -20,7 +20,7 @@ function updateCatalog() {
   const query = normalized(search.value);
   let visible = 0;
   items.forEach((item, index) => {
-    const matchesStatus = !item.hasAttribute('data-review-hidden') && (filter.value === 'all' || item.dataset.status === filter.value);
+    const matchesStatus = !item.hasAttribute('data-review-hidden') && (!filter || filter.value === 'all' || item.dataset.status === filter.value);
     item.hidden = !matchesStatus || !searchable[index].includes(query);
     if (!item.hidden) visible++;
   });
@@ -31,10 +31,10 @@ function updateCatalog() {
 tools.hidden = false;
 updateCatalog();
 search.addEventListener('input', updateCatalog);
-filter.addEventListener('change', updateCatalog);
+filter?.addEventListener('change', updateCatalog);
 document.querySelector('#reset-catalog').addEventListener('click', () => {
   search.value = '';
-  filter.value = 'all';
+  if (filter) filter.value = 'all';
   updateCatalog();
   search.focus();
 });
