@@ -260,7 +260,7 @@ body.home-study-first{--home-sky:#8cdef6;--home-bright:#75d3f7;--home-text:#ecf8
       <div class="section-head">
         <div>
           <h2 id="apps-title">متجر التطبيقات</h2>
-          <p>تصفّح التطبيقات المتاحة للتحميل.</p>
+          <p>برامج طه برو: نزّل المتاح، أو شوف مواصفات التطبيقات اللي بعدها قيد الاختبار والتجهيز.</p>
         </div>
         <div class="catalog-tools" id="catalog-tools" hidden>
           <label class="search">
@@ -271,12 +271,21 @@ body.home-study-first{--home-sky:#8cdef6;--home-bright:#75d3f7;--home-text:#ecf8
           <select id="app-filter">
             <option value="all">كل التطبيقات</option>
             <option value="available">متاح للتحميل</option>
+            <option value="pending">قيد التجهيز أو المراجعة</option>
             
           </select>
         </div>
       </div>
       <p id="catalog-status" class="sr-only" role="status" aria-live="polite"></p>
       <div class="catalog" id="catalog">
+        <article class="card app" id="study-library-app" data-status="available" data-keywords="المكتبة الدراسية طه برو ملازم كتب وزاري هواوي appgallery study library">
+          <div class="card-top"><span class="app-icon lavender product-logo" aria-hidden="true">▤</span><span class="status available">متاح على هواوي</span></div>
+          <h3>المكتبة الدراسية طه برو</h3>
+          <p>كتب وملازم وأسئلة وزارية وشروحات للمنهج العراقي.</p>
+          <p class="file-label"><bdi>Android · Huawei AppGallery</bdi></p>
+          <a class="button primary" href="https://appgallery.huawei.com/app/C119981279">افتح متجر هواوي</a>
+          <a class="sub-link" href="study-library-promo.html">التفاصيل وخيار تنزيل الموقع</a>
+        </article>
         <article class="card app featured" id="minhaji" data-status="available" data-keywords="تعليم كتب العراق منهاجي ابتدائي minhaji">
           <div class="card-top">
             <img class="app-icon lavender product-logo original-product-logo" src="assets/app-logos/minhaji-plus.webp" alt="شعار منهاجي بلس PRO" width="46" height="46" loading="lazy" decoding="async">
@@ -294,6 +303,20 @@ body.home-study-first{--home-sky:#8cdef6;--home-bright:#75d3f7;--home-text:#ecf8
           <p>ساعة وتقويم وأذكار وخلفيات في لوحة للبيت.</p>
           <p class="file-label"><bdi>Android · APK · 1.0.1</bdi></p>
           <a class="button primary" href="shashat-al-dar.html">التفاصيل وتنزيل النسخة</a>
+        </article>
+        <article class="card app" id="murattib-app" data-status="pending" data-keywords="مرتب المستمسكات طه برو مستندات تصوير سكانر قص ورقة pdf a4 مرَتّب">
+          <div class="card-top"><span class="app-icon blue product-logo" aria-hidden="true">▧</span><span class="status">قيد المراجعة</span></div>
+          <h3>مرتّب المستمسكات</h3>
+          <p>صوّر مستنداتك ورتّبها على ورقة A4 واحفظها صورة أو PDF.</p>
+          <p class="file-label">ماكو تنزيل عام من المتاجر حالياً.</p>
+          <a class="button ghost" href="murattib.html">المواصفات وحالة النشر</a>
+        </article>
+        <article class="card app" id="download-plus-app" data-status="pending" data-keywords="مدير التحميل طه برو داونلود بلس Download Plus PRO تنزيل ملفات">
+          <div class="card-top"><img class="app-icon blue product-logo original-product-logo" src="assets/app-logos/download-plus.webp" alt="" width="46" height="46" loading="lazy" decoding="async"><span class="status">قيد التجهيز</span></div>
+          <h3>مدير التحميل طه برو</h3>
+          <p>إدارة التنزيلات وتشغيل الملفات المحفوظة على أندرويد.</p>
+          <p class="file-label">الملف العام غير متاح حالياً.</p>
+          <a class="button ghost" href="download-plus-pro.html">مواصفات البرنامج</a>
         </article>
         <article class="card app" data-status="coming" data-keywords="شير مشاركة نقل ملفات share" data-review-hidden="true" hidden>
           <div class="card-top">
