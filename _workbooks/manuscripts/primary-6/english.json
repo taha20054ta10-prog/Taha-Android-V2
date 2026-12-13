@@ -2,7 +2,7 @@
   "title": "ملزمة اللغة الإنكليزية",
   "grade": "السادس الابتدائي",
   "subject": "اللغة الإنكليزية",
-  "author": "طه علي الزرجاوي",
+  "author": "طه علي الازيرجاوي",
   "publisher": "طه أندرويد",
   "description": "ملزمة مراجعة مركّزة تغطي محاور الوحدات الثماني من كتاب الطالب English for Iraq. جرت معاينة صفحة النشر وفهرس الوحدات في نسخة Garnet ووزارة التربية العراقية، الطبعة الأولى 2018، من ملف متداول بعنوان 2027؛ لم تُثبت مطابقة طبعة جديدة مستقلة 2026-2027. فيها قراءات أصلية جديدة وأسئلة استيعاب وحلول وقواعد ومفردات، ولا تستبدل كتاب الطالب أو تسجيلاته أو النشاط.",
   "units": [
@@ -365,6 +365,20 @@
           "example": "A metal fork costs more than a wooden spoon. What is the fork made of?  -  It's made of metal.",
           "practice": "1. Ask about Rana's job. 2. Compare 4,000 and 6,000 dinars for a scarf and a bag. 3. Give advice about an unsafe online message. 4. Write an invitation beginning with Let's. 5. Predict one future change with will.",
           "answer": "1. What's Rana's job? 2. The scarf is cheaper than the bag. 3. You should tell a trusted adult. 4. Let's make a card together. 5. I think computers will get lighter."
+        },
+        {
+          "title": "مهارة حل قطعة الفهم دون تخمين",
+          "explain": "اقرأ السؤال أولاً لتعرف المطلوب، ثم امسح القطعة بحثاً عن كلمة مفتاحية أو مرادفها. لا تنقل جملة طويلة إذا كان المطلوب اسماً أو وقتاً أو سبباً. إذا سأل السؤال بـWhy فابحث عن because أو عن جملة تشرح السبب، وإذا سأل بـWhen فابحث عن وقت أو يوم. الجواب يكون جملة قصيرة كاملة ما لم يطلب السؤال كلمة واحدة.",
+          "example": "Passage: Sami visits the school library every Tuesday. He borrows one storybook and returns the previous book. He likes science stories because they explain how things work. The library closes at two o'clock.",
+          "practice": "1. When does Sami visit the library? 2. What does he borrow? 3. Why does he like science stories? 4. When does the library close? اذكر الدليل اللفظي لكل جواب.",
+          "answer": "1. Every Tuesday؛ الدليل every Tuesday. 2. One storybook؛ الدليل borrows one storybook. 3. Because they explain how things work؛ الدليل because. 4. At two o'clock؛ الدليل closes at two o'clock."
+        },
+        {
+          "title": "إنشاء فقرة قصيرة مترابطة",
+          "explain": "رتّب الفقرة في ثلاث حركات: جملة افتتاحية تحدد الموضوع، جملتان أو ثلاث تضيفان تفاصيل مرتبة، وجملة ختامية. استعمل first/then/finally للترتيب، because للسبب، وand/but للربط. راجع الفاعل والفعل، الحرف الكبير في البداية، النقطة في النهاية، وضمير الملكية. لا تكرر الفكرة نفسها بألفاظ مختلفة.",
+          "example": "My favourite school subject is science. I enjoy simple experiments because they help me understand nature. First, I read the instructions. Then, I work carefully with my group. I always keep the classroom clean.",
+          "practice": "اكتب فقرة من خمس جمل عن زيارة مكتبة المدرسة، تتضمن وقت الزيارة وكتاباً اخترته وسبب اختيارك وما فعلته بعد القراءة.",
+          "answer": "نموذج: I visit the school library on Wednesday. I choose a book about animals because I like learning about them. First, I read the title and pictures. Then, I write two new words in my notebook. Finally, I return the book to its place."
         }
       ]
     }
@@ -377,5 +391,5 @@
   ],
   "year": "سلسلة ملازم طه برو",
   "public_sources": false,
-  "edition_note": "مراجعة أصلية مطابقة للموضوعات في الفهرس الذي أمكن تدقيقه."
+  "edition_note": "مخطوطة أصلية موسعة. فهرس 2026–2027 المتاح يثبت كتاب التلميذ 122 صفحة وكتاب النشاط 105 صفحات وفق مصدر تعليمي ثانوي؛ لا تُثبت أرقام صفحات القطع قبل مقابلة النسخة نفسها. أضيفت في هذا التشغيل مهارتا الفهم والإنشاء بنصوص تدريبية مؤلفة."
 }
