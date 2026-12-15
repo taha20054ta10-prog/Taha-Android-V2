@@ -386,6 +386,20 @@
           "example": "Every day: Sara walks to school. Now: Sara is walking to school. Yesterday: Sara walked to school. Tomorrow: Sara will walk to school. You should wear a helmet. You mustn't use a phone while crossing.",
           "practice": "صحح: (1) Does Ali plays tennis? (2) They didn't went yesterday. (3) Look! The bus come. (4) A train is fast than a bicycle. ثم أكمل: You ___ look both ways before crossing (نصيحة). You ___ touch a hot cooker (منع).",
           "answer": "(1) Does Ali play tennis? لأن does تحمل علامة الغائب. (2) They didn't go yesterday لأن didn't يتبعها المصدر. (3) Look! The bus is coming لأن الحدث جارٍ الآن. (4) A train is faster than a bicycle. الإجابة: should look؛ mustn't touch. هذه أمثلة تدريبية أصلية وليست أسئلة وزارية."
+        },
+        {
+          "title": "اختبار تكاملي قصير: القراءة والقواعد والكتابة",
+          "explain": "اقرأ النص أولاً لتحديد الأشخاص والمكان والوقت، ثم أجب بجملة قصيرة من النص. في القواعد انتبه إلى قرينة الزمن: every Friday للمضارع البسيط، now للمستمر، yesterday للماضي، وtomorrow للمستقبل. في الكتابة رتّب الأفكار زمنياً واستعمل روابط بسيطة.",
+          "example": "Mona visits her aunt every Friday. Yesterday, she helped her aunt in the garden. Now, they are watering the flowers. Tomorrow, Mona will take some seeds to school.",
+          "practice": "A) Where does Mona go every Friday? B) What did she do yesterday? C) What are they doing now? D) What will she take tomorrow? E) اختر: Yesterday Mona (help / helped) her aunt. F) اكتب جملتين عن عمل مفيد قمت به في البيت.",
+          "answer": "A) She visits her aunt. B) She helped her aunt in the garden. C) They are watering the flowers. D) She will take some seeds. E) helped؛ لأن yesterday تدل على الماضي. F) إجابة نموذجية: I cleaned my room yesterday. I put my books on the shelf. التمرين مؤلف للمراجعة وليس سؤالاً وزارياً."
+        },
+        {
+          "title": "قائمة تدقيق الإنشاء قبل التسليم",
+          "explain": "راجع الفقرة من أربع نواحٍ: هل أجبت عن الموضوع؟ هل رتبت الأحداث؟ هل بدأت الجملة بحرف كبير وانتهت بنقطة؟ هل طابقت صيغة الفعل مع الزمن؟ لا تكرر الفكرة نفسها لإطالة الإنشاء؛ جملة واضحة أفضل من جملتين مكررتين.",
+          "example": "ضع خطة من كلمات: place → activity → reason → result. ثم حوّل كل فكرة إلى جملة بسيطة مترابطة.",
+          "practice": "اكتب أربع جمل عن زيارة مكان عام، مستخدماً: المكان، وقت الزيارة، نشاطاً واحداً، وسبب المحافظة على نظافته. ثم افحص الحروف الكبيرة وعلامات الوقف والزمن.",
+          "answer": "نموذج: I visited the park on Friday. I played with my brother. We put our rubbish in the bin. We should keep public places clean. هذه صياغة تدريبية أصلية."
         }
       ]
     }
