@@ -400,6 +400,13 @@
           "example": "ضع خطة من كلمات: place → activity → reason → result. ثم حوّل كل فكرة إلى جملة بسيطة مترابطة.",
           "practice": "اكتب أربع جمل عن زيارة مكان عام، مستخدماً: المكان، وقت الزيارة، نشاطاً واحداً، وسبب المحافظة على نظافته. ثم افحص الحروف الكبيرة وعلامات الوقف والزمن.",
           "answer": "نموذج: I visited the park on Friday. I played with my brother. We put our rubbish in the bin. We should keep public places clean. هذه صياغة تدريبية أصلية."
+        },
+        {
+          "title": "مهارة إضافية: مرجع الضمير وترتيب الأحداث في قطعة جديدة",
+          "explain": "في قطعة الفهم، ارجع إلى الاسم الأقرب الذي يطابق معنى الضمير وعدده، ولا تختَر اسماً لمجرد قربه إذا لم ينسجم مع المعنى. كلمات first وthen وafter that وfinally تساعد على ترتيب الأحداث. هذه مهارة تدريبية مساندة وليست ادعاءً بأنها عنوان درس مستقل في الكتاب.",
+          "example": "Maya found a small box. She opened it after school. Inside, there was a note. First, Maya read the note. Then, she called her friend.",
+          "practice": "1. What does “it” refer to? 2. When did Maya open the box? 3. What did she do after reading the note? 4. Put these actions in order: called her friend / found a box / read the note.",
+          "answer": "1. The small box. يعود الضمير it على الصندوق. 2. After school. 3. She called her friend. 4. found a box → read the note → called her friend. نبحث عن الاسم الذي ينسجم مع الضمير، ثم نرتب الأفعال بحسب أدوات التسلسل."
         }
       ]
     }
