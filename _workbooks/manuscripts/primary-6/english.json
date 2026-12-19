@@ -4,7 +4,7 @@
   "subject": "اللغة الإنكليزية",
   "author": "طه علي الازيرجاوي",
   "publisher": "طه أندرويد",
-  "description": "ملزمة مراجعة مركّزة تغطي محاور الوحدات الثماني من كتاب الطالب English for Iraq. جرت معاينة صفحة النشر وفهرس الوحدات في نسخة Garnet ووزارة التربية العراقية، الطبعة الأولى 2018، من ملف متداول بعنوان 2027؛ لم تُثبت مطابقة طبعة جديدة مستقلة 2026-2027. فيها قراءات أصلية جديدة وأسئلة استيعاب وحلول وقواعد ومفردات، ولا تستبدل كتاب الطالب أو تسجيلاته أو النشاط.",
+  "description": "ملزمة مراجعة مركّزة تغطي محاور الوحدات الثماني من كتاب الطالب English for Iraq. جرت معاينة صفحة النشر وفهرس الوحدات في نسخة Garnet ووزارة التربية العراقية، الطبعة الأولى 2018، من ملف متداول بعنوان 2027؛ لم تُثبت مطابقة طبعة جديدة مستقلة 2026-2027. فيها قراءات أصلية جديدة وأسئلة استيعاب وحلول وقواعد ومفردات، ولا تستبدل كتاب الطالب أو تسجيلاته أو النشاط. أضيفت مراجعة أصلية للتراكيب الشائعة، مصنفة تدريبياً وغير منسوبة إلى سؤال وزاري.",
   "units": [
     {
       "title": "الوحدة ١  /  العائلة والمِهن",
@@ -407,6 +407,13 @@
           "example": "Maya found a small box. She opened it after school. Inside, there was a note. First, Maya read the note. Then, she called her friend.",
           "practice": "1. What does “it” refer to? 2. When did Maya open the box? 3. What did she do after reading the note? 4. Put these actions in order: called her friend / found a box / read the note.",
           "answer": "1. The small box. يعود الضمير it على الصندوق. 2. After school. 3. She called her friend. 4. found a box → read the note → called her friend. نبحث عن الاسم الذي ينسجم مع الضمير، ثم نرتب الأفعال بحسب أدوات التسلسل."
+        },
+        {
+          "title": "التراكيب الشائعة ومجموعات الكلمات",
+          "explain": "تُفهم بعض الكلمات مع الكلمة التي تصاحبها عادةً، لذلك احفظ التعبير كوحدة: do homework (يؤدي الواجب)، make a plan (يضع خطة)، take a photo (يلتقط صورة)، have a rest (يستريح)، look after (يعتني بـ)، turn off (يطفئ). لا تترجم كل كلمة منفردة إذا كان للتعبير معنى متعارف عليه. انتبه إلى أن do وmake وtake أفعال مختلفة ولا تتبادل عشوائياً.",
+          "example": "After school, I do my homework. My sister helps me make a plan for the science project. We take a photo of our model. Then we turn off the computer.",
+          "practice": "اختر الفعل الصحيح: (do / make / take) a photo؛ (do / make) homework؛ (make / take) a plan. ثم أكمل: Please ___ off the light before you leave.",
+          "answer": "take a photo؛ do homework؛ make a plan؛ turn off the light. التوضيح: هذه تراكيب ثابتة شائعة، وحفظها معاً يقلل أخطاء اختيار الفعل."
         }
       ]
     }
