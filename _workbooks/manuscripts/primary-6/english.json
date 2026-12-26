@@ -4,7 +4,7 @@
   "subject": "اللغة الإنكليزية",
   "author": "طه علي الازيرجاوي",
   "publisher": "طه أندرويد",
-  "description": "ملزمة مراجعة مركّزة تغطي محاور الوحدات الثماني من كتاب الطالب English for Iraq. جرت معاينة صفحة النشر وفهرس الوحدات في نسخة Garnet ووزارة التربية العراقية، الطبعة الأولى 2018، من ملف متداول بعنوان 2027؛ لم تُثبت مطابقة طبعة جديدة مستقلة 2026-2027. فيها قراءات أصلية جديدة وأسئلة استيعاب وحلول وقواعد ومفردات، ولا تستبدل كتاب الطالب أو تسجيلاته أو النشاط. أضيفت مراجعة أصلية للتراكيب الشائعة، مصنفة تدريبياً وغير منسوبة إلى سؤال وزاري.",
+  "description": "ملزمة مراجعة أصلية لمحاور الوحدات الثماني في English for Iraq للسادس الابتدائي. فهرس 2026–2027 المنشور يطابق أسماء الوحدات العامة: Family and jobs؛ Materials and shopping؛ Health and the internet؛ Revision؛ Past, present and future؛ Cooking and safety؛ Our Mother’s Day party؛ Revision. بيانات 122 صفحة لكتاب الطالب و105 صفحات للنشاط مأخوذة من فهارس تعليمية ثانوية محدثة في 21/09/2026، وليست تحققاً من النسخة الوزارية صفحة بصفحة. لذلك لا تُنسب أرقام صفحات للقطع أو الأنشطة قبل فحص النسختين الفعليتين. أضيفت هنا قطعة وأسئلة أصلية للوحدة السابعة، ولا تستبدل الكتاب أو تسجيلاته أو كتاب النشاط.",
   "units": [
     {
       "title": "الوحدة ١  /  العائلة والمِهن",
@@ -290,7 +290,7 @@
       ]
     },
     {
-      "title": "الوحدة ٧  /  الاحتفالات والتحضيرات",
+      "title": "الوحدة ٧ / حفلة عيد الأم (Our Mother’s Day party)",
       "topics": [
         {
           "title": "المناسبات والمفردات",
@@ -333,6 +333,13 @@
           "example": "Dear Aunt Layla, thank you for showing me how to draw. I hope you have a lovely day. With love, Nora.",
           "practice": "اكتب بطاقة لمعلّم ساعد الصف في العلوم. ثم اكتب ثلاث خطوات لصنعها: طي الورقة، رسم زهرة، كتابة التحية.",
           "answer": "Dear Teacher, thank you for helping us with science. Best wishes, Rami. First, fold the paper. Then draw a flower. Finally, write your greeting."
+        },
+        {
+          "title": "حفلة عيد الأم: الدعوة والتحضير والشكر",
+          "explain": "المناسبة المحورية في هذه الوحدة هي Mother’s Day party (حفلة عيد الأم)، لا الاحتفال العام وحده. مفردات مساندة: invitation دعوة، guest ضيف، surprise مفاجأة، flowers أزهار، gift هدية، thank you card بطاقة شكر، prepare يهيّئ، decorate يزيّن، invite يدعو. للتخطيط استعمل present continuous لما يجري الآن: We are decorating the room. واستعمل going to للخطة: We are going to invite our grandmother. وبعد Let’s يأتي الفعل الأصلي: Let’s make a card. في بطاقة الشكر اذكر سبباً محدداً ومختصراً، ولا تنقل نصاً من الكتاب.",
+          "example": "Our Mother’s Day party is on Friday. We are making a card and preparing a small gift. My sister is arranging the flowers. We are going to invite our mother at four o’clock. We want to thank her for caring for our family.",
+          "practice": "1) اكتب سؤالاً عن موعد الحفلة وجوابه من القطعة. 2) حدّد عملاً يجري الآن وخطة مستقبلية. 3) اكتب بطاقة من جملتين تشكر فيها الأم لسبب محدد. 4) صحّح: Let’s to prepare the flowers.",
+          "answer": "1) When is the party? It is on Friday. 2) Present continuous: We are making a card. Plan: We are going to invite our mother. 3) Dear Mum, thank you for helping me learn and for caring for our family. With love, Sara. 4) Let’s prepare the flowers. هذه تدريبات مؤلفة وليست أسئلة وزارية منقولة."
         }
       ]
     },
@@ -428,11 +435,23 @@
   ],
   "sources": [
     {
+      "title": "فهرس كتاب English for Iraq السادس الابتدائي 2026–2027؛ يذكر ثماني وحدات وعنوان Unit 7",
+      "url": "https://www.elfahras.com/iq/6pr/english/"
+    },
+    {
+      "title": "كتاب الطالب English for Iraq السادس الابتدائي 2026–2027؛ فهرسة محدثة 21/09/2026، 122 صفحة",
+      "url": "https://www.stadiraq.com/كتاب-الانكليزي-للصف-السادس-الابتدائي/"
+    },
+    {
+      "title": "كتاب النشاط English for Iraq السادس الابتدائي 2026–2027؛ فهرسة محدثة 21/09/2026، 105 صفحات",
+      "url": "https://www.stadiraq.com/كتاب-نشاط-الانكليزي-للصف-السادس-الابتدائي/"
+    },
+    {
       "title": "English for Iraq 6th Primary Pupil’s Book، تأليف Sarah MacBurnie، وزارة التربية العراقية وGarnet، الطبعة الأولى 2018؛ صفحة النشر وفهرس الوحدات في أوراق PDF 3-6",
       "url": "https://drive.google.com/file/d/1Q5STI-8XJVg_0de2iFVoHi1vEN6ghn3S/view"
     }
   ],
   "year": "سلسلة ملازم طه برو",
   "public_sources": false,
-  "edition_note": "مخطوطة أصلية موسعة. فهرس 2026–2027 المتاح يثبت كتاب التلميذ 122 صفحة وكتاب النشاط 105 صفحات وفق مصدر تعليمي ثانوي؛ لا تُثبت أرقام صفحات القطع قبل مقابلة النسخة نفسها. أضيفت في هذا التشغيل مهارتا الفهم والإنشاء بنصوص تدريبية مؤلفة."
+  "edition_note": "نطاق المطابقة الحالي: أسماء الوحدات الثماني متوافقة مع الفهرس المنشور للمنهج العراقي للسادس الابتدائي. لا تزال مطابقة القطع وأرقام الصفحات وتسلسل تمارين كتاب النشاط والحلول غير مكتملة. وحدة 7 عنوانها المرجعي Our Mother’s Day party؛ أضيف شرح تدريبي أصلي مخصص للمناسبة. بيانات الطبعة/عدد الصفحات من مصادر فهرسة ثانوية، وليست شهادة رسمية من المديرية العامة للمناهج."
 }
