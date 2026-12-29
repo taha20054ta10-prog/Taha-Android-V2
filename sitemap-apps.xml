@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://taha20054ta10-prog.github.io/Taha-Android-V2/shashat-al-dar.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://taha20054ta10-prog.github.io/Taha-Android-V2/study-library-promo.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://taha20054ta10-prog.github.io/Taha-Android-V2/media/taha-pro-study-library-promo.jpg</video:thumbnail_loc>
+      <video:title>إعلان المكتبة الدراسية طه برو</video:title>
+      <video:description>فيديو يشرح طريقة اختيار الصف والمادة والوصول إلى الكتب والملازم والشروحات في تطبيق المكتبة الدراسية طه برو، مع مثال من رياضيات السادس الابتدائي.</video:description>
+      <video:content_loc>https://taha20054ta10-prog.github.io/Taha-Android-V2/media/taha-pro-study-library-promo.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://taha20054ta10-prog.github.io/Taha-Android-V2/minhaji-plus-pro.html</loc>
