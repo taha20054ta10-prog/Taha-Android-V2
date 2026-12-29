@@ -1,7 +1,7 @@
 {
   "title": "ملزمة اللغة الإنكليزية",
   "description": "ملزمة اللغة الإنكليزية للسادس الابتدائي، شرح أصلي وأمثلة وتمارين محلولة.",
-  "edition": "مراجعة أصلية مطابقة للموضوعات في الفهرس الذي أمكن تدقيقه.",
+  "edition": "مراجعة أصلية مطابقة لفهرس كتاب الطالب وكتاب النشاط المتاحين، مع تدقيق حالة التقليص الوزاري قبل الامتحان كل عام.",
   "units": [
     {
       "title": "الوحدة ١  /  العائلة والمِهن",
@@ -44,7 +44,8 @@
           "q": "اكتب ثلاث جمل: مريم مبرمجة، تعمل في مكتب، وتذهب للعمل الساعة الثامنة. اكتب سؤالاً عن وقت ذهابها.",
           "a": "Maryam is an IT programmer. She works in an office. She goes to work at eight. What time does she go to work?"
         }
-      ]
+      ],
+      "book_pages": "كتاب الطالب ص 6–21؛ كتاب النشاط ص 4–21"
     },
     {
       "title": "الوحدة ٢  /  المواد والتسوّق",
@@ -87,7 +88,8 @@
           "q": "1. Where was the toy shop? 2. What was the green case made of? 3. Why did Dima choose it? 4. How much more did the yellow one cost?",
           "a": "1. On the ground floor. 2. Cotton. 3. Because it was light and cheaper. 4. 3,000 dinars more."
         }
-      ]
+      ],
+      "book_pages": "كتاب الطالب ص 22–37؛ كتاب النشاط ص 22–39"
     },
     {
       "title": "الوحدة ٣  /  الصحّة والإنترنت",
@@ -130,7 +132,8 @@
           "q": "1. What device did she use? 2. Why did she scroll down? 3. Did she reply? 4. Whom did she show the message to?",
           "a": "1. Her tablet. 2. To find a diagram. 3. No, she didn't. 4. Her dad."
         }
-      ]
+      ],
+      "book_pages": "كتاب الطالب ص 38–53؛ كتاب النشاط ص 40–57"
     },
     {
       "title": "الوحدة ٤  /  المراجعة الأولى",
@@ -167,7 +170,8 @@
           "q": "اكتب سؤالاً لمكان العمل، وسؤالاً عن عدد الأزرار، وسؤالاً عن مادة حقيبة، ثم نصيحة لمن يشعر بتوعّك.",
           "a": "Where do you work? How many buttons does it have? What is the bag made of? You should tell an adult if you feel ill."
         }
-      ]
+      ],
+      "book_pages": "كتاب الطالب ص 54–57؛ كتاب النشاط ص 58–63"
     },
     {
       "title": "الوحدة ٥  /  الماضي والحاضر والمستقبل والفضاء",
@@ -210,7 +214,8 @@
           "q": "1. What did they read last week? 2. Which planets is Hani drawing? 3. What does Rima think? 4. When is the poster show?",
           "a": "1. The first journeys to the Moon. 2. Mars and Earth. 3. She doesn't think families will live on Mars soon. 4. On 3 May."
         }
-      ]
+      ],
+      "book_pages": "كتاب الطالب ص 58–73؛ كتاب النشاط ص 64–73"
     },
     {
       "title": "الوحدة ٦  /  إعداد الطعام وقواعد الأمان",
@@ -253,7 +258,8 @@
           "q": "1. What did the pupils draw first? 2. What was the cyclist wearing? 3. Who could help check the bikes? 4. What did the class do with the fruit before setting it out?",
           "a": "1. A zebra crossing. 2. A helmet. 3. An adult. 4. They washed it."
         }
-      ]
+      ],
+      "book_pages": "كتاب النشاط ص 74–87؛ كتاب المعلم وحدة 6"
     },
     {
       "title": "الوحدة ٧  /  الاحتفالات والتحضيرات",
@@ -296,7 +302,8 @@
           "q": "اكتب بطاقة لمعلّم ساعد الصف في العلوم. ثم اكتب ثلاث خطوات لصنعها: طي الورقة، رسم زهرة، كتابة التحية.",
           "a": "Dear Teacher, thank you for helping us with science. Best wishes, Rami. First, fold the paper. Then draw a flower. Finally, write your greeting."
         }
-      ]
+      ],
+      "book_pages": "كتاب النشاط ص 88–105؛ كتاب المعلم وحدة 7"
     },
     {
       "title": "الوحدة ٨  /  المراجعة الختامية",
@@ -333,7 +340,8 @@
           "q": "1. Ask about Rana's job. 2. Compare 4,000 and 6,000 dinars for a scarf and a bag. 3. Give advice about an unsafe online message. 4. Write an invitation beginning with Let's. 5. Predict one future change with will.",
           "a": "1. What's Rana's job? 2. The scarf is cheaper than the bag. 3. You should tell a trusted adult. 4. Let's make a card together. 5. I think computers will get lighter."
         }
-      ]
+      ],
+      "book_pages": "كتاب النشاط ص 106–108؛ كتاب المعلم وحدة 8"
     }
   ],
   "qa": [
@@ -1083,5 +1091,23 @@
       "unit": 8
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "title": "English for Iraq – Pupil’s Book / فهرس كتاب الطالب",
+      "url": "https://bk1.shr4.com/books/bb1/english6pupil.pdf",
+      "note": "مرجع الفهرس وتسلسل الوحدات والدروس"
+    },
+    {
+      "title": "English for Iraq – Activity Book / كتاب النشاط",
+      "url": "https://bk1.shr4.com/books/bb1/english6activity.pdf",
+      "note": "مرجع الأنشطة والتطبيقات للوحدات 6–8"
+    },
+    {
+      "title": "بيان نفي تغيير منهج الإنكليزي للسادس الابتدائي",
+      "url": "https://964media.com/661962/",
+      "note": "مصدر صحفي ينقل بيان المكتب الإعلامي لوزارة التربية بتاريخ 14-03-2026"
+    }
+  ],
+  "verified_date": "2026-12-29",
+  "verification_note": "تمت مطابقة الوحدات الثماني مع فهرس English for Iraq المتاح. بيان وزارة التربية المنشور في 14-03-2026 نفى تغيير المنهج؛ لذلك أبقينا الوحدتين 7 و8 في الملزمة، وأضفنا تنبيهاً خارج الطباعة بأن أي تقليص امتحاني لاحق لا يعني حذفاً من أصل الكتاب."
 }
